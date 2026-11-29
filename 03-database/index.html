@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MOF-MinerPrompt V3 Database</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="browse.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="wrap heading">
+    <a class="brand" href="./index.html">MOF-MinerPrompt</a>
+    <nav aria-label="Page sections"><a href="#browse">Browse</a><a href="#subsets">Subsets</a><a href="#downloads">Downloads</a></nav>
+  </div></header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">MOF Database V3</h1>
+      <p>Search materials and explore measurements extracted from the metal–organic framework literature.</p>
+      <dl class="stats" id="stats"></dl>
+    </section>
+    <section id="browse" aria-labelledby="browse-title">
+      <h2 id="browse-title">Browse materials</h2>
+      <form class="filters" id="filters" role="search">
+        <label for="query">Search name, formula, paper or DOI<input type="search" id="query" placeholder="e.g. Ni₃(HITP)₂"></label>
+        <label for="category">Classification<select id="category"><option value="">All classifications</option></select></label>
+        <label class="toggle"><input type="checkbox" id="conductivity"> Conductivity reported</label>
+      </form>
+      <p id="results-count" class="result-count" role="status">Loading material catalog…</p>
+      <div class="table-wrap">
+        <table aria-describedby="results-count"><thead><tr><th scope="col">Material</th><th scope="col">Formula</th><th scope="col">Class</th><th scope="col">Year</th><th scope="col">Electrical conductivity examples</th><th scope="col">Source</th></tr></thead>
+        <tbody id="records"></tbody></table>
+      </div>
+      <div class="pagination"><button type="button" id="previous">Previous</button><span id="page-number"></span><button type="button" id="next">Next</button></div>
+    </section>
+    <section id="subsets" aria-labelledby="subset-title">
+      <h2 id="subset-title">Property subsets</h2>
+      <ul class="subset-list" id="subset-list"></ul>
+    </section>
+    <section id="downloads" aria-labelledby="download-title">
+      <h2 id="download-title">Download V3</h2>
+      <ul class="downloads">
+        <li><a href="data/database-v3.json.gz" download>Full database <span>JSON.GZ</span></a></li>
+        <li><a href="data/materials.csv" download>Materials <span>CSV</span></a></li>
+        <li><a href="data/measurements.csv" download>Measurements <span>CSV</span></a></li>
+        <li><a href="data/database.schema.json" download>Database schema <span>JSON</span></a></li>
+        <li><a href="manifest.json" download>Release manifest <span>JSON</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="wrap">MOF-MinerPrompt · V3</footer>
+</body>
+</html>
