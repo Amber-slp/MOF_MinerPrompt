@@ -1,0 +1,107 @@
+﻿Original name,SMILES,Conductivity (S cm⁻¹),Conductivity class,Test method,Source reference,Sample form,Measurement temperature
+Cu-HATC,Nc1cc2c(cc1N)C#Cc1cc(N)c(N)cc1C#Cc1cc(N)c(N)cc1C#C2,0.28,High,Four-probe,Macrocyclic Ligand-Driven Unprecedented Porosity in Electrically Conductive MOFs,Pellet,Not reported
+Cu-DCBBT-MOF,Oc1cc2c3cc(O)c(O)cc3n(-c3c4c(c(-n5c6cc(O)c(O)cc6c6cc(O)c(O)cc65)c5nsnc35)N=S=N4)c2cc1O,6.8e-06,Low,Two-probe,10.1021/jacs.3c13985,Pellet,Not reported
+Cu-DCBT-MOF,Oc1cc2c3cc(O)c(O)cc3n(-c3ccc(-n4c5cc(O)c(O)cc5c5cc(O)c(O)cc54)c4nsnc34)c2cc1O,5.8e-05,Low,Two-probe,Not reported,Pellet,Not reported
+Cu-DCB-MOF,Oc1cc2c3cc(O)c(O)cc3n(-c3ccc(-n4c5cc(O)c(O)cc5c5cc(O)c(O)cc54)cc3)c2cc1O,0.000107,High,Two-probe,Not reported,Pellet,Not reported
+Cu3(TABTO)2-Ar (undoped),Nc1c(O)c(N)c(O)c(N)c1O,<1e-10,Low,Four-probe,10.1021/jacs.0c02389,Pressed pellet,Room temperature
+Cu-HHTC,Oc1cc2c(cc1O)C#Cc1cc(O)c(O)cc1C#Cc1cc(O)c(O)cc1C#C2,0.00302,High,Four-probe,10.1021/jacs.2c03793,Pressed pellet,Room temperature
+2D-vc-MOF(Cu),Oc1cc2c(cc1O)C1c3cc(O)c(O)cc3C2c2cc(O)c(O)cc21,2.25e-07,Low,Four-probe,10.1002/anie.202217958,Pressed pellet,Room temperature
+CuTOTP-OC2,CCOc1cc2c3cc(O)c(O)cc3c3cc(O)c(O)cc3c2cc1OCC,0.002,High,Two-probe,10.1021/jacs.1c12596,Pressed pellet,298 K
+CuTOTP-OC4,CCCCOc1cc2c3cc(O)c(O)cc3c3cc(O)c(O)cc3c2cc1OCCCC,0.0006,High,Two-probe,10.1021/jacs.1c12596,Pressed pellet,298 K
+CuTOTP-OC6,CCCCCCOc1cc2c3cc(O)c(O)cc3c3cc(O)c(O)cc3c2cc1OCCCCCC,0.0004,High,Two-probe,10.1021/jacs.1c12596,Pressed pellet,298 K
+CuTOTP-OC18,CCCCCCCCCCCCCCCCCCOc1cc2c3cc(O)c(O)cc3c3cc(O)c(O)cc3c2cc1OCCCCCCCCCCCCCCCCCC,1e-07,Low,Two-probe,10.1021/jacs.1c12596,Pressed pellet,298 K
+Cu₄DHTTB,Oc1c(S)c(S)c(O)c(S)c1S,0.2,High,Four-probe,10.1021/jacs.2c11511,Pellet,300 K
+Cu-TCHT,Sc1cc2c(cc1S)C1c3cc(S)c(S)cc3C2c2cc(S)c(S)cc21,4.3e-07,Low,Two-probe,10.1039/d5ta02893k,Pellet,20 °C
+Cu-HAB,Nc1c(N)c(N)c(N)c(N)c1N,2.9e-05,Low,Four-probe,10.1002/smll.202206988,Pressed pellet,Not reported
+Cu-HHB nanoflowers,Oc1c(O)c(O)c(O)c(O)c1O,3.07e-06,Low,Four-probe,10.1002/anie.202313591,Nanoflowers,Room temperature
+Hollow Cu-BHT NPs,Sc1c(S)c(S)c(S)c(S)c1S,15.5,High,Four-probe,10.1002/anie.202313591,Hollow nanocubes,Room temperature
+Cu-TABQ,NC1=C(N)C(=O)C(N)=C(N)C1=O,1.19e-05,Low,Two-probe,10.1016/j.cej.2024.158492,Pellet,298.25 K
+Cu₃(THQ)₂,O=C1C(O)=C(O)C(=O)C(O)=C1O,7.3e-08,Low,Four-probe,10.1021/acs.iecr.2c04399,Pressed pellet,Not reported
+Cu₃(HITT)₂,Nc1cc2c(cc1N)C1=Nc3cc(N)c(N)cc3C3=Nc4cc(N)c(N)cc4C(=N2)N13,0.29,High,Four-probe,Not reported,Film,Not reported
+Cu-EP,Oc1c(O)c2ccc3c#cc4ccc5c(O)c(O)c6ccc(c#cc7ccc8c(O)c(O)c9ccc(c#cc%10ccc1c(c%10)c2c3)cc9c8c7)cc6c5c4,0.001,High,Four-probe,10.1016/j.chempr.2023.08.026; 10.1021/acs.accounts.3c00718,Pressed pellet,Ambient
+Cu-thiaTRX,Oc1cc2sc3c(c2cc1O)c1sc2cc(O)c(O)cc2c1c1sc2cc(O)c(O)cc2c31,0.022,High,Four-probe,10.1021/jacs.4c08659,Pressed pellet,Not reported
+FHBCOH-Cu,Oc1cc2c3cc(O)c(O)c4c5cc(F)cc6c7c(O)c(O)cc8c9cc(O)c(O)c%10c%11cc(F)cc%12c(c1O)c2c1c(c%12%11)c(c9%10)c(c87)c(c56)c1c34,0.106,High,Four-probe,Not reported,Pellet,298 K
+c-HBC-12O-Cu,Oc1cc2c(cc1O)c1c3cc(O)c(O)cc3c3c4cc(O)c(O)cc4c4c5cc(O)c(O)cc5c5c6cc(O)c(O)cc6c6c7cc(O)c(O)cc7c2c2c1c3c4c5c62,0.0331,High,Two-probe,10.1021/jacs.2c13835,Pellet,Room temperature
+c-HBC-6O-Cu,Oc1cc2c(cc1O)c1c3ccccc3c3c4cc(O)c(O)cc4c4c5ccccc5c5c6cc(O)c(O)cc6c6c7ccccc7c2c2c6c5c4c3c12,0.000195,High,Two-probe,10.1021/acs.accounts.3c00788; 10.1021/jacs.2c13835,Pellet,Room temperature
+Cu₃(HCl-HH-cHBC)₂,Oc1cc2c(cc1O)c1c3cc(Cl)c(Cl)cc3c3c4cc(O)c(O)cc4c4c5cc(Cl)c(Cl)cc5c5c6cc(O)c(O)cc6c6c7cc(Cl)c(Cl)cc7c2c2c6c5c4c3c12,0.000426,High,Four-probe (van der Pauw),10.1002/smll.202306732,Pellet,Room temperature
+Cu₃(HFcHBC)₂,Oc1cc2c(cc1O)c1c3cc(F)c(F)cc3c3c4cc(O)c(O)cc4c4c5cc(F)c(F)cc5c5c6cc(O)c(O)cc6c6c7cc(F)c(F)cc7c2c2c6c5c4c3c12,5.2,High,Four-probe,10.1021/jacs.3c07682,Isolated single crystal,Room temperature
+c-HBC-8O-Cu,Oc1cc2c(cc1O)c1c3cc(O)c(O)cc3c3c4ccccc4c4c5cc(O)c(O)cc5c5c6cc(O)c(O)cc6c6c7ccccc7c2c2c6c5c4c3c12,0.00114,High,Two-probe,10.1021/acs.accounts.3c00788; 10.1021/jacs.2c13835,Pellet,Room temperature
+HBCOH-Cu,Oc1cc2c3cc(O)c(O)c4c5cccc6c7c(O)c(O)cc8c9cc(O)c(O)c%10c%11cccc%12c(c1O)c2c1c(c%12%11)c(c9%10)c(c87)c(c56)c1c34,0.0104,High,Four-probe,10.1002/anie.202500324,Pressed-powder pellet,298 K
+truxone-Cu MOF,O=c1c2cc(O)c(O)cc2c2c1c1c3cc(O)c(O)cc3c(=O)c1c1c3cc(O)c(O)cc3c(=O)c21,0.00109,High,Two-probe,Not reported,Not reported,30 °C
+Cu₂(N₁-OHPTP),Oc1cc2c3cc(O)c(O)cc3c3nc4c5cc(O)c(O)cc5c5cc(O)c(O)cc5c4cc3c2cc1O,0.0081,High,Four-probe (van der Pauw),Skeletal Nitrogen Functionalization of Isostructural 2D Conjugated MOFs for Enhancement of the Dual-Ion Storage Capacity,Powder pellet,Not reported
+Cu₂(N₂-OHPTP),Oc1cc2c3cc(O)c(O)cc3c3nc4c5cc(O)c(O)cc5c5cc(O)c(O)cc5c4nc3c2cc1O,0.002,High,Four-probe (van der Pauw),Skeletal Nitrogen Functionalization of Isostructural 2D Conjugated MOFs for Enhancement of the Dual-Ion Storage Capacity,Powder pellet,Not reported
+Cu-TAC,Oc1c(O)c2ncc3c(O)c(O)c4ncc5c(O)c(O)c6ncc1c1c6c5c4c3c21,3.2e-07,Low,Two-probe,10.1002/adfm.202403656,Compressed pellet,298 K
+Cu3(HHTATP)2,Nc1c(O)c(O)cc2c1c1cc(O)c(O)c(N)c1c1cc(O)c(O)c(N)c21,1.21,High,Four-probe,10.1021/jacs.4c02326,Nanorod pellet,Room temperature
+Cu-TBPQ MOF,O=C1c2cc3c4cc(O)c(O)cc4c4cc(O)c(O)cc4c3cc2C(=O)c2cc3c4cc(O)c(O)cc4c4cc(O)c(O)cc4c3cc21,4e-05,Low,Two-probe,10.1002/adfm.202312636; 10.1002/cey2.598,Pelletized sample,Room temperature
+TPQG-Cu-MOF,Oc1cc2c3cc(O)c(O)cc3c3nc4cc5nc6c7cc(O)c(O)cc7c7cc(O)c(O)cc7c6nc5cc4nc3c2cc1O,2.39e-06,Low,Two-probe,10.1002/cjoc.202200819,Powder pellet,Room temperature
+CuTIB,Nc1cc(N)c(N)cc1N,1e-09,Low,Impedance spectroscopy,Not reported,Not reported,Not reported
+CuPc-O-Cu,Oc1cc2c(cc1O)-c1nc3c4cc(O)c(O)cc4c4nc5n6->[Cu+2]7(<-n1c-2nc1c2cc(O)c(O)cc2c(nc6-c2cc(O)c(O)cc2-5)[n-]->71)<-[n-]34,0.087,High,Four-probe,10.1021/jacs.4c15272,Pressed pellet,Room temperature
+MGL-2;MGL-1,O=C(O)c1cc(C(=O)O)cc(C(=O)O)c1,1e-09,Low,Four-probe (van der Pauw),10.1016/j.matchemphys.2014.06.015,Not reported,Room temperature
+[Cu3(μ3-OH)(μ3-C4H2N2O2)3(H3O)]·2C2H5OH·4H2O,O=C(O)c1cn[nH]c1,7.26e-09,Low,Four-probe,10.1021/acs.chemmater.4c02974,Pellet,298 K
+CoPc-Cu-NH,Nc1cc2c(cc1N)-c1nc3c4cc(N)c(N)cc4c4nc5n6->[Co+2]7(<-n1c-2nc1c2cc(N)c(N)cc2c(nc6-c2cc(N)c(N)cc2-5)[n-]->71)<-[n-]34,0.0579,High,Four-probe,10.1021/jacs.0c07041,Pressed pellet,Room temperature
+CuPz-Cu-NH,NC1=C(N)c2nc3c(N)c(N)c4nc5n6->[Cu+2]7(<-n2c1nc1c(N)c(N)c(nc6C(N)=C5N)[n-]->71)<-[n-]34,0.084,High,Four-probe,10.1002/anie.202502066,Pressed pellet,298 K
+Cu₃(HATP)₂,Nc1cc2c3cc(N)c(N)cc3c3cc(N)c(N)cc3c2cc1N,0.027,High,Two-probe,10.1002/anie.202303819,Pellet,295 K
+Cu-HHTP (2D),Oc1cc2c3cc(O)c(O)cc3c3cc(O)c(O)cc3c2cc1O,0.027,High,Four-probe,10.1039/d4sc07025a,Powder pellet,Not reported
+Cu₃(THT)₂,Sc1cc2c3cc(S)c(S)cc3c3cc(S)c(S)cc3c2cc1S,2.4e-08,Low,Bulk conductivity measurement,10.1016/j.crci.2022.02.054,Pellets,Not reported
+CuTCNQ,N#CC(C#N)=c1ccc(=C(C#N)C#N)cc1,1e-05,Low,Two-probe,10.1039/d4cs00141a,Pellet,Not reported
+sql-TBA-MOF,Oc1cc2c3cc(O)c(O)cc3c3cc4c5cc(O)c(O)cc5c5cc(O)c(O)cc5c4cc3c2cc1O,0.000448,High,Two-probe,10.1021/jacs.2c10717,Pressed pellet,298 K
+Cu(BDC) SURMOF-2,O=C(O)c1ccc(C(=O)O)cc1,6e-08,Low,Current-voltage measurements using interdigitated gold electrodes,Not reported,Not reported,Not reported
+Cu-TCPP,O=C(O)c1ccc(-c2c3nc(c(-c4ccc(C(=O)O)cc4)c4ccc([nH]4)c(-c4ccc(C(=O)O)cc4)c4nc(c(-c5ccc(C(=O)O)cc5)c5ccc2[nH]5)C=C4)C=C3)cc1,0.007,High,Four-probe,10.1002/chem.202402852; 10.1039/d5cc01964h,Film,Room temperature
+CuHT,Oc1ccc(S)cc1,0.0043,High,Four-probe,10.1016/j.mtnano.2025.100605,Bulk powder,Not reported
+Cu'(3-Py-CHO)n,O=Cc1cccnc1,1.83e-08,Low,Not reported,10.1063/5.0075283,Not reported,Not reported
+Cu-MOF;(Cu-S)n MOF,O=C(O)c1ccc(SSc2ccc(C(=O)O)cn2)nc1,11.0,High,Single-crystal electrical measurement,Not reported,Single crystal,Not reported
+DDA-Cu,Nc1ccc(O)c2c1C(=O)c1c(O)ccc(N)c1C2=O,0.094,High,Two-probe,10.1038/s41467-022-35315-0; 10.11862/cjic.20240388,Film,Room temperature
+Cu(C5H5N3O2)In,Nc1ccc([N+](=O)[O-])cn1,1.1e-08,Low,Not reported,10.1063/5.0075283,Not reported,Not reported
+Cu-TAPT (single crystal),Nc1c(N)c(=O)c2nc3c(=O)c(N)c(N)c(=O)c3nc2c1=O,4.0,High,Two-probe,10.1021/jacs.3c02378,Individual single crystal,Room temperature
+CuTTPD,O=C(O)c1cc(C(=O)O)cc(N2C(=O)c3ccc4c5c(ccc(c35)C2=O)C(=O)N(c2cc(C(=O)O)cc(C(=O)O)c2)C4=O)c1,1.7e-06,Low,Two-probe,10.1021/acs.chemmater.4c00229,Pressed pellet,Room temperature
+CuI-NDI;Cu(DPNDI)2,O=C1c2ccc3c4c(ccc(c24)C(=O)N1c1ccncc1)C(=O)N(c1ccncc1)C3=O,1.2e-05,Low,Two-probe,10.1021/acsnano.4c14989,Not reported,25 °C
+[Cu(TB)]_n (1),O=C(S)c1ccccc1,1.3e-06,Low,Two-probe DC I-V,10.1039/c6tc02401g,Single crystals,300 K
+Cu-TCA,O=C(O)c1ccc(N(c2ccc(C(=O)O)cc2)c2ccc(C(=O)O)cc2)cc1,2.0,High,Not reported,10.1021/acsmaterialslett.4c02110,Film,Not reported
+Cu-DBC,Oc1cc2c3cc(O)c(O)cc3c3c4cc(O)c(O)cc4c4cc(O)c(O)cc4c3c2cc1O,0.07,High,Not reported,10.1021/acs.iecr.2c04399,Not reported,Room temperature
+Cu-CuOAPc,Nc1cc2c(cc1N)-c1nc3c4cc(N)c(N)cc4c4nc5n6->[Cu+2]7(<-n1c-2nc1c2cc(N)c(N)cc2c(nc6-c2cc(N)c(N)cc2-5)[n-]->71)<-[n-]34,0.00013,High,Four-probe,10.1021/acsnano.3c03143,Pressed pellet,Room temperature
+Cu-NiOAPc,Nc1cc2c(cc1N)-c1nc3c4cc(N)c(N)cc4c4nc5n6->[Ni+2]7(<-n1c-2nc1c2cc(N)c(N)cc2c(nc6-c2cc(N)c(N)cc2-5)[n-]->71)<-[n-]34,0.00068,High,Four-probe,10.1021/acsnano.3c03143,Pressed pellet,Room temperature
+Cu2[NiPcO8],Oc1cc2c(cc1O)-c1nc3c4cc(O)c(O)cc4c4nc5n6->[Ni+2]7(<-n1c-2nc1c2cc(O)c(O)cc2c(nc6-c2cc(O)c(O)cc2-5)[n-]->71)<-[n-]34,0.014,High,Four-probe,10.1021/jacs.8b11257,Pellet,Room temperature
+Cu(TANC)F₀.₅,c1ccc2nc3nc4ccccc4nc3nc2c1,5.0,High,Not reported,10.1063/5.0075283,Not reported,Not reported
+Cu-HHTN;Cu₃(HHTN)₂;Cu2(HHTN)2,Oc1cc2cc3c4cc5cc(O)c(O)cc5cc4c4cc5cc(O)c(O)cc5cc4c3cc2cc1O,9.55e-10,Low,Two-probe,10.1002/sstr.202100210; 10.1016/j.jmst.2021.11.054; 10.1016/j.snb.2024.135283; 10.1021/acsnano.4c14989,Not reported,Room temperature
+DPT-MOF,c1cc(-c2nnc(-c3ccncc3)nn2)ccn1,1.55e-09,Low,Four-probe,10.1021/jacs.4c00681,Pressed pellet,20 °C
+CuBr(pyz)n,c1cnccn1,8.3e-16,Low,J-V measurement,10.1063/5.0075283,Pellet,300 K
+{[Cu6(Hmna)(mna)6]·NH₄}ₙ,O=C(O)c1ccc[nH]c1=S,11.0,High,Four-probe,Not reported,Not reported,Not reported
+Cu[Cu(pdt)2],S=c1[nH]cc[nH]c1=S,0.00014,High,Two-probe,10.1021/acs.inorgchem.1c03933,Compressed pellet,293 K
+Cu2Br2(ttz)n,c1nncnn1,8.17e-10,Low,J-V measurement,Not reported,Pellet,300 K
+4DICu,SC1C2CC3C4CC5CC3C1C(C5)C4C2,3.33e-05,Low,AC impedance,Not reported,Not reported,Not reported
+1ADCu,SC12CC3CC(CC(C3)C1)C2,0.0001,High,AC impedance,Not reported,Not reported,Not reported
+{[CuI4CuII2Br4(Pyr-dtc)4]·CHCl3}n,S=C(S)N1CCCC1,4.7e-10,Low,Not reported,Not reported,Not reported,Not reported
+HAN-Cu-MOF,Oc1cc2nc3c4nc5cc(O)c(O)cc5nc4c4nc5cc(O)c(O)cc5nc4c3nc2cc1O,1.76e-07,Low,Four-probe,10.1021/jacs.3c13113,Pressed pellet,298 K
+HAHATN(Cu),Nc1cc2nc3c4nc5cc(N)c(N)cc5nc4c4nc5cc(N)c(N)cc5nc4c3nc2cc1N,2.0,High,Four-probe,10.1021/acsmaterialslett.4c02110,Pellet,Not reported
+Cu-DHHBTN,Oc1cc2c3cc(O)c(O)cc3c3cc4c(cc3c2cc1O)c1cc2c3cc(O)c(O)cc3c3cc(O)c(O)cc3c2cc1c1cc2c3cc(O)c(O)cc3c3cc(O)c(O)cc3c2cc41,0.21,High,Four-probe,Two-Dimensional Conjugated Metal-Organic Frameworks with a Ring-in-Ring Topology and High Electrical Conductance,Pressed pellet (0.3 mm thickness),298 K
+Cu-TOC,Oc1c(O)c2oc3c(O)c(O)c4oc5c(O)c(O)c6oc7c(O)c(O)c8oc1c1c8c7c6c5c4c3c21,0.2,High,Four-probe,10.1002/cey2.598; 10.1002/smll.202400923,Pressed pellet,298 K
+Cu-Te-HHS,Oc1c(O)c2[te]c3c(O)c(O)c4[te]c5c(O)c(O)c6[te]c1c1c2c3c4c5c61,3.21,High,Four-probe,10.1021/jacs.5c08594,Pellet,298 K
+Cu-S-HHS,Oc1c(O)c2sc3c(O)c(O)c4sc5c(O)c(O)c6sc1c1c2c3c4c5c61,0.000248,High,Four-probe,10.1021/jacs.5c08594,Polycrystalline; pressed pellet,298 K
+Cu-Se-HHS,Oc1c(O)c2[se]c3c(O)c(O)c4[se]c5c(O)c(O)c6[se]c1c1c2c3c4c5c61,0.0417,High,Four-probe,10.1021/jacs.5c08594,Polycrystalline; pressed pellet,298 K
+Cu-TBC,Oc1c(O)c2c3ccccc3c3c(O)c(O)c4c5ccccc5c5c(O)c(O)c6c7ccccc7c1c1c2c3c4c5c61,6.8e-05,Low,Two-probe,Not reported,Pellet,Not reported
+Cu-HHTQ;Cu(HHTQ)₂;Cu-HHTQ,Oc1cc2c(cc1O)C1=Nc3cc(O)c(O)cc3C3=Nc4cc(O)c(O)cc4C(=N2)N13,0.005,High,Four-probe,10.1002/anie.202110373; 10.1021/acsnano.4c14989,Pressed pellet,298 K
+TUB40,O=P(O)(O)c1ccc2cc(P(=O)(O)O)ccc2c1,2.0,High,Single-crystal electrical measurement,10.1002/adfm.202007294,Single crystal,Room temperature
+Cu(ophen),O=c1ccc2ccc3cccnc3c2[nH]1,3.9e-06,Low,Not reported,Not reported,Not reported,Not reported
+Cu(sphen),S=c1ccc2ccc3cccnc3c2[nH]1,0.005,High,Not reported,10.1063/5.0075283,Not reported,Not reported
+Cu-BHS;Cu₃BHS;Cu3(HSeB),[SeH]c1c([SeH])c([SeH])c([SeH])c([SeH])c1[SeH],110.0,High,Four-probe,10.1002/advs.201802235; 10.1002/sstr.202100210; 10.1016/j.crci.2022.06.005; 10.1039/d0dt00872a; 10.1039/d4ta01820f,Compressed powder sample,300 K; room temperature
+Truxene-Cu,Oc1cc2c(cc1O)-c1c(c3c(c4c1Cc1cc(O)c(O)cc1-4)Cc1cc(O)c(O)cc1-3)C2,0.000838,High,Not reported,Not reported,Not reported,Not reported
+ClHBCOH-Cu,Oc1cc2c3cc(O)c(O)c4c5cc(Cl)cc6c7c(O)c(O)cc8c9cc(O)c(O)c%10c%11cc(Cl)cc%12c(c1O)c2c1c(c%12%11)c(c9%10)c(c87)c(c56)c1c34,0.015,High,Not reported,Not reported,Not reported,Not reported
+2D kgm-Cu-MOF-3,Oc1cc2c3cc(O)c(O)cc3c3c(sc4c3sc3c5cc(O)c(O)cc5c5cc(O)c(O)cc5c34)c2cc1O,3.4e-05,Low,Two-probe,10.1002/anie.202401679,Pressed pellet,303 K
+Cu2[NiNPcO8],Oc1cc2cc3c(cc2cc1O)-c1nc2c4cc5cc(O)c(O)cc5cc4c4nc5n6->[Ni+2]7(<-n1c-3nc1c3cc8cc(O)c(O)cc8cc3c(nc6-c3cc6cc(O)c(O)cc6cc3-5)[n-]->71)<-[n-]24,0.031,High,Four-probe,10.1021/jacs.8b11257,Pellet,Room temperature
+Cu-SalphenMOF,Oc1cc(O)c(C=Nc2cc(O)c(O)cc2N=Cc2cc(O)c(O)cc2O)cc1O,1e-06,Low,Two-probe,10.1002/anie.202302645,Pellet,Not reported
+Cu(DAB),Nc1ccc(-c2ccc(N)c(N)c2)cc1N,0.01,High,Not reported,10.1063/5.0075283,Not reported,Not reported
+HIOTP-Cu,Nc1cc2oc3cc4c5cc6oc7cc(N)c(N)cc7oc6cc5c5cc6oc7cc(N)c(N)cc7oc6cc5c4cc3oc2cc1N,4.75e-09,Low,Two-probe,10.1002/anie.202306224,Pellet,Ambient (exact temperature not reported)
+NU-4003,O=C(O)c1ccc(-c2cc3c4cc(-c5ccc(C(=O)O)cc5)c(-c5ccc(C(=O)O)cc5)cc4c4cc(-c5ccc(C(=O)O)cc5)c(-c5ccc(C(=O)O)cc5)cc4c3cc2-c2ccc(C(=O)O)cc2)cc1,1.7e-06,Low,Two-probe,10.1021/jacs.5c04897,Single crystal,296 K
+[Cu2I2(TAA)]n,CC(N)=S,50.0,High,Two-probe,10.1021/acsnano.8b05056,Ultrathin film,Room temperature
+EFB-MOF,Fc1ccc(-c2cc(-c3ccncc3)nnc2-c2ccncc2)cc1,1.13e-09,Low,Four-probe,10.1021/jacs.4c00681,Pressed pellet,20 °C
+PA-MOF,c1ccc(-c2cc(-c3ccncc3)nnc2-c2ccncc2)cc1,1.32e-09,Low,Four-probe,10.1021/jacs.4c00681,Pressed pellet,20 °C
+CuW6-TPT,c1cc(-c2nc(-c3ccncc3)nc(-c3ccncc3)n2)ccn1,1.136e-11,Low,I-V measurement (probe count not reported),10.1016/j.jcat.2023.115287,Tablet,Not reported
+FJU-66,Cc1n[nH]c(C)c1N1C(=O)c2ccc3c4c(ccc(c24)C1=O)C(=O)N(c1c(C)n[nH]c1C)C3=O,2.1e-08,Low,Temperature-dependent impedance,10.1039/C6TA11242K,Not reported,293 K
+CoPc-Cu-O,Oc1cc2c(cc1O)-c1nc3c4cc(O)c(O)cc4c4nc5n6->[Co+2]7(<-n1c-2nc1c2cc(O)c(O)cc2c(nc6-c2cc(O)c(O)cc2-5)[n-]->71)<-[n-]34,0.0212,High,Four-probe,10.1021/jacs.0c07041,Pressed pellet,298 K
+CoPz-Cu-NH,NC1=C(N)c2nc3c(N)c(N)c4nc5n6->[Co+2]7(<-n2c1nc1c(N)c(N)c(nc6C(N)=C5N)[n-]->71)<-[n-]34,0.13,High,Four-probe,10.1002/anie.202502066,Pressed pellet,298 K
+NiPz-Cu-NH,NC1=C(N)c2nc3c(N)c(N)c4nc5n6->[Ni+2]7(<-n2c1nc1c(N)c(N)c(nc6C(N)=C5N)[n-]->71)<-[n-]34,0.035,High,Four-probe,10.1002/anie.202502066,Pressed pellet,298 K
+PcH2-Cu,Oc1cc2c(cc1O)-c1nc-2nc2[nH]c(nc3nc(nc4[nH]c(n1)c1cc(O)c(O)cc41)-c1cc(O)c(O)cc1-3)c1cc(O)c(O)cc21,0.00084,High,Two-probe,10.31635/ccschem.023.202302859,Film (30 growth cycles),300 K
+Cu[Ni(pdt)2],c1cnc2[S-]->[Ni+2]3(<-[S-]c2n1)<-[S-]c1nccnc1[S-]->3,2.6e-06,Low,Two-probe,10.1021/jacs.9b00654,Guest-free pressed pellet,Room temperature
+CuCN-MOF,c1ccc(-n2cncn2)nc1,9.61e-07,Low,Two-probe DC I-V,10.1039/d3ta04708c,Pressed pellet,300 K
+CuCl-TU micrometer_perpendicular,NC(N)=S,2.88e-06,Low,I-V measurement with gold electrode pads (probe count not reported),10.1002/adma.202206980,Micrometre-sized sample (perpendicular),Room temperature
+Cu-sulfinicTRX,CCOc1c(-c2cc(O)c(O)cc2S(=O)O)c2sc3cc(O)c(O)cc3c2c2sc3cc(O)c(O)cc3c12,3e-06,Low,Four-probe,10.1021/jacs.4c08659,Pressed pellet,Not reported
