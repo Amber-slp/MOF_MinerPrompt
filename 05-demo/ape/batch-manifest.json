@@ -1,0 +1,23 @@
+[
+  {
+    "id": "demo-conductive",
+    "domain": "conductive",
+    "doi": null,
+    "main": "sources/conductive.md",
+    "source_location": "Synthetic demonstration text"
+  },
+  {
+    "id": "demo-magnetic",
+    "domain": "magnetic",
+    "doi": null,
+    "main": "sources/magnetic.md",
+    "source_location": "Synthetic demonstration text"
+  },
+  {
+    "id": "demo-catalytic",
+    "domain": "catalytic",
+    "doi": null,
+    "main": "sources/catalytic.md",
+    "source_location": "Synthetic demonstration text"
+  }
+]

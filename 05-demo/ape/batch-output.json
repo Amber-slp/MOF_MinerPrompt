@@ -1,0 +1,130 @@
+[
+  {
+    "id": "demo-conductive.01",
+    "data": {
+      "materials": [
+        {
+          "name": "Demo-Cu-1",
+          "evidence": [
+            {
+              "block_id": "main:0001",
+              "quote": "For Demo-Cu-1, a pellet showed an electrical conductivity of 2.0e-4 S/cm by the two-contact probe method and 3.0e-4 S/cm by the four-contact probe method."
+            }
+          ],
+          "measurements": [
+            {
+              "property": "electrical_conductivity",
+              "value": "2.0e-4",
+              "unit": "S/cm",
+              "conditions": {
+                "sample_form": "pellet",
+                "measurement_method": "two-contact probe"
+              },
+              "origin": "experimental",
+              "evidence": [
+                {
+                  "block_id": "main:0001",
+                  "quote": "For Demo-Cu-1, a pellet showed an electrical conductivity of 2.0e-4 S/cm by the two-contact probe method and 3.0e-4 S/cm by the four-contact probe method."
+                }
+              ]
+            },
+            {
+              "property": "electrical_conductivity",
+              "value": "3.0e-4",
+              "unit": "S/cm",
+              "conditions": {
+                "sample_form": "pellet",
+                "measurement_method": "four-contact probe"
+              },
+              "origin": "experimental",
+              "evidence": [
+                {
+                  "block_id": "main:0001",
+                  "quote": "For Demo-Cu-1, a pellet showed an electrical conductivity of 2.0e-4 S/cm by the two-contact probe method and 3.0e-4 S/cm by the four-contact probe method."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "metrics": {
+      "claims": 3,
+      "invalid_evidence": 0
+    }
+  },
+  {
+    "id": "demo-magnetic.01",
+    "data": {
+      "materials": [
+        {
+          "name": "Demo-Mag-1",
+          "evidence": [
+            {
+              "block_id": "main:0001",
+              "quote": "Demo-Mag-1 showed a saturation magnetization of 5.0 emu/g at 10 K."
+            }
+          ],
+          "measurements": [
+            {
+              "property": "saturation_magnetization",
+              "value": "5.0",
+              "unit": "emu/g",
+              "conditions": {
+                "temperature": "10 K"
+              },
+              "origin": "experimental",
+              "evidence": [
+                {
+                  "block_id": "main:0001",
+                  "quote": "Demo-Mag-1 showed a saturation magnetization of 5.0 emu/g at 10 K."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "metrics": {
+      "claims": 2,
+      "invalid_evidence": 0
+    }
+  },
+  {
+    "id": "demo-catalytic.01",
+    "data": {
+      "materials": [
+        {
+          "name": "Demo-Cat-1",
+          "evidence": [
+            {
+              "block_id": "main:0001",
+              "quote": "Demo-Cat-1 reached an overpotential of 250 mV at a current density of 10 mA/cm2."
+            }
+          ],
+          "measurements": [
+            {
+              "property": "overpotential",
+              "value": "250",
+              "unit": "mV",
+              "conditions": {
+                "current_density": "10 mA/cm2"
+              },
+              "origin": "experimental",
+              "evidence": [
+                {
+                  "block_id": "main:0001",
+                  "quote": "Demo-Cat-1 reached an overpotential of 250 mV at a current density of 10 mA/cm2."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "metrics": {
+      "claims": 2,
+      "invalid_evidence": 0
+    }
+  }
+]
