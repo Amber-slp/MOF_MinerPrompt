@@ -3,8 +3,9 @@
 [English](README.md)
 
 MOF-MinerPrompt 从金属有机框架文献抽取结构化材料记录，核对抽取证据，提供可检索的 MOF 数据库，并根据配体描述符预测铜基 MOF 的电导率类别。
+** 欢迎访问在线工具 [SimLDQM.cn](https://simldqm.cn/)。**
 
-出于版权原因，本仓库不公开原始文献测试材料。欢迎访问在线工具 [SimLDQM.cn](https://simldqm.cn/)。
+出于版权原因，本仓库不公开原始文献测试材料。
 
 ## 仓库目录
 
