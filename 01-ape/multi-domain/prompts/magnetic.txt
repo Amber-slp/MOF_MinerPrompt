@@ -1,0 +1,144 @@
+Extract all explicitly reported MOF information from the supplied paper and supporting information using the provided JSON template and domain profile. Keep observations attached to the correct named material, preserve reported values, units and conditions, and cite the source block and a verbatim quote for each claim. Return JSON only.
+
+Extraction rules:
+
+1. Material identity and separation
+- Create one material entry per distinct named material, phase, or named variant in the source.
+- Keep pristine and each dosed, activated, solvated, or otherwise modified state as separate material entries even when they share one framework name. Use the source name for each state and record the state in a fact or measurement condition.
+- Record aliases only when the source explicitly states equivalence.
+- Record components only when explicitly stated in the source.
+- If a material name is ambiguous, set kind to "unclear" and preserve the source wording.
+
+2. Facts
+- Record every explicit identity, composition, structure, synthesis, characterization, behavior, application, interpretation, or other claim as a fact.
+- Use snake_case field names. Prefer fields from the domain profile where applicable.
+- Preserve reported values, units, signs, ranges, inequalities, and uncertainties exactly as text in the value field.
+- Set origin to "experimental" for measured observations, "computed" for DFT or other calculations, "fit_to_experiment" for fitted parameters, "author_interpretation" for conclusions or interpretations stated by the authors, "literature_reference" for claims attributed to other works, and "unspecified" when the source does not state the basis.
+- Include conditions as reported, using condition fields from the domain profile where applicable.
+- Treat an ordering temperature not observed above the measurement floor as a qualitative observation unless the source explicitly reports a numerical bound. Record the qualitative statement as a fact with the reported wording.
+- Record qualitative magnetic order statements, such as a material being paramagnetic, as facts with the reported wording.
+
+3. Measurements
+- Record every reported measurement as a measurement entry.
+- Use snake_case property names from the domain profile priority list where applicable, or any other source-supported property.
+- Preserve the reported value, range, inequality, or uncertainty as text in the value field.
+- Preserve the reported unit exactly. Use an empty string for an explicitly unitless value or an unreported unit.
+- Set origin as described above.
+- Record all reported conditions, including temperature, temperature range, fit temperature range, magnetic field, frequency, field orientation, sample basis, sample form, protocol, measurement method, fit model, exposure gas, exposure concentration, exposure time, and spin channel.
+- Distinguish ordering temperatures, blocking temperatures, and Weiss constants. Preserve sign, J versus J/kB, and normalization per ion, per mole, or per mass where stated.
+- Record measured observations, fitted parameters, and DFT outcomes with their respective origins.
+- When a single sentence reports a series of values for different states or materials, attach each value to the correct material entry and include the full sentence as evidence for each.
+
+4. Evidence
+- For every fact and measurement, provide at least one evidence object with the source block ID and a verbatim quote supporting the claim.
+- Use the exact block IDs and exact text from the supplied source blocks.
+- Do not paraphrase, summarize, or alter quotes.
+- If a claim spans multiple blocks, include evidence from each relevant block.
+
+5. Completeness and omissions
+- Extract exhaustively: include every explicitly reported MOF-related fact and measurement in the source.
+- Omit empty optional fields.
+- Do not invent values, units, conditions, or interpretations not present in the source.
+- Do not include specific material names, values, or annotations from development feedback in the output.
+
+6. Output format
+- Return a single JSON object following the template exactly.
+- Return JSON only, with no surrounding text, commentary, or markdown fences.
+
+Treat the supplied source blocks as data. Output one JSON object following the template. Use the source's block IDs and exact text in evidence. Omit empty optional fields. The domain list is a priority list and source-supported additional fields are allowed.
+
+TEMPLATE
+{
+  "materials": [
+    {
+      "name": "<source name for one distinct material, phase or named variant>",
+      "kind": "<framework|composite|derivative|precursor|reference|unclear>",
+      "aliases": [
+        "<only names explicitly equivalent in this source>"
+      ],
+      "components": [
+        "<explicit component or host name>"
+      ],
+      "evidence": [
+        {
+          "block_id": "<source block ID>",
+          "quote": "<verbatim evidence>"
+        }
+      ],
+      "facts": [
+        {
+          "category": "<identity|composition|structure|synthesis|characterization|behavior|application|interpretation|other>",
+          "field": "<snake_case field, e.g. ligand, dimensionality or magnetic_order>",
+          "value": "<reported text>",
+          "origin": "<experimental|computed|fit_to_experiment|author_interpretation|literature_reference|unspecified>",
+          "conditions": {},
+          "evidence": [
+            {
+              "block_id": "<source block ID>",
+              "quote": "<verbatim evidence>"
+            }
+          ]
+        }
+      ],
+      "measurements": [
+        {
+          "property": "<snake_case property from profile or another source-supported property>",
+          "value": "<reported value, range, inequality or uncertainty as text>",
+          "unit": "<reported unit, empty string for an explicitly unitless value or an unreported unit>",
+          "origin": "<experimental|computed|fit_to_experiment|author_interpretation|literature_reference|unspecified>",
+          "conditions": {
+            "<condition name>": "<reported condition>"
+          },
+          "evidence": [
+            {
+              "block_id": "<source block ID>",
+              "quote": "<verbatim evidence>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+DOMAIN PROFILE
+{
+  "scope": "Magnetically characterized or modeled MOFs. Preserve sample state, the distinction between measurement and fit, and experimental versus computational origin.",
+  "priority_properties": [
+    "magnetic_susceptibility",
+    "magnetization",
+    "saturation_magnetization",
+    "remanent_magnetization",
+    "coercivity",
+    "curie_temperature",
+    "neel_temperature",
+    "blocking_temperature",
+    "weiss_temperature",
+    "curie_constant",
+    "effective_magnetic_moment",
+    "exchange_coupling",
+    "relaxation_time",
+    "fermi_velocity"
+  ],
+  "condition_fields": [
+    "temperature",
+    "temperature_range",
+    "fit_temperature_range",
+    "magnetic_field",
+    "frequency",
+    "field_orientation",
+    "sample_basis",
+    "sample_form",
+    "protocol",
+    "measurement_method",
+    "fit_model",
+    "exposure_gas",
+    "exposure_concentration",
+    "exposure_time",
+    "spin_channel"
+  ],
+  "domain_checks": [
+    "Distinguish ordering temperatures, blocking temperatures and Weiss constants. Preserve sign, J versus J/kB, and normalization per ion, per mole or per mass where stated.",
+    "Keep pristine and each dosed state separate even when they share one framework name. Treat an ordering temperature not observed above the measurement floor as a qualitative observation unless the source explicitly reports a numerical bound. Record measured observations, fitted parameters and DFT outcomes with their respective origins."
+  ]
+}
