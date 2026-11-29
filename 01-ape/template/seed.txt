@@ -1,1 +1,0 @@
-Extract all explicitly reported MOF information from the supplied paper and supporting information using the provided JSON template and domain profile. Keep observations attached to the correct named material, preserve reported values, units and conditions, and cite the source block and a verbatim quote for each claim. Return JSON only.
