@@ -14,7 +14,7 @@ python 01-ape/multi-domain/run_ape.py batch --input run/ape-input.json --output 
 python 01-ape/multi-domain/check_batch.py --input run/ape-input.json --extractions run/ape-output.json --output run/ape-checked.json
 ```
 
-The batch command uses the packaged prompts by default. The [conductive prompt](prompts/conductive.txt) is the original English extraction prompt. Its `MOF_name` array is converted to the batch output structure, and the original model response is saved in `raw`. To use prompts from a new optimization run, pass the optimization output directory with `--prompts`. The check command groups claims by source paper and material and records whether each quotation matches the referenced text block.
+The batch command uses the packaged prompts by default.  Its `MOF_name` array is converted to the batch output structure, and the original model response is saved in `raw`. To use prompts from a new optimization run, pass the optimization output directory with `--prompts`. The check command groups claims by source paper and material and records whether each quotation matches the referenced text block.
 
 For a replay using saved model output, see the [batch demo](../../06-demo/ape/README.md).
 
