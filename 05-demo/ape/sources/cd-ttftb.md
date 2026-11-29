@@ -1,0 +1,1 @@
+Subjecting a pellet of Cd2(TTFTB) to this procedure, both two- and four-contact probe devices were measured on the same sample, giving electrical conductivity values of 2.29 × 10−6 and 4.08 × 10−6 S/cm, respectively.
