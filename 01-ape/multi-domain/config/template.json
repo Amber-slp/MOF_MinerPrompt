@@ -1,0 +1,31 @@
+{
+  "materials": [
+    {
+      "name": "<source name for one distinct material, phase or named variant>",
+      "kind": "<framework|composite|derivative|precursor|reference|unclear>",
+      "aliases": ["<only names explicitly equivalent in this source>"],
+      "components": ["<explicit component or host name>"],
+      "evidence": [{"block_id": "<source block ID>", "quote": "<verbatim evidence>"}],
+      "facts": [
+        {
+          "category": "<identity|composition|structure|synthesis|characterization|behavior|application|interpretation|other>",
+          "field": "<snake_case field, e.g. ligand, dimensionality or magnetic_order>",
+          "value": "<reported text>",
+          "origin": "<experimental|computed|fit_to_experiment|author_interpretation|literature_reference|unspecified>",
+          "conditions": {},
+          "evidence": [{"block_id": "<source block ID>", "quote": "<verbatim evidence>"}]
+        }
+      ],
+      "measurements": [
+        {
+          "property": "<snake_case property from profile or another source-supported property>",
+          "value": "<reported value, range, inequality or uncertainty as text>",
+          "unit": "<reported unit, empty string for an explicitly unitless value or an unreported unit>",
+          "origin": "<experimental|computed|fit_to_experiment|author_interpretation|literature_reference|unspecified>",
+          "conditions": {"<condition name>": "<reported condition>"},
+          "evidence": [{"block_id": "<source block ID>", "quote": "<verbatim evidence>"}]
+        }
+      ]
+    }
+  ]
+}
