@@ -1,0 +1,6846 @@
+﻿Material name,Conductivity
+Fe₂(DOBDC)(DMF)₂,3.2e-7 S/cm
+Fe₂(DOBDC)(DMF)₂,4.8e-8 S/cm
+Fe₂(DSBDC)(DMF)₂,3.9e-6 S/cm
+Fe₂(DSBDC)(DMF)₂,5.8e-7 S/cm
+Fe₂(DSBDC)(DMF)₂,1.5e-9 S/cm
+Mn₂(DSBDC)(DMF)₂,2.5e-12 S/cm
+Mn₂(DSBDC)(DMF)₂,1.2e-12 S/cm
+"Fe(1,2,3-triazolate)₂",7.7e-5 S/cm
+"Fe(1,2,3-triazolate)₂",3.0e-6 S/cm
+"Fe(1,2,3-triazolate)₂",1.0e-3 S/cm
+"Fe(1,2,3-triazolate)₂",0.3 S/cm
+Fe₂(BDP)₃,3.5e-7 S/cm
+Fe₂(BDP)₃,9.6e-3 S/cm
+Fe₂(BDP)₃,0.025 S/cm
+Co2(AnBHB),4e-8 S/cm
+Mg2(AnBHB),5e-9 S/cm
+Mn2(AnBHB),3e-8 S/cm
+Ni2(AnBHB),4e-7 S/cm
+Zn2(AnBHB),6e-8 S/cm
+"Cd(1,2,3-triazolate)2",1.4e-13 S/cm
+"Co(1,2,3-triazolate)2",5.1e-14 S/cm
+Cu3(HOTP)2,1.5 S/cm
+Cu3(HOTP)2,0.5 S/cm
+Cu3(HOTP)2,0.29 S/cm
+Cu3(HOTP)2,0.21 S/cm
+Cu3(HOTP)2,0.045 S/cm
+Cu3(HOTP)2,0.027 S/cm
+Cu3(HOTP)2,0.02 S/cm
+Cu3(HOTP)2,0.02 S/cm
+Cu3(HOTP)2,0.02 S/cm
+Cu3(HOTP)2,0.01 S/cm
+Cu3(HOTP)2,0.0076 S/cm
+Cu3(HOTP)2,0.003 S/cm
+Cu3(HOTP)2,0.002 S/cm
+Co9(HOTP)4,0.1 S/cm
+Co9(HOTP)4,0.032 S/cm
+Co9(HOTP)4,0.0033 S/cm
+Co9(HOTP)4,0.002 S/cm
+Ni9(HOTP)4,0.01 S/cm
+Ni9(HOTP)4,0.0068 S/cm
+Ni9(HOTP)4,0.006 S/cm
+Ni9(HOTP)4,0.0011 S/cm
+Ni9(HOTP)4,0.00016 S/cm
+Ni9(HOTP)4,0.0000027 S/cm
+Fe3(HOTP)2,0.003 S/cm
+Fe3(HOTP)2,0.0001 S/cm
+La1+x(HOTP),0.00082 S/cm
+Nd1+x(HOTP),8.0e-4 S/cm
+Ho1+x(HOTP),0.053 S/cm
+Yb1+x(HOTP),0.010 S/cm
+Cu3(HOB)2,7.3e-8 S/cm
+Cu2[Cu(OPc)],1e-7 S/cm
+Cu2[Ni(OPc)],0.0313 S/cm
+Cu2[Ni(ONPc)],0.0178 S/cm
+Ni[Ni(OPc)],7.22e-4 S/cm
+KFe[Fe(OPc)],0.0143 S/cm
+KFe[Fe(OPc)],1e-5 S/cm
+Pt3(THT)2,3.86e-4 S/cm
+Pt3(THT)2,2.47e-4 S/cm
+Pt3(THT)2,1.09e-4 S/cm
+Co3(THT)2,1.39e-3 S/cm
+Fe3(THT)2,0.034 S/cm
+Ni3(BHT)2,0.15 S/cm
+Ni3(BHT)2,2.80 S/cm
+Ni3(BHT)2,160 S/cm
+Cu3(BHT),1580 S/cm
+Cu3(BHT),280 S/cm
+Ag3(BHT)2,363 S/cm
+Ag3(BHT)2,250 S/cm
+Ag3(BHT)2,50 S/cm
+Ag3(BHT)2,0.073 S/cm
+Au3(BHT)2,2500 S/cm
+Au3(BHT)2,1.12e-4 S/cm
+Ni₃(HITP)₂,0.3-0.9 S/m
+Ni₃(HITP)₂,0.9-1.7 S/m
+Fe(ox)·2H₂O,1.3e-5 S cm⁻¹
+Fe(ox)·2H₂O,<1e-10 S cm⁻¹
+Mn(dhbq)·2H₂O,4e-5 S cm⁻¹
+[Zn(HPO₄)(H₂PO₄)₂](ImH₂)₂,2.6e-4 S cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,8e-3 S cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,6e-6 S cm⁻¹
+[Zn(H₂PO₄)₂(TzH)₂]ₙ,1.2e-4 S cm⁻¹
+[Zn(H₂PO₄)₂(TzH)₂]ₙ,1.1e-4 S cm⁻¹
+[Zn(H₂PO₄)₂(TzH)₂]ₙ,2.9e-6 S cm⁻¹
+Cu-TCPP,3.9e-3 S cm⁻¹
+MIL-53(Al),2.3e-8 S cm⁻¹
+MIL-53(Al),2.3e-9 S cm⁻¹
+MIL-53(Al),4.2e-7 S cm⁻¹
+MIL-53(Al),2.0e-6 S cm⁻¹
+MIL-53(Fe),2.0e-6 S cm⁻¹
+In-5TIA,2.2e-4 S cm⁻¹
+Cd-5TIA,3.61e-3 S cm⁻¹
+Zn-5sipH-bpy (Compound 1),3.9e-4 S cm⁻¹
+MIL-53(Al),2.3×10⁻⁸ S cm⁻¹
+MIL-53(Al)-(BDC-OH),4.2×10⁻⁷ S cm⁻¹
+MIL-53(Al)-(BDC-NH₂),2.3×10⁻⁹ S cm⁻¹
+MIL-53(Al)-(COOH)₂,2.0×10⁻⁶ S cm⁻¹
+MIL-53(Fe)-(COOH)₂,2.0×10⁻⁶ S cm⁻¹
+UiO-66,4.3×10⁻⁶ S cm⁻¹
+UiO-66-(SH)₂,2.5×10⁻⁵ S cm⁻¹
+MIL-53(Al)-(COOH)_2,2.0×10^-6 S cm^-1
+In-5TIA,5.35×10^-5 S cm^-1
+Cd-5TIA,3.61×10^-3 S cm^-1
+MIL-53(Al)-(BDC-OH),4.2×10^-7 S cm^-1
+Fe(ox)·2H₂O,1.3e-5 S cm⁻¹
+Mn(dhbq)·2H₂O,4.0e-5 S cm⁻¹
+[Zn(HPO₄)(H₂PO₄)₂](ImH₂)₂,2.6e-4 S cm⁻¹
+CuHHTP,5.1e-5 S m⁻¹
+Cu2O@CuHHTP,4.3e-6 S m⁻¹
+Cu₃(HHTP)₂,1.5e-7 S cm⁻¹
+Cu₃(HHTP)₂,1.0e-2 S cm⁻¹
+Cu₃(HHTP)₂,3.0e-3 S cm⁻¹
+Cu₃(HHTP)₂,2.0e-3 S cm⁻¹
+Cu₃(HHTP)₂,2.0e-2 S cm⁻¹
+Cu₃(HHTP)₂,4.5e-2 S cm⁻¹
+Cu₃(HHTP)₂,2.7e-2 S cm⁻¹
+Cu₃(HHTP)₂,0.09-0.1 S cm⁻¹
+Cu₃(HHTP)₂,0.29 S cm⁻¹
+Cu₃(HHTP)₂,1.0e-4 S cm⁻¹
+Ni₉(HHTP)₄,0.21 S cm⁻¹
+Ni₉(HHTP)₄,1.5 S cm⁻¹
+Ni₉(HHTP)₄,0.5 S cm⁻¹
+Ni₉(HHTP)₄,6.0e-3 S cm⁻¹
+Ni₉(HHTP)₄,1.0e-2 S cm⁻¹
+Ni₉(HHTP)₄,0.1 S cm⁻¹
+Ni₉(HHTP)₄,0.26 S cm⁻¹
+Ni₉(HHTP)₄,6.8e-3 S cm⁻¹
+Ni₉(HHTP)₄,0.21 S cm⁻¹
+Ni₉(HHTP)₄,1.5 S cm⁻¹
+Ni₉(HHTP)₄,0.5 S cm⁻¹
+Ni₉(HHTP)₄,6.0e-3 S cm⁻¹
+Ni₉(HHTP)₄,1.0e-2 S cm⁻¹
+Ni₉(HHTP)₄,0.1 S cm⁻¹
+Ni₉(HHTP)₄,0.26 S cm⁻¹
+Ni₉(HHTP)₄,6.8e-3 S cm⁻¹
+Co₉(HHTP)₄,1.1e-3 S cm⁻¹
+Co₉(HHTP)₄,1.6e-4 S cm⁻¹
+Co₉(HHTP)₄,2.0e-3 S cm⁻¹
+Co₉(HHTP)₄,2.7e-6 S cm⁻¹
+Co₉(HHTP)₄,3.2e-2 S cm⁻¹
+Co₉(HHTP)₄,3.3e-3 S cm⁻¹
+Cu₃(HHB)₂,7.8e-8 S cm⁻¹
+Cu₃(HHB)₂,0.22-15e-8 S cm⁻¹
+Cu₃(HHB)₂,7.8e-8 S cm⁻¹
+Cu₃(HHB)₂,0.22e-8 to 15e-8 S cm⁻¹
+Co₉(HHTP)₄,1.1e-3 S cm⁻¹
+Co₉(HHTP)₄,1.6e-4 to 2.0e-3 S cm⁻¹
+Co₉(HHTP)₄,2.7e-6 S cm⁻¹
+Co₉(HHTP)₄,3.2e-2 S cm⁻¹
+Co₉(HHTP)₄,3.3e-3 S cm⁻¹
+Ni₉(HHTP)₄,0.21 S cm⁻¹
+Ni₉(HHTP)₄,1.5 S cm⁻¹
+Ni₉(HHTP)₄,0.5 S cm⁻¹
+Ni₉(HHTP)₄,6.0e-3 S cm⁻¹
+Ni₉(HHTP)₄,1.0e-2 S cm⁻¹
+Ni₉(HHTP)₄,0.1 S cm⁻¹
+Ni₉(HHTP)₄,0.26 S cm⁻¹
+Ni₉(HHTP)₄,6.8e-3 S cm⁻¹
+Cu₃(HHTP)₂,2.2e-9 S cm⁻¹
+Cu₃(HHTP)₂,1.5e-7 S cm⁻¹
+Cu₃(HHTP)₂,1.0e-2 S cm⁻¹
+Cu₃(HHTP)₂,3.0e-3 S cm⁻¹
+Cu₃(HHTP)₂,2.0e-3 S cm⁻¹
+Cu₃(HHTP)₂,2.0e-2 S cm⁻¹
+Cu₃(HHTP)₂,4.5e-2 S cm⁻¹
+Cu₃(HHTP)₂,2.7e-2 S cm⁻¹
+Cu₃(HHTP)₂,0.09-0.1 S cm⁻¹
+Cu₃(HHTP)₂,2.0e-2 S cm⁻¹
+Cu₃(HHTP)₂,0.29 S cm⁻¹
+Cu₃(HHTP)₂,1.0e-4 S cm⁻¹
+Cu3HHTP2,0.2 S cm⁻¹
+Cu3HHTP2,1.5 S cm⁻¹
+Cu3HHTP2,0.5 S cm⁻¹
+Ni3HITP2,2 S cm⁻¹
+Ni3HITP2,40 S cm⁻¹
+Ni3HITP2,150 S cm⁻¹
+Co3HIB2,1.57 S cm⁻¹
+Fe3HTTP2,0.2 S cm⁻¹
+Co3HTTP2,0.032 S cm⁻¹
+Fe3HTTP2·3NH4,0.034 S cm⁻¹
+PTC-Fe,10 S cm⁻¹
+Cu3HHB2,7.3e-8 S cm-1
+Cu3HSB,110 S cm-1
+La-HHTP,8.2e-4 S cm-1
+Nd-HHTP,8.0e-4 S cm-1
+Ho-HHTP,0.053 S cm-1
+Yb-HHTP,0.01 S cm-1
+Pt3HTTP2,3.8e-6 S cm-1
+Ni3HITP2,2 S cm⁻¹
+Ni3HITP2,40 S cm⁻¹
+Ni3HITP2,150 S cm⁻¹
+Cu3HITP2,0.2 S cm⁻¹
+PTC-Fe,10 S cm⁻¹
+K3Fe2[PcFe-O8],2e-5 S cm⁻¹
+Cu[Cu(pdt)2],6e-4 S cm⁻¹
+NiPc-NiO4,4.8e-5 S m⁻¹
+Co-HHTP,>10^-3 S cm^-1
+Ni₃(HITP)₂,5000 S m^-1
+Cu-DBC,1.0 S m^-1
+Ni₃(Ni₃·HAHATN)₂,2 S cm^-2
+Cu-BHT,1580 S cm⁻¹
+Co-HAB,1.57 S cm⁻¹
+Cu-HITP,>5000 S m⁻¹
+(H₂NMe₂)₂Fe₂(Cl₂dhbq)₃,2.6×10⁻³ S cm⁻¹
+(H₂NMe₂)₄Fe₃(Cl₂dhbq)₃(SO₄)₂,8.4×10⁻⁵ S cm⁻¹
+Cu-THQ,1.5e-7 S cm⁻¹
+Ni₃(HITP)₂,1.3e-3 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Ni₃(HITP)₂,50 S cm⁻¹
+Ni₃(HITP)₂,3720 S m⁻¹
+Cu₃(HITP)₂,0.2 S cm⁻¹
+Cu₃(HHTP)₂,0.02 S cm⁻¹
+Cu₃(HHTP)₂,0.29 S cm⁻¹
+Cu₃(HHTP)₂,1.5 S cm⁻¹
+Cu-DBC,1.0 S m⁻¹
+Fe(tri)₂(BF₄)₀.₃₃,0.3 S cm⁻¹
+K₀.₉₈Fe₂(BDP)₃,0.025 S cm⁻¹
+Cd₂(TTFTB),2.86e-4 S cm⁻¹
+Zn₂(TTFTB),3.95e-6 S cm⁻¹
+Mn₂(TTFTB),8.64e-5 S cm⁻¹
+Co₂(TTFTB),1.49e-5 S cm⁻¹
+Fe₂(DSBDC)(DMF)₂,3.9e-6 S cm⁻¹
+Fe₂(DOBDC)(DMF)₂,3.2e-7 S cm⁻¹
+Mn₂(DSBDC)(DMF)₂,2.5e-12 S cm⁻¹
+Mn₂(DOBDC)(DMF)₂,3.9e-13 S cm⁻¹
+Ti3C2Tx MXene,340.5 S/cm
+Cu-DBC,1.2e-2 S m⁻¹
+Cu[Cu(pdt)2],6e-4 S cm⁻¹
+Ni₃(HITP)₂,58.8 S cm⁻¹
+Ni₃(HITP)₂,2 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Cu₃(HHTP)₂,0.02 S cm⁻¹
+Co₃(HITP)₂,11.5 S cm⁻¹
+Co₃(HITP)₂,67.8 S cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,8e-3 S cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,7e-5 S cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,1e-12 S cm⁻¹
+BUT-8(Cr)A,6.35e-3 S cm⁻¹
+BUT-8(Cr)A,4.19e-6 S cm⁻¹
+BUT-8(Cr)A,7.61e-2 S cm⁻¹
+BUT-8(Cr)A,4.63e-2 S cm⁻¹
+"[Al(μ₂-OH)(1,4-ndc)]ₙ",2.2e-5 S cm⁻¹
+β-PCMOF2(Tz)ₓ,2e-4 S cm⁻¹
+β-PCMOF2(Tz)ₓ,5e-4 S cm⁻¹
+β-PCMOF2(Tz)ₓ,4e-4 S cm⁻¹
+[Zn(HPO₄)(H₂PO₄)₂](ImH₂)₂,2.3e-4 S cm⁻¹
+Co-HAB,70 S cm⁻¹
+Ni-PTC,9 S cm⁻¹
+Co-PTC,45 S cm⁻¹
+Cu-BHT,1414 S cm⁻¹
+Cu-BHT,1005-1532 S cm⁻¹
+Ag₃(BHT)₂,363 S cm⁻¹
+Au₃(BHT)₂,9.15×10⁻⁵ S cm⁻¹
+Cr-MIL-88B,6.0E-3 S cm⁻¹
+Cr-MIL-88B-PESA,4.50E-2 S cm⁻¹
+Cr-MIL-88B-PSA,1.58E-1 S cm⁻¹
+HKUST-1,1.5E-6 S cm⁻¹
+HKUST-1,0.2E-6 S cm⁻¹
+Fe-MOF,2.56E-5 S cm⁻¹
+Fe-MOF,1.25E-4 S cm⁻¹
+NiPc-NiO4,4.8e-5 S m⁻¹
+Ni₃(HITP)₂,58.8 S cm⁻¹
+Ni₃(HITP)₂,2 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Mn₃(HITP)₂,44.9 S cm⁻¹
+Ni3HHTP2,2 S/cm
+Cu3HHTP2,2 S/cm
+Cu3HITP2,2.0e-2 S/cm
+MIL-88B,6.0e-3 S cm⁻¹
+Cr-MIL-88B,6.0e-3 S cm⁻¹
+Cr-MIL-88B-PESA,4.50e-2 S cm⁻¹
+Cr-MIL-88B-PSA,1.58e-1 S cm⁻¹
+HKUST-1,1.5e-6 S cm⁻¹
+HKUST-1,0.2e-6 S cm⁻¹
+HKUST-1,0.2e-6 S cm⁻¹
+Fe-MOF,2.56e-5 S cm⁻¹
+Fe-MOF,1.25e-4 S cm⁻¹
+Cu₃(HITP)₂,0.2 S/cm
+Ni₃(HITP)₂,2 S/cm
+MIL-53(Al),2.3e-8 S cm⁻¹
+MIL-53(Al)-(NH₂),4.1 × 10-8 S cm⁻¹
+MIL-53(Al)-(NH₂),4.1e-8 S cm⁻¹
+MIL-53(Al)-(OH),4.2e-7 S cm⁻¹
+MIL-53(Al)-(OH),1.9e-6 S cm⁻¹
+MIL-53(Fe)-(COOH)₂,2.0e-6 S cm⁻¹
+MIL-53(Fe)-(COOH)₂,7.0e-6 S cm⁻¹
+UiO-66(SH)₂,1.0e-6 S cm⁻¹
+UiO-66(SO₃H)₂,1.4e-2 S cm⁻¹
+UiO-66(SO₃H)₂,8.4e-2 S cm⁻¹
+Cu₃(HHTP)₂,0.002 S cm⁻¹
+Cu₃(HHTP)₂,0.02 S cm⁻¹
+Ni₃(HHTP)₂,0.1 S cm⁻¹
+Ni₃(HHTP)₂,4×10⁴ S m⁻¹
+Cu₃(HITP)₂,0.2 S cm⁻¹
+MIL-53(Al),2.3e-8 S cm⁻¹
+MIL-53(Al),1.25e-4 S cm⁻¹
+MIL-53(Al)-(NH₂),2.3e-9 S cm⁻¹
+MIL-53(Al)-(NH₂),4.1e-8 S cm⁻¹
+MIL-53(Al)-(OH),4.2e-7 S cm⁻¹
+MIL-53(Al)-(OH),1.9e-6 S cm⁻¹
+MIL-53(Fe)-(COOH)₂,2.0e-6 S cm⁻¹
+MIL-53(Fe)-(COOH)₂,7.0e-6 S cm⁻¹
+UiO-66(SH)₂,1.0e-6 S cm⁻¹
+UiO-66(SO₃H)₂,1.4e-2 S cm⁻¹
+UiO-66(SO₃H)₂,8.4e-2 S cm⁻¹
+Mg₂H₆(H₃O)(TTFTB)₃,1.58e-5 S cm⁻¹
+Mg₂H₆(H₃O)(TTFTB)₃,1.03e-4 S cm⁻¹
+Mg₂H₆(H₃O)(TTFTB)₃,6.8e-5 S cm⁻¹
+Mg₂H₆(H₃O)(TTFTB)₃,5.1e-4 S cm⁻¹
+MOF-808,3e-4 S cm⁻¹
+Cu[Cu(pdt)₂],2.6e-6 S cm⁻¹
+MIL-101(Cr)⊃PEDOT,10-8-10-3 S cm⁻¹
+MIL-101(Cr)⊃PEDOT,1.1e-3 S cm⁻¹
+Cu-BHT,231 S cm⁻¹
+Cu[Cu(pdt)₂],2.6e-6 S cm⁻¹
+MIL-101(Cr)⊃PEDOT,1.1e-3 S cm⁻¹
+Co-MOF-74-TTF,increased compared to pristine Co-MOF-74 S cm⁻¹
+Fe-BTC,1.51e-3 S cm⁻¹
+Cu[Cu(pdt)₂],2.6e-6 S cm⁻¹
+UiO-66,0.12 S/cm
+CoPc-Cu-NH,5.79e-2 S/cm
+CoPc-Cu-O,2.12e-2 S/cm
+NiPc-Cu-NH,2.73e-3 S/cm
+0% UIO-66@OPBI,0.050 S cm⁻¹
+Zr-BPDC-2SO3H,2.65e-4 S cm⁻¹
+Zr-BPDC-2SO3H,1.68e-4 S cm⁻¹
+Zr-BPDC-2SO3H,5.54e-5 S cm⁻¹
+Zr-BPDC-2SO3H,1.9e-4 S cm⁻¹
+40% UIO-66@OPBI,0.092 S cm⁻¹
+phytic@MIL-101,0.228 S·cm⁻¹
+phytic@MIL-101,0.0608 S·cm⁻¹
+phytic@MIL-101,0.000763 S·cm⁻¹
+CPO-27-Mg,0.011 S·cm⁻¹
+MIL-53(Al),0.00986 S·cm⁻¹
+ZIF-8@GO,0.21 S·cm⁻¹
+ZIF-8@GO,0.25 S·cm⁻¹
+MOF-C1,1.3e-2 S·cm⁻¹
+Eu-MOF,4.45e-2 S·cm⁻¹
+MOF-L1,8.89e-7 S·cm⁻¹
+MOF-L2,7.43e-7 S·cm⁻¹
+AMA (amino-MIL-53(Al)),0.092 S·cm⁻¹
+MOF-bpy,1.27e-3 S·cm⁻¹
+MOF-bpy,2.6e-2 S·cm⁻¹
+V2CTx-PMOF,2.76e-4 to 7.96e-4 S cm⁻¹
+Cu-CAT,1.8e-1 S m⁻¹
+Ni₂[CuPc(NH)₈],0.8 S m⁻¹
+Cu₃(HHTP)₂,0.2 S cm⁻¹
+NU-1000,<10^-14 S/cm
+NU-901,<10^-14 S/cm
+NU-901,10^-3 S/cm
+C60@NU-901,10^-3 S/cm
+C60@NU-901,11 orders of magnitude (unit not reported)
+NiCB@NU-1000,2.7×10^-7 S/cm
+Cu-HHTQ,5e-3 S cm⁻¹
+Cu-HHTQ,2.6e-2 S cm⁻¹
+SIM-modified NU-1000 (tin oxide),2×10^-7 S/cm
+NU-1000,10⁻¹² to 10⁻¹¹ S/cm
+Ni₃(HITP)₂,5000 S/m
+Ni-CAT,4.63e-1 S cm⁻¹
+Ni₂[CuPc(NH)₈],0.01 S m⁻¹
+Cu-THQ,0.2 S/m
+Zr-TCPBP,2.4e-6 S/cm
+Zr-TCPBP,5.8e-4 S/cm
+Zr-TCPBP,1.2e-3 S/cm
+Co₃(HITP)₂,1150 S m⁻¹
+Cu₂(TCPP),0.007 S cm⁻¹
+Cu₂(TCPP),5.4e-4 S cm⁻¹
+Cu₂(TCPP),1.1e-4 S cm⁻¹
+Cu₃(HHTP)₂,3.3 mS cm⁻¹
+Co₃(HHTP)₂,2.8 mS cm⁻¹
+Ni₃(HHTP)₂,5.2 mS cm⁻¹
+Cu[Cu(pdt)2],6e-4 S/cm
+(NH4)2(Hadp)[Zn2(ox)3]·3H2O,1e-2 S/cm
+Cu3(HHTP)2,0.01-0.04 S/cm
+Co3(HHTP)2,7.58e-3 S/cm
+Ni3(HHTP)2,1e-3 S/cm
+Ni-HTP,0.0017 S/cm
+Cu3(HITP)2,0.2 S/cm
+Mg3(HITP)2,0.11 S/m
+NiII-NCF,11.0 mS m⁻¹
+NiIII-NCF,18.0 mS m⁻¹
+Cu₃(BTC)₂ (HKUST-1),7e-2 S cm⁻¹
+K₁.₂Ru₃.₆[Ru(CN)₆]₃·16H₂O,5.7e-3 S cm⁻¹
+Fe(II)(C₂N₃H₂)₂,0.77e-4 S cm⁻¹
+Fe(II)(C₂N₃H₂)₂,1e-3 S cm⁻¹
+[Fe(tri)₂(BF₄)x],increased by 8 orders of magnitude S cm⁻¹
+Fe₂(BDT)₃,>1 S cm⁻¹
+Fe₂(BDP)₃,2.5e-2 S cm⁻¹
+CoPIZA,3.62e-8 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,2500 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Ni₃(HITP)₂,58.5 S cm⁻¹
+Ni₃(HITP)₂,150 S cm⁻¹
+Fe₃(HTTP)₂(NH₄)₃,3.4e-2 S cm⁻¹
+Cu-CAT-1,1.1e-3 S cm⁻¹
+Cu-CAT-1,0.2 S cm⁻¹
+Cu-CAT-1,2e-2 S cm⁻¹
+Cu-CAT-1,1e-4 S cm⁻¹
+Cu-CAT-1,4.5e-2 S cm⁻¹
+Cu-CAT-1,1.5 S cm⁻¹
+Cu-CAT-1,0.5 S cm⁻¹
+Cu-CAT-1,0.29 S cm⁻¹
+Cu-CAT-1,0.21 S cm⁻¹
+Co-CAT-1,2.7e-6 S cm⁻¹
+Co-CAT-1,3.3e-3 S cm⁻¹
+Zr6O4(OH)4.6(p-BDC)5.7,1.30e-5 S cm-1
+Zr6O4(OH)5.6(p-BDC)5.2,6.61e-5 S cm-1
+Zr6O4(OH)6.8(p-BDC)4.6,1.01e-4 S cm-1
+Zr6O4(OH)4(p-BDC)5.3(O2CCH3)1.4,2.75e-5 S cm-1
+Zr6O4(OH)4.8(p-BDC)5.6,2.63e-4 S cm-1
+Zr6O4(OH)6(p-BDC)5,6.93e-3 S cm-1
+Zr6O4(OH)8(p-BDC-SO3H)4.2·67H2O,1.93e-3 S cm-1
+Zr6O4(OH)8(p-BDC-SO3H)4·65H2O,2.40e-3 S cm-1
+Zr6O4(OH)8(p-BDC-SO3H)4·80H2O,5.62e-3 S cm-1
+ZnNDI,2e-7 S cm⁻¹
+Fe₃(HTTP)₂(NH₄)₃,3.4e-2 S cm⁻¹
+Fe-PTC,10 S cm⁻¹
+Cu-HHTX,8.4e-4 S cm⁻¹
+Cu-DBC,1e-2 S cm⁻¹
+Ni-NiPc-NH,0.2 S cm⁻¹
+Ni-COF,1.3e-2 S cm⁻¹
+Ni₃(HiTP)₂,4000-5000 S/m
+[(CH3)2NH2][In(m-TTFTB)]·DMF·5H2O (1),5.57e-10 S cm⁻¹
+[(CH3)2NH2][In(m-TTFTB)]·DMF·5H2O (1),6.66e-4 S cm⁻¹
+[(CH3)2NH2][In(m-TTFTB)]·DMF·5H2O (1),7.39e-3 S cm⁻¹
+[(CH3)2NH2][In(m-TTFTB)]·DMF·5H2O (1),4.05e-3 S cm⁻¹
+[(CH3)2NH2][In(m-TTFTB)]·DMF·5H2O (1),9.65e-10 S cm⁻¹
+[(CH3)2NH2][In(TTFOC)]·5DMF·13H2O (2),2.58e-6 S cm⁻¹
+[(CH3)2NH2][In(TTFOC)]·5DMF·13H2O (2),1.30e-2 S cm⁻¹
+[(CH3)2NH2][In(TTFOC)]·5DMF·13H2O (2),1.69e-2 S cm⁻¹
+[(CH3)2NH2][In(TTFOC)]·5DMF·13H2O (2),3.39e-3 S cm⁻¹
+[(CH3)2NH2][In(TTFOC)]·5DMF·13H2O (2),5.95e-6 S cm⁻¹
+[(CH3)2NH2][In(TTFOC)]·5DMF·13H2O (2),4.05e-3 S cm⁻¹
+[(CH3)2NH2][In(TTFOC)]·5DMF·13H2O (2),1.69e-8 S cm⁻¹
+[(CH3)2NH2][In(TTFOC)]·5DMF·13H2O (2),5.56e-6 S cm⁻¹
+ZIF-67/G,25.9 S/m
+Ni-MIM,0.54 S/m
+Ni-BDC,0.12 S/m
+Ni-BDC,0.51 S/m
+Ni-based hexagonal MOF,0.39 S/m
+Ni-based hexagonal MOF,0.74 S/m
+Ni-based hexagonal MOF,0.96 S/m
+Cu₃(HOTP)₂,0.2 S/cm
+Ni₃(HOTP)₄,0.1 S/cm
+Co₃(HOTP)₄,0.003 S/cm
+Ni₃(HITP)₂,0.2 S/cm
+Ni₃(HITP)₂,40 S/cm
+Co₃(THT)₂,0.0014 S/cm
+Fe₃(THT)₂,0.034 S/cm
+Fe₂(DOBDC),3.2e-7 S/cm
+Mn₂(DOBDC),3.9e-13 S/cm
+Ni3(HITP)2,2 S cm⁻¹
+Ni3(HITP)2,40 S cm⁻¹
+Ni3(HITP)2,5000 S m⁻¹
+Ni3(HITP)2,2 S cm⁻¹
+Ni3(HITP)2,40 S cm⁻¹
+Ni3(HITP)2,5000 S m⁻¹
+[Fe₂(dhbq)₃]²⁻,0.16 S/cm
+FeTHQ,0.003 S/cm
+Y-HOTP,orders of magnitude lower than 2D structures S/cm
+Eu-HOTP,orders of magnitude lower than 2D structures S/cm
+La-HOTP,orders of magnitude lower than 2D structures S/cm
+Fe₂(DSBDC),3.9e-6 S/cm
+Mn₂(DSBDC),2.5e-12 S/cm
+Cu[Cu(pdt)2],6e-4 S cm⁻¹
+Ni3(BHT)2,160 S cm⁻¹
+Pt3(HTTP)2,1e-6 S cm⁻¹
+Pd3(BHT)2,2.8e-2 S cm⁻¹
+Cu3(BHT)2,1580 S cm⁻¹
+In-TTFOC,1.30e-2 S cm⁻¹
+Cu₃(HITP)₂,0.14 S cm⁻¹
+Ni3(BHT)2,160 S cm⁻¹
+Pt3(HTTP)2,1.0E-6 S cm⁻¹
+Pd3(BHT)2,2.8E-2 S cm⁻¹
+Cu3(BHT)2,1580 S cm⁻¹
+In-TTFOC,1.30E-2 S cm⁻¹
+Co₃(HHTP)₂,3.2e-2 S cm⁻¹
+Co₃(HHTP)₂,3.3e-3 S cm⁻¹
+Co₃(HHTP)₂,2.7e-3 S cm⁻¹
+Co₃(HHTP)₂,2.0e-3 S cm⁻¹
+Ni3(HITP)2,40 S cm⁻¹
+Co3(HITP)2,1150 S m⁻¹
+Ni3(Ni3-HAHATN)2,2 S cm⁻¹
+Cu_3(HHTP)_2,0.2 S cm⁻¹
+Cu_3(HHTP)_2,10^-4 S cm⁻¹
+Co-HAB,1.57 S cm⁻¹
+Ni-HAB,700 S cm⁻¹
+Cu-HAB,1400 S cm⁻¹
+Cu[Cu(pdt)2],6.00E-4 S cm⁻¹
+MOF-801,1.88E-3 S cm⁻¹
+NiPc-MOF_AED,0.2 S cm⁻¹
+Zn₂(TTFTB),3.95e-6 S cm⁻¹
+Cd₂(TTFTB),2.86e-4 S cm⁻¹
+NNU-27,1.3e-3 S cm⁻¹
+Cu-HAB,11 S m⁻¹
+Co-HAB,1.57 S cm⁻¹
+MOF-525,3×10⁻⁴ S cm⁻¹
+MOF-808,2.1×10⁻⁴ S cm⁻¹
+UiO-66-NH₂,2.3e-7 S cm⁻¹
+MOF-808,4.56e-3 S·cm⁻¹
+MOF-808,1.63e-2 S·cm⁻¹
+MOG-MOF-808,1.35e-2 S·cm⁻¹
+MOG-MOF-808,3.06e-2 S·cm⁻¹
+UiO-66,5.30e-5 S·cm⁻¹
+UiO-66,3.36e-4 S·cm⁻¹
+MOG-UiO-66,3.89e-3 S·cm⁻¹
+MOG-UiO-66,1.23e-2 S·cm⁻¹
+HKUST-1,1.65e-5 S·cm⁻¹
+HKUST-1,7.20e-5 S·cm⁻¹
+MOG-HKUST-1,9.74e-5 S·cm⁻¹
+MOG-HKUST-1,1.15e-3 S·cm⁻¹
+ZIF-8,6.53e-7 S·cm⁻¹
+ZIF-8,7.69e-5 S·cm⁻¹
+MOG-ZIF-8,9.02e-6 S·cm⁻¹
+MOG-ZIF-8,4.01e-5 S·cm⁻¹
+Cu₃(HHTP)₂,1.97e-3 S cm⁻¹
+ZIF-8,1.4 S/m
+ZIF-8,1.9 S/m
+ZIF-8,2.5 S/m
+ZIF-8,3.1 S/m
+[Mn(H₂BBT)₂(H₂O)₂]ₙ,9.39e-7 S/cm
+[Mn(H₂BBT)₂(H₂O)₂]ₙ,1.13e-6 S/cm
+[Mn(H₂BBT)₂(H₂O)₂]ₙ,1.19e-6 S/cm
+[Mn(H₂BBT)₂(H₂O)₂]ₙ,1.26e-6 S/cm
+[Mn(H₂BBT)₂(H₂O)₂]ₙ,1.66e-6 S/cm
+[Mn(H₂BBT)₂(H₂O)₂]ₙ,3.60e-6 S/cm
+[Mn(H₂BBT)₂(H₂O)₂]ₙ,6.38e-6 S/cm
+[Mn(H₂BBT)₂(H₂O)₂]ₙ,1.69e-5 S/cm
+[Cd(H₂BBT)₂]ₙ,2.87e-6 S/cm
+[Cd(H₂BBT)₂]ₙ,3.05e-6 S/cm
+[Cd(H₂BBT)₂]ₙ,3.31e-6 S/cm
+[Cd(H₂BBT)₂]ₙ,3.47e-6 S/cm
+[Cd(H₂BBT)₂]ₙ,3.39e-6 S/cm
+[Cd(H₂BBT)₂]ₙ,4.65e-6 S/cm
+[Cd(H₂BBT)₂]ₙ,8.97e-6 S/cm
+[Cd(H₂BBT)₂]ₙ,1.79e-4 S/cm
+InOF-1,6.13e-7 S/cm
+InOF-1,3.71e-6 S/cm
+InOF-1,1.80e-5 S/cm
+InOF-1,1.93e-3 S/cm
+InOF-1,2.34e-3 S/cm
+InOF-1,7.86e-3 S/cm
+NiOF-1,2.25e-7 S/cm
+NiOF-1,4.38e-6 S/cm
+NiOF-1,3.07e-5 S/cm
+NiOF-1,8.18e-3 S/cm
+NiOF-1,1.09e-2 S/cm
+NiOF-1,3.41e-2 S/cm
+Cu-MOF,0.95e-6 S cm⁻¹
+Cu-MOF,1.91e-6 S cm⁻¹
+Cu-MOF@PP-0,1.10e-5 S cm⁻¹
+Cu-MOF@PP-0,3.71e-5 S cm⁻¹
+Ni-MOF,~10⁻¹⁰ S m⁻¹
+Mg-MOF-74,1.5e-9 S/cm
+Mg-MOF-74,2.6e-4 S/cm
+Mg-MOF-74,4.9e-5 S/cm
+Mg-MOF-74,4.6e-5 S/cm
+Mg-MOF-74⊃{Mg(TFSI)₂}ₓ,2.6e-4 S/cm
+Mg-MOF-74⊃{Mg(TFSI)₂}ₓ,4.6e-5 S/cm
+CrPy,32 mS cm⁻¹
+Ni₃(HITP)₂,4000 S m⁻¹
+Cu-CAT-1,2.1e-1 S cm⁻¹
+(H₂NMe₂)₂Nb₂(Cl₂dhbq)₃,1.7e-6 S cm⁻¹
+Mo₂(Cl₂dhbq)₃,1.8e-2 S cm⁻¹
+(H₂NMe₂)₂V₂(Cl₂dhbq)₃,0.45 S cm⁻¹
+Sn-DHTPA,0.84 S m⁻¹
+I₂@1,2.0e-8 S cm⁻¹
+[DMA][In(TDC)₂] (compound 1),1.3e-11 S cm⁻¹
+Cu(BDC) SURMOF-2,6e-10 S m⁻¹
+Cu(BDC) SURMOF-2,0.098 S m⁻¹
+Cu(BDC) SURMOF-2,0.16 S m⁻¹
+ZIF-8@CMC,1.8e-4 S cm⁻¹
+ZIF-8@CMC,6.37e-4 S cm⁻¹
+Ni MOG,0.0416 S m⁻¹
+Mn MOG,0.0126 S m⁻¹
+Cu-HHTP,0.022 S cm⁻¹
+I2@Cu-HHTP,0.72 S cm⁻¹
+Co₃(HTTP)₂,3.2e-2 S/cm
+[Cu12(MES)6(H2O)3]n (1),2.67e-5 S cm-1
+[Cu12(MES)6(H2O)3]n (1),3.63e-5 S cm-1
+{[Cu12(MPS)6(H2O)4]·6H2O}n (2),1.42e-5 S cm-1
+{[Cu12(MPS)6(H2O)4]·6H2O}n (2),2.75e-5 S cm-1
+PDI-MOF-74(Zn),3.0e-7 S cm⁻¹
+PDI-MOF-74(Mg),2.1e-7 S cm⁻¹
+PDI-MOF-74(Ni),4.6e-7 S cm⁻¹
+La-ONDI,2.1e-8 S cm⁻¹
+La-ONDI,2.4e-6 S cm⁻¹
+La-ONDI,5.9e-6 S cm⁻¹
+Ni-CAT-1,1.1 S cm⁻¹
+Eu-BTC,2.78e-13 S/cm
+Eu-BTC,6.08e-6 S/cm
+Eu-BTC,4.10e-11 S/cm
+Eu-BTC,1.55e-6 S/cm
+Tb-BTC,3.78e-13 S/cm
+Tb-BTC,6.62e-6 S/cm
+Tb-BTC,4.57e-11 S/cm
+Tb-BTC,2.04e-6 S/cm
+DNA@ZIF-8,1.2 S/cm
+DNA@ZIF-8,1.0 S/cm
+DNA@ZIF-8,1.2 (unit not reported)
+1 mM Ag-DNA@ZIF-8,3.0E-5 S/cm
+1 mM Ag-DNA@ZIF-8,1.3E-6 S/cm
+1 mM Ag-DNA@ZIF-8,23.3 (unit not reported)
+5 mM Ag-DNA@ZIF-8,9.6E-6 S/cm
+5 mM Ag-DNA@ZIF-8,8.0E-11 S/cm
+5 mM Ag-DNA@ZIF-8,1.2E5 (unit not reported)
+20 mM Ag-DNA@ZIF-8,1.43E-4 S/cm
+20 mM Ag-DNA@ZIF-8,2.17E-10 S/cm
+20 mM Ag-DNA@ZIF-8,6.6E5 (unit not reported)
+50 mM Ag-DNA@ZIF-8,1.02E-3 S/cm
+50 mM Ag-DNA@ZIF-8,8.5E-9 S/cm
+50 mM Ag-DNA@ZIF-8,1.2E5 (unit not reported)
+Cu(TCNQ),25 S/m
+Cu(TCNQ),0.0013 S/m
+2,3.79e-4 S cm⁻¹
+2,4.15e-4 S cm⁻¹
+2,4.50e-4 S cm⁻¹
+2,5.71e-4 S cm⁻¹
+2,6.25e-4 S cm⁻¹
+2,7.55e-4 S cm⁻¹
+1,6.23e-7 S cm⁻¹
+1,9.08e-5 S cm⁻¹
+1,1.05e-4 S cm⁻¹
+1,1.21e-4 S cm⁻¹
+1,1.29e-4 S cm⁻¹
+1,1.50e-4 S cm⁻¹
+1,1.79e-4 S cm⁻¹
+1,2.41e-4 S cm⁻¹
+1,2.79e-4 S cm⁻¹
+HKUST-1,2e-8 S m⁻¹
+HKUST-1@G,23.3 S m⁻¹
+[Cu₂(o-CPH₂IDC)₂(phen)₂]·3H₂O,2.10e-5 S cm⁻¹
+[Cu₂(o-CPH₂IDC)₂(phen)₂]·3H₂O,3.13e-4 S cm⁻¹
+[Cu₂(o-CPH₂IDC)₂(phen)₂]·3H₂O,1.43e-7 S cm⁻¹
+[Cu₂(o-CPH₂IDC)₂(phen)₂]·3H₂O,1.01e-5 S cm⁻¹
+[Cu₂(o-CPH₂IDC)₂(phen)₂]·3H₂O,8.27e-8 S cm⁻¹
+[Cu₂(o-CPH₂IDC)₂(phen)₂]·3H₂O,2.82e-5 S cm⁻¹
+[Cu₂(o-CPH₂IDC)₂(phen)₂]·3H₂O,1.37e-8 S cm⁻¹
+[Cu₂(o-CPH₂IDC)₂(phen)₂]·3H₂O,5.40e-5 S cm⁻¹
+"[Zn₂(o-CPH₂IDC)₂(2,2'-bipy)₂]·0.5H₂O",8.56e-7 S cm⁻¹
+"[Zn₂(o-CPH₂IDC)₂(2,2'-bipy)₂]·0.5H₂O",5.51e-5 S cm⁻¹
+"[Zn₂(o-CPH₂IDC)₂(2,2'-bipy)₂]·0.5H₂O",1.90e-8 S cm⁻¹
+"[Zn₂(o-CPH₂IDC)₂(2,2'-bipy)₂]·0.5H₂O",1.69e-5 S cm⁻¹
+"[Zn₂(o-CPH₂IDC)₂(2,2'-bipy)₂]·0.5H₂O",2.86e-8 S cm⁻¹
+"[Zn₂(o-CPH₂IDC)₂(2,2'-bipy)₂]·0.5H₂O",2.65e-5 S cm⁻¹
+"[Zn₂(o-CPH₂IDC)₂(2,2'-bipy)₂]·0.5H₂O",3.08e-7 S cm⁻¹
+"[Zn₂(o-CPH₂IDC)₂(2,2'-bipy)₂]·0.5H₂O",4.01e-5 S cm⁻¹
+ZrBPD-4F4TS,1.1e-5 S cm⁻¹
+ZrBPD-4F4TS,4.11e-6 S cm⁻¹
+ZrBPD-4F4TS,1.81e-5 S cm⁻¹
+ZrBPD-4F4TS,3.40e-5 S cm⁻¹
+ZrBPD-4F4TS,4.53e-5 S cm⁻¹
+ZrBPD-4F4TS,5.99e-5 S cm⁻¹
+ZrBPD-4F4TS-Ox,2.2e-3 S cm⁻¹
+ZrBPD-4F4TS-Ox,1e-5 S cm⁻¹
+ZrBPD-4F4TS-Ox,1.38e-8 S cm⁻¹
+ZrBPD-4F4TS-Ox,3.96e-8 S cm⁻¹
+ZrBPD-4F4TS-Ox,1.29e-7 S cm⁻¹
+ZrBPD-4F4TS-Ox,3.72e-7 S cm⁻¹
+ZrBPD-4F4TS-Ox,4.97e-7 S cm⁻¹
+ZrBPD-4F4TS-Ox,5.63e-7 S cm⁻¹
+MOF-1,7.39e-3 S cm⁻¹
+MOF-2,1.69e-2 S cm⁻¹
+MOF-2,4.05e-3 S cm⁻¹
+MOF-2,1.69e-8 S cm⁻¹
+(H₃O)[(UO₂)₄(2-pmb)₃(H₂O)₃]·0.5H₂O,5.86×10⁻² S cm⁻¹
+(H₃O)[(UO₂)₄(2-pmb)₃(H₂O)₃]·0.5H₂O,1.92×10⁻¹ S cm⁻¹
+(H₃O)[(UO₂)₄(2-pmb)₃(H₂O)₃]·0.5H₂O,5.99×10⁻² S cm⁻¹
+{[Zn(C₁₀H₂O₈)₀.₅(C₁₀S₂N₂H₈)]·5H₂O}n,5.23×10⁻¹⁰ S cm⁻¹
+{[Zn(C₁₀H₂O₈)₀.₅(C₁₀S₂N₂H₈)]·5H₂O}n,2.55×10⁻⁷ S cm⁻¹
+2,2.45e-6 S cm⁻¹
+2,3.94e-6 S cm⁻¹
+2,6.25e-6 S cm⁻¹
+2,2.24e-5 S cm⁻¹
+2,2.96e-5 S cm⁻¹
+2,5.32e-5 S cm⁻¹
+2,1.82e-5 S cm⁻¹
+1,2.68e-7 S cm⁻¹
+1,6.11e-7 S cm⁻¹
+1,1.09e-6 S cm⁻¹
+1,2.14e-6 S cm⁻¹
+1,5.75e-6 S cm⁻¹
+1,1.29e-5 S cm⁻¹
+1,2.84e-5 S cm⁻¹
+1,7.63e-5 S cm⁻¹
+1,1.58e-4 S cm⁻¹
+1,7.81e-6 S cm⁻¹
+Ni₃(BHT)₂,0.15 S/cm
+Ni₃(BHT)₂,0.0067 S/cm
+Ni₃(BHT)₂,160 S/cm
+Ni₃(HITP)₂,2 S/cm
+Ni₃(HITP)₂,40 S/cm
+Cu₃(HITP)₂,0.2 S/cm
+Ni₃(HIB)₂,800 S/m
+Cu₃(HIB)₂,1300 S/m
+HTT-Pt,3.86e-6 S/cm
+HTT-Pt,2.47e-6 S/cm
+HTT-Pt,1.09e-6 S/cm
+K-ONDI,1.0e-7 S cm⁻¹
+K-ONDI,4.3e-7 S cm⁻¹
+K-ONDI,6.5e-6 S cm⁻¹
+Co-CAT-1,2.0e-1 S/m
+Cu-CAT-1,2.0e-1 S/m
+Ni₃(BHT)₂ (reduced),6.7e-3 S/cm
+Ni₃(BHT)₂ (as-prepared),0.15 S/cm
+Ni₃(BHT)₂ (as-prepared),1.6e2 S/cm
+ZIF-8,5.52e-5 S/cm
+ZIF-8,1.45e-3 S/cm
+1GQDs-PSS@ZIF-8,5.66e-4 S/cm
+2GQDs-PSS@ZIF-8,3.49e-4 S/cm
+2GQDs-PSS@ZIF-8,2.64e-3 S/cm
+2GQDs-PSS@ZIF-8,6.07e-6 S/cm
+3GQDs-PSS@ZIF-8,7.68e-5 S/cm
+4GQDs-PSS@ZIF-8,5.94e-6 S/cm
+5GQDs-PSS@ZIF-8,7.05e-6 S/cm
+HKUST-1,4.07 ×10⁻⁴ S cm⁻¹
+HKUST@PIN,4.07 ×10⁻⁴ S cm⁻¹
+HKUST@PIN,4.07 ×10⁻⁴ S cm⁻¹
+HKUST@PIN,1.49 ×10⁻⁴ S cm⁻¹
+MIL-88A,slightly higher than MIL-88B and MIL-53(Fe) S/cm
+MIL-88B,"comparable to MIL-53(Fe), slightly lower than MIL-88A S/cm"
+MIL-53(Fe),"comparable to MIL-88B, slightly lower than MIL-88A S/cm"
+CMMIM@MIL-88A-25%,1.33 S/cm
+CMMIM@MIL-88B-125%,1.42 S/cm
+CMMIM@MIL-88B-125%,1.28e-3 S/cm
+CMMIM@MIL-53(Fe)-75%,1.68 S/cm
+CMMIM@MIL-53(Fe)-75%,2.1e-3 S/cm
+Co₃(HITP)₂,0.33 S/cm
+Co₃(HITP)₂,0.33 S/cm
+ZIF-8,1.336e-4 S cm⁻¹
+C-ZIF-8,3.8e2 S m⁻¹
+PMC-hexagon,1.2-2.1 S cm⁻¹
+1,4.18e-5 S/cm
+1,5.09e-3 S/cm
+1,4.98e-6 S/cm
+1,4.45e-4 S/cm
+1,1.91e-5 S/cm
+MHG,3.06e-2 S cm⁻¹
+MHG,2.86e-2 S cm⁻¹
+MHG,3.05e-2 S cm⁻¹
+MHG,0.38e-6 S cm⁻¹
+Co-BTC@AC,1.06 S/cm
+Ni₃HITP₂,5000 S/m
+Cu-HHTP,0.04 S/cm
+Co-HAB,1.57 S/cm
+Fe-CAT,0.144 × 10⁻³ S cm⁻¹
+Ni-mba-Na,4.002e-10 S cm⁻¹
+Ni-mba-K,>1e-11 S cm⁻¹
+MOF A,1.3e-11 S/cm
+MOF A,8.4e-4 S/cm
+MOF A-NO2,8.4e-4 S/cm
+Pb-bdc,3.77e-12 S/cm
+Pb-bdc-600,2.13e-12 S/cm
+Pb-bdc-700,1.83e-5 S/cm
+Pb-bdc-800,3.23e-3 S/cm
+KVPC-L,1.91e-8 S cm⁻¹
+KVPC-L,2.00e-8 S cm⁻¹
+KVPC-L,4.91e-8 S cm⁻¹
+KVPC-L,1.51e-7 S cm⁻¹
+KVPC-L,4.05e-7 S cm⁻¹
+KVPC-L,1.22e-6 S cm⁻¹
+KVPC-L,4.95e-6 S cm⁻¹
+KVPC-L,7.22e-6 S cm⁻¹
+KVPC-L,8.88e-6 S cm⁻¹
+KVPC-L,1.12e-5 S cm⁻¹
+KVPC-S,9.55e-7 S cm⁻¹
+KVPC-S,2.42e-6 S cm⁻¹
+KVPC-S,9.92e-6 S cm⁻¹
+KVPC-S,3.34e-5 S cm⁻¹
+KVPC-S,3.64e-4 S cm⁻¹
+KVPC-S,1.85e-3 S cm⁻¹
+KVPC-S,9.55e-7 S cm⁻¹
+KVPC-S,2.21e-6 S cm⁻¹
+KVPC-S,3.23e-6 S cm⁻¹
+KVPC-S,3.91e-6 S cm⁻¹
+KVPC-S,4.28e-6 S cm⁻¹
+KVPC-S,1.15e-2 S cm⁻¹
+Pb-bdc-900,5.89e-3 S/cm
+KVPC-S@PP-20,5.22e-9 S cm⁻¹
+KVPC-S@PP-20,2.80e-8 S cm⁻¹
+KVPC-S@PP-20,1.71e-7 S cm⁻¹
+KVPC-S@PP-20,8.47e-7 S cm⁻¹
+KVPC-S@PP-20,6.64e-6 S cm⁻¹
+KVPC-S@PP-20,3.30e-5 S cm⁻¹
+KVPC-S@PP-20,9.52e-5 S cm⁻¹
+KVPC-S@PP-20,2.41e-4 S cm⁻¹
+KVPC-S@PP-20,4.71e-4 S cm⁻¹
+KVPC-S@PP-40,1.35e-8 S cm⁻¹
+KVPC-S@PP-40,4.08e-8 S cm⁻¹
+KVPC-S@PP-40,2.14e-7 S cm⁻¹
+KVPC-S@PP-40,1.28e-6 S cm⁻¹
+KVPC-S@PP-40,1.47e-5 S cm⁻¹
+KVPC-S@PP-40,6.35e-5 S cm⁻¹
+KVPC-S@PP-40,1.55e-4 S cm⁻¹
+KVPC-S@PP-40,3.86e-4 S cm⁻¹
+KVPC-S@PP-40,6.76e-4 S cm⁻¹
+KVPC-S@PP-60,1.83e-8 S cm⁻¹
+KVPC-S@PP-60,5.42e-8 S cm⁻¹
+KVPC-S@PP-60,8.75e-7 S cm⁻¹
+KVPC-S@PP-60,1.95e-6 S cm⁻¹
+KVPC-S@PP-60,1.94e-5 S cm⁻¹
+KVPC-S@PP-60,8.60e-5 S cm⁻¹
+KVPC-S@PP-60,2.13e-4 S cm⁻¹
+KVPC-S@PP-60,5.70e-4 S cm⁻¹
+KVPC-S@PP-60,1.19e-3 S cm⁻¹
+[MoO₃(trz)₀.₅],1.94e-2 S cm⁻¹
+[MoO₃(trz)₀.₅],1.68e-3 S cm⁻¹
+[MoO₃(trz)₀.₅],7.19e-7 S cm⁻¹
+[H(atrz)]₄[(atrz)₂(γ-Mo₈O₂₆)]·2H₂O,1.3e-3 S cm⁻¹
+[H(atrz)]₄[(atrz)₂(γ-Mo₈O₂₆)]·2H₂O,4.6e-4 S cm⁻¹
+[H(atrz)]₄[(atrz)₂(γ-Mo₈O₂₆)]·2H₂O,2.7e-8 S cm⁻¹
+[Mn(H2dpidc)2(H2O)2]·2H2O,4.80E-8 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,7.75E-8 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.43E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,2.71E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,5.07E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.75E-6 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,8.11E-6 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.29E-5 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.05E-9 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,3.99E-9 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.56E-8 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.30E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,2.47E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,5.95E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.38E-6 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,4.81E-6 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,7.32E-9 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,3.80E-8 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,6.16E-8 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,2.16E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,4.73E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,7.89E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,5.36E-6 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.14E-5 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.83E-9 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.26E-8 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,2.73E-8 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,8.23E-8 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,1.25E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,8.79E-7 S/cm
+[Mn(H2dpidc)2(H2O)2]·2H2O,2.47E-6 S/cm
+HPW-HSN,0.18 S cm⁻¹
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),2.53e-9 S/cm
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),5.18e-9 S/cm
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),9.65e-9 S/cm
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),2.60e-8 S/cm
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),3.60e-8 S/cm
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),7.87e-8 S/cm
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),3.70e-7 S/cm
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),1.35e-6 S/cm
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),2.03e-7 S/cm
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),3.85e-7 S/cm
+{[Pb(H2dpidc)2(H2O)]·3H2O}n (2),6.86e-7 S/cm
+3HPW-HSN@SBA-15,0.16 S cm⁻¹
+3HPW-HSN@SBA-15,6.8e-5 S cm⁻¹
+3HPW-HSN@SBA-15,0.05 S cm⁻¹
+3HPW-HSN@SBA-15,5.1e-2 S cm⁻¹
+3HPW-HSN@SBA-15,3e-3 S cm⁻¹
+Fe-MOF,0.1875 mS·cm⁻¹
+Ni₃(HITP)₂,41.8 S m⁻¹
+Ni₃(HITP)₂,72.1 S m⁻¹
+Ni₃(HITP)₂,75.4 S m⁻¹
+Ni₃(HITP)₂,79.8 S m⁻¹
+Ni₃(HITP)₂,98.0 S m⁻¹
+Fe₅(C₆O₆)₃,0.02 S cm⁻¹
+Fe₁₂(C₆O₆)₆,2.0(4)×10^-2 S cm⁻¹
+Co-MOF 1,1.95e-8 S m⁻¹
+Co-MOF 1,1.27e-3 S m⁻¹
+Co-MOF 1,1.51e-3 S m⁻¹
+Co-MOF 1,1.87e-3 S m⁻¹
+Co-MOF 1,2.23e-3 S m⁻¹
+Co-MOF 1,2.73e-5 S m⁻¹
+Co-MOF 1,3.33e-5 S m⁻¹
+Co-MOF 1,5.64e-5 S m⁻¹
+Co-MOF 1,2.88e-4 S m⁻¹
+Co-MOF 1,2.19e-5 S m⁻¹
+Co-MOF 1,2.83e-5 S m⁻¹
+Co-MOF 1,8.10e-5 S m⁻¹
+Co-MOF 1,2.36e-4 S m⁻¹
+Co-CAT-1,much lower than Cu-CAT-1 S·cm⁻¹
+Ni-CAT-1,much lower than Cu-CAT-1 S·cm⁻¹
+Cu-CAT-1,2.1 × 10⁻¹ S·cm⁻¹
+Fe₂(BDT)₃,5 orders of magnitude higher after oxidation S·cm⁻¹
+In-MOF24,4.28e-7 S cm⁻¹
+In-MOF24,1.62e-6 S cm⁻¹
+In-MOF24,3.67e-6 S cm⁻¹
+In-MOF24,9.44e-6 S cm⁻¹
+In-MOF24,2.05e-5 S cm⁻¹
+NH₄⁺@In-MOF24,4.27e-7 S cm⁻¹
+NH₄⁺@In-MOF24,8.86e-7 S cm⁻¹
+NH₄⁺@In-MOF24,4.34e-6 S cm⁻¹
+NH₄⁺@In-MOF24,3.19e-5 S cm⁻¹
+NH₄⁺@In-MOF24,1.41e-4 S cm⁻¹
+NH₄⁺@In-MOF24,6.93e-4 S cm⁻¹
+NH₄⁺@In-MOF24,1.05e-3 S cm⁻¹
+NH₄⁺@In-MOF24,1.35e-3 S cm⁻¹
+NH₄⁺@In-MOF24,2.44e-3 S cm⁻¹
+NH₄⁺@In-MOF24,3.64e-3 S cm⁻¹
+NH₄⁺@In-MOF24,5.39e-3 S cm⁻¹
+NH₄⁺@In-MOF24,9.81e-3 S cm⁻¹
+Li⁺@In-MOF24,6.58e-7 S cm⁻¹
+Li⁺@In-MOF24,9.17e-7 S cm⁻¹
+Li⁺@In-MOF24,1.47e-6 S cm⁻¹
+Li⁺@In-MOF24,4.11e-6 S cm⁻¹
+Li⁺@In-MOF24,7.65e-6 S cm⁻¹
+Li⁺@In-MOF24,3.32e-4 S cm⁻¹
+Li⁺@In-MOF24,4.06e-4 S cm⁻¹
+Li⁺@In-MOF24,4.69e-4 S cm⁻¹
+Li⁺@In-MOF24,5.30e-4 S cm⁻¹
+Li⁺@In-MOF24,7.07e-4 S cm⁻¹
+Li⁺@In-MOF24,8.02e-4 S cm⁻¹
+Li⁺@In-MOF24,8.72e-4 S cm⁻¹
+Ni-CAT-1,much lower than Cu-CAT-1 S·cm⁻¹
+Cu₃(BTC)₂,10⁻⁸ S·cm⁻¹
+Cu₃(BTC)₂,0.07 S·cm⁻¹
+2,3.97e-5 S·cm⁻¹
+2,2.07e-7 S·cm⁻¹
+2,5.30e-8 S·cm⁻¹
+Ni-MOF-74,10^-10 S m⁻¹
+Fe-HHTP,3.55e-5 S cm⁻¹
+Cu-HHTP,5.57e-3 S cm⁻¹
+Ni-HHTP,1.50e-3 S cm⁻¹
+UiO-66,0.165 S cm⁻¹
+UiO-66-SO3H,0.171 S cm⁻¹
+UiO-66-NH2,0.184 S cm⁻¹
+MIL-101(Cr),0.034 S cm⁻¹
+S-MIL-101,0.064 S cm⁻¹
+ZIF-8,0.016 S cm⁻¹
+ZIF-8,0.0031 S cm⁻¹
+ZIF-67,0.015 S cm⁻¹
+ZIF-67,0.042 S cm⁻¹
+MOF-801,0.10 S cm⁻¹
+Fe-HHTP,3.55e-5 S cm⁻¹
+Cu-HHTP,5.57e-3 S cm⁻¹
+Ni-HHTP,1.50e-3 S cm⁻¹
+IAM-8,6.18e-10 S cm⁻¹
+IAM-8,5.33e-6 S cm⁻¹
+IAM-8,3.00e-5 S cm⁻¹
+IAM-7,2.84e-8 S cm⁻¹
+IAM-7,2.39e-6 S cm⁻¹
+IAM-7,1.81e-4 S cm⁻¹
+IAM-7,1.43e-2 S cm⁻¹
+Cr-MIL-101-NH2,4.1e-2 S cm-1
+UiO-66,1.65e-1 S cm-1
+UiO-66-SO3H,1.71e-1 S cm-1
+UiO-66-NH2,1.84e-1 S cm-1
+MIL-101,3.4e-2 S cm-1
+S-MIL-101,6.4e-2 S cm-1
+ZIF-8,1.6e-2 S cm-1
+ZIF-8,3.1e-3 S cm-1
+ZIF-67,1.5e-2 S cm-1
+ZIF-67,4.1e-2 S cm-1
+SO3H-MIL-100(Fe),3.82e-3 S cm-1
+Cu-TMA,4.5e-2 S cm-1
+PANI@Al-SA,1.615e-8 S/cm
+PANI@Al-SA,4.394e-4 S/cm
+1,1.79e-8 S m⁻¹
+1,2.08e-2 S m⁻¹
+1,2.70e-2 S m⁻¹
+1,3.35e-2 S m⁻¹
+2,1.37e-6 S m⁻¹
+2,3.11e-2 S m⁻¹
+2,3.30e-2 S m⁻¹
+2,3.67e-2 S m⁻¹
+ICR-11,1.79e-12 S cm⁻¹
+ICR-11,3.84e-12 S cm⁻¹
+ICR-11,7.55e-12 S cm⁻¹
+ICR-11,1.03e-11 S cm⁻¹
+ICR-11,9.30e-8 S cm⁻¹
+ICR-11,2.84e-7 S cm⁻¹
+ICR-11,7.63e-7 S cm⁻¹
+ICR-11,1.20e-6 S cm⁻¹
+ICR-11,9.22e-5 S cm⁻¹
+ICR-11,1.80e-4 S cm⁻¹
+ICR-11,3.25e-4 S cm⁻¹
+ICR-11,4.26e-4 S cm⁻¹
+Ni₃(HITP)₂,11.86 S cm⁻¹
+Mn2DSBDC,25 S/m
+Mn2DSBDC,25 S/m
+"[Cd(3,5-DFPhH2IDC)2]·H2O",1.90e-7 S cm⁻¹
+"[Cd(3,5-DFPhH2IDC)2]·H2O",8.13e-7 S cm⁻¹
+"[Cd(3,5-DFPhH2IDC)2]·H2O",3.66e-6 S cm⁻¹
+"[Cd(3,5-DFPhH2IDC)2]·H2O",8.45e-6 S cm⁻¹
+"[Cd(3,5-DFPhH2IDC)2]·H2O",4.90e-5 S cm⁻¹
+"[Cd(3,5-DFPhH2IDC)2]·H2O",6.61e-8 S cm⁻¹
+Cu[Cu(pdt)2],1.4e-4 S cm⁻¹
+Brx@Cu[Cu(pdt)2],~1.4e-3 S cm⁻¹
+Ni₃HITP₂,5000 S/cm
+(C4H12N2)1.5[Fe2(OH)(H2PO4)(HPO4)2(PO4)]·0.5H2O,0.92e-5 S·cm⁻¹
+(C4H12N2)1.5[Fe2(OH)(H2PO4)(HPO4)2(PO4)]·0.5H2O,2.43e-5 S·cm⁻¹
+(C4H12N2)1.5[Fe2(OH)(H2PO4)(HPO4)2(PO4)]·0.5H2O,3.14e-4 S·cm⁻¹
+(C4H12N2)1.5[Fe2(OH)(H2PO4)(HPO4)2(PO4)]·0.5H2O,1.81e-4 S·cm⁻¹
+(C4H12N2)1.5[Fe2(OH)(H2PO4)(HPO4)2(PO4)]·0.5H2O,2.61e-4 S·cm⁻¹
+(C4H12N2)1.5[Fe2(OH)(H2PO4)(HPO4)2(PO4)]·0.5H2O,3.69e-4 S·cm⁻¹
+(C4H12N2)1.5[Fe2(OH)(H2PO4)(HPO4)2(PO4)]·0.5H2O,5.14e-4 S·cm⁻¹
+2@PVDF-50,1.38e-4 S·cm⁻¹
+2@PVDF-50,1.90e-4 S·cm⁻¹
+2@PVDF-50,3.11e-4 S·cm⁻¹
+(GUA)[Gd₂(H₂PO₂)₇],1.61e-5 S·cm⁻¹
+(GUA)[Gd₂(H₂PO₂)₇],8.68e-3 S·cm⁻¹
+(GUA)[Gd₂(H₂PO₂)₇],1.13e-2 S·cm⁻¹
+(GUA)[Gd₂(H₂PO₂)₇],1.75e-2 S·cm⁻¹
+UPG-1,5.2e-5 S·cm⁻¹
+UPG-1,5.1e-4 S·cm⁻¹
+Lys@UPG-1,7.2e-7 S·cm⁻¹
+Lys@UPG-1,1.5e-4 S·cm⁻¹
+Lys@UPG-1,3.1e-4 S·cm⁻¹
+CuBTC,3.84e-9 S cm⁻¹
+Ni₃(BHT)₂,0.15 S·cm⁻¹
+Ni₃(BHT)₂,160 S·cm⁻¹
+Ni₃(HITP)₂,40 S·cm⁻¹
+Ni₃(HITP)₂,5000 S·m⁻¹
+Cu₃(HHTP)₂,0.21 S·cm⁻¹
+Cu₃(HHTP)₂,0.001 S·cm⁻³
+Cu₃(THQ)₂,7.3e-8 S·cm⁻¹
+Cu₃(THQ)₂,1e-8 S·cm⁻³
+"CuTCNQ@CuBTC (8 h, 60°C)",2.79e-8 S cm⁻¹
+"CuTCNQ@CuBTC (24 h, 60°C)",2.94e-7 S cm⁻¹
+CuTCNQ (phase I),0.25 S cm⁻¹
+CuTCNQ (phase II),1.3e-5 S cm⁻¹
+TCNQ@CuBTC,7e-2 S cm⁻¹
+[Cu(TPyP)Cu₂(O₂CCH₃)₄],1e-7 S cm⁻¹
+TCNQ doped [Cu(TPyP)Cu₂(O₂CCH₃)₄],1e-4 S cm⁻¹
+Cu₃(HHTP)₂,0.21 S·cm⁻¹
+Cu₃(HHTP)₂,10⁻³ S·cm⁻³
+Cu₃(THQ)₂,7.3×10⁻⁸ S·cm⁻¹
+Cu₃(THQ)₂,10⁻⁸ S·cm⁻³
+Cu₃(HHTN)₂,9.01×10⁻⁸ S·cm⁻¹
+MnHHB,5.4 ×10⁻³ S cm⁻¹
+MnHHB,1.8 ×10⁻² S cm⁻¹
+CuBTC,3.84e-9 S cm⁻¹
+Cu-BHT,1580 S·cm⁻¹
+Cu-HHB,7.3×10⁻⁸ S·cm⁻¹
+Cu-DBC,1 S·m⁻¹
+NiPc-NH₂-Zn,0.2 S·cm⁻¹
+Cu-BHT,1580 S·cm⁻¹
+Ni₃(HITP)₂,40 S·cm⁻¹
+Ni₃(HITP)₂,5000 S·m⁻¹
+Cu₃(HHTP)₂,0.21 S·cm⁻¹
+Cu₃(HHTP)₂,0.001 S·cm⁻¹
+Cu₃(HITP)₂,0.2 S·cm⁻¹
+Cu-BHT,1580 S·cm⁻¹
+Ni₃(HITP)₂,40 S·cm⁻¹
+Ni₃(HITP)₂,5000 S·m⁻¹
+Cu₃(HHTP)₂,0.21 S·cm⁻¹
+Cu₃(HHTP)₂,0.001 S·cm⁻¹
+Ni₃(HHTP)₂,0.01 S cm⁻¹
+UiO-67,1.44e-3 S/cm
+ZIF-67,8.7e-3 S/cm
+ZIF-67,5.6e-2 S/cm
+ZIF-67,9.3e-2 S/cm
+3,7.54e-7 S·cm⁻¹
+3,1.00e-6 S·cm⁻¹
+3,1.40e-6 S·cm⁻¹
+3,1.89e-6 S·cm⁻¹
+3,3.49e-6 S·cm⁻¹
+3,1.45e-5 S·cm⁻¹
+3,5.99e-6 S·cm⁻¹
+3,1.26e-5 S·cm⁻¹
+3,2.51e-7 S·cm⁻¹
+3,4.60e-7 S·cm⁻¹
+3,4.96e-7 S·cm⁻¹
+3,7.54e-7 S·cm⁻¹
+3,1.08e-6 S·cm⁻¹
+3,3.77e-6 S·cm⁻¹
+3,3.28e-7 S·cm⁻¹
+3,4.10e-7 S·cm⁻¹
+3,7.70e-7 S·cm⁻¹
+3,2.30e-6 S·cm⁻¹
+3,4.33e-6 S·cm⁻¹
+3,6.18e-6 S·cm⁻¹
+3,7.86e-6 S·cm⁻¹
+3,1.26e-5 S·cm⁻¹
+3,4.60e-7 S·cm⁻¹
+3,5.10e-7 S·cm⁻¹
+3,9.92e-7 S·cm⁻¹
+3,1.66e-6 S·cm⁻¹
+3,2.62e-6 S·cm⁻¹
+3,8.77e-6 S·cm⁻¹
+3,3.40e-7 S·cm⁻¹
+3,5.99e-7 S·cm⁻¹
+3,8.25e-7 S·cm⁻¹
+3,1.56e-6 S·cm⁻¹
+3,7.11e-6 S·cm⁻¹
+3,8.20e-6 S·cm⁻¹
+Ni-CAT-1,4.0×10⁴ S m⁻¹
+Ni-CAT-1,6.9×10⁻² S m⁻¹
+K⁺-LuL₂,11.4 S·cm⁻¹
+K⁺-CeL₂,4e-5 S·cm⁻¹
+K⁺-TbL₂,5e-8 S·cm⁻¹
+FHOF 1,2.31e-8 S/cm
+FHOF 1,5.66e-7 S/cm
+FHOF 1,5.12e-6 S/cm
+FHOF 1,2.81e-5 S/cm
+FHOF 1,5.08e-7 S/cm
+FHOF 1,6.59e-7 S/cm
+FHOF 1,8.66e-7 S/cm
+FHOF 1,6.38e-6 S/cm
+FHOF 1,2.94e-5 S/cm
+FHOF 1,1.26e-6 S/cm
+FHOF 1,1.62e-6 S/cm
+FHOF 1,6.86e-6 S/cm
+FHOF 1,8.49e-6 S/cm
+FHOF 1,3.30e-5 S/cm
+FHOF 1,1.89e-6 S/cm
+FHOF 1,2.20e-6 S/cm
+FHOF 1,7.98e-6 S/cm
+FHOF 1,1.93e-5 S/cm
+FHOF 1,4.04e-5 S/cm
+FHOF 1,2.89e-6 S/cm
+FHOF 1,6.31e-6 S/cm
+FHOF 1,9.71e-6 S/cm
+FHOF 1,4.98e-5 S/cm
+FHOF 1,6.23e-5 S/cm
+FHOF 1,2.95e-5 S/cm
+FHOF 1,1.90e-5 S/cm
+FHOF 1,6.61e-5 S/cm
+FHOF 1,6.78e-5 S/cm
+FHOF 1,1.21e-4 S/cm
+FHOF 1,1.14e-5 S/cm
+FHOF 1,6.47e-5 S/cm
+FHOF 1,1.23e-4 S/cm
+FHOF 1,1.86e-4 S/cm
+FHOF 1,8.64e-4 S/cm
+FHOF 1,1.66e-5 S/cm
+FHOF 1,1.36e-4 S/cm
+FHOF 1,1.41e-4 S/cm
+FHOF 1,7.19e-4 S/cm
+FHOF 1,1.58e-3 S/cm
+FHOF 1,1.70e-6 S/cm
+FHOF 1,5.88e-6 S/cm
+FHOF 1,3.08e-4 S/cm
+1,6.68e-6 S·cm⁻¹
+1,1.31e-5 S·cm⁻¹
+1,2.85e-5 S·cm⁻¹
+1,3.41e-5 S·cm⁻¹
+1,4.67e-5 S·cm⁻¹
+1,9.33e-5 S·cm⁻¹
+1,1.59e-4 S·cm⁻¹
+1,2.87e-4 S·cm⁻¹
+1,1.94e-8 S·cm⁻¹
+1,2.18e-8 S·cm⁻¹
+1,1.87e-7 S·cm⁻¹
+1,7.91e-7 S·cm⁻¹
+1,1.42e-6 S·cm⁻¹
+1,2.28e-6 S·cm⁻¹
+1,4.35e-7 S·cm⁻¹
+1,8.75e-7 S·cm⁻¹
+1,1.28e-6 S·cm⁻¹
+1,1.65e-6 S·cm⁻¹
+1,2.67e-6 S·cm⁻¹
+1,4.90e-6 S·cm⁻¹
+1,2.93e-7 S·cm⁻¹
+1,1.44e-6 S·cm⁻¹
+1,1.71e-5 S·cm⁻¹
+1,7.48e-5 S·cm⁻¹
+1,9.28e-5 S·cm⁻¹
+1,1.09e-4 S·cm⁻¹
+1,1.52e-6 S·cm⁻¹
+1,6.53e-6 S·cm⁻¹
+1,1.56e-5 S·cm⁻¹
+1,4.53e-5 S·cm⁻¹
+1,6.19e-5 S·cm⁻¹
+1,9.75e-5 S·cm⁻¹
+1,1.63e-4 S·cm⁻¹
+2,9.56e-6 S·cm⁻¹
+2,1.30e-5 S·cm⁻¹
+2,1.98e-5 S·cm⁻¹
+2,3.75e-5 S·cm⁻¹
+2,8.00e-5 S·cm⁻¹
+2,1.42e-4 S·cm⁻¹
+2,2.20e-4 S·cm⁻¹
+2,3.08e-4 S·cm⁻¹
+2,7.71e-7 S·cm⁻¹
+2,1.04e-6 S·cm⁻¹
+2,2.04e-6 S·cm⁻¹
+2,2.98e-6 S·cm⁻¹
+2,5.28e-6 S·cm⁻¹
+2,8.65e-6 S·cm⁻¹
+2,1.21e-6 S·cm⁻¹
+2,2.09e-6 S·cm⁻¹
+2,3.86e-6 S·cm⁻¹
+2,5.07e-6 S·cm⁻¹
+2,1.05e-5 S·cm⁻¹
+2,8.11e-5 S·cm⁻¹
+2,1.91e-6 S·cm⁻¹
+2,2.57e-6 S·cm⁻¹
+2,4.67e-6 S·cm⁻¹
+2,6.13e-6 S·cm⁻¹
+2,7.58e-6 S·cm⁻¹
+2,1.12e-5 S·cm⁻¹
+2,1.64e-6 S·cm⁻¹
+2,2.74e-6 S·cm⁻¹
+2,5.37e-6 S·cm⁻¹
+2,6.65e-6 S·cm⁻¹
+2,8.24e-6 S·cm⁻¹
+2,1.67e-5 S·cm⁻¹
+TTF-Co-MOF 1,2.47e-10 S cm⁻¹
+TTF-Co-MOF 2,8.82e-11 S cm⁻¹
+Co-DABDT,1.05 S/cm
+Co-DABDT,0.33 S/cm
+Per-MOF,2.40e-8 S cm⁻¹
+Per-MOF,6.04e-8 S cm⁻¹
+Per-MOF,2.43e-8 S cm⁻¹
+Per-MOF,3.69e-8 S cm⁻¹
+I2@Per-MOF,1.00e-6 S cm⁻¹
+I2@Per-MOF,7.13e-6 S cm⁻¹
+I2@Per-MOF,2.05e-6 S cm⁻¹
+I2@Per-MOF,1.08e-5 S cm⁻¹
+I2@Per-MOF,5.01e-7 S cm⁻¹
+I2@Per-MOF,9.86e-7 S cm⁻¹
+I2@Per-MOF,8.68e-7 S cm⁻¹
+I2@Per-MOF,7.16e-7 S cm⁻¹
+I2@Per-MOF,9.71e-7 S cm⁻¹
+Cu₃BHT,240 S cm⁻¹
+Cu₄BHT,170 S cm⁻¹
+P-UC,7.70e-4 S cm⁻¹
+P-UC,1.44e-3 S cm⁻¹
+P-UC,2.23e-3 S cm⁻¹
+P-UC,3.25e-3 S cm⁻¹
+P-UC,7.11e-3 S cm⁻¹
+P-UC,1.20e-2 S cm⁻¹
+P-UC,1.46e-2 S cm⁻¹
+P-UC,1.97e-2 S cm⁻¹
+P-UC,2.28e-2 S cm⁻¹
+P-UC,2.86e-2 S cm⁻¹
+P-UC,4.10e-2 S cm⁻¹
+P-UC,4.99e-2 S cm⁻¹
+G-UC,1.61e-3 S cm⁻¹
+G-UC,3.27e-3 S cm⁻¹
+G-UC,4.22e-3 S cm⁻¹
+G-UC,6.41e-3 S cm⁻¹
+G-UC,1.03e-2 S cm⁻¹
+G-UC,1.50e-2 S cm⁻¹
+G-UC,4.55e-2 S cm⁻¹
+G-UC,4.99e-2 S cm⁻¹
+G-UC,5.70e-2 S cm⁻¹
+G-UC,6.57e-2 S cm⁻¹
+G-UC,7.42e-2 S cm⁻¹
+G-UC,8.53e-2 S cm⁻¹
+CuCpz,2.45e-3 S cm⁻¹
+CuCpz,1.26e-3 S cm⁻¹
+CuCpz,1.80e-2 S cm⁻¹
+CuCpz,6.06e-4 S cm⁻¹
+Cu₅.₅BHT,150 S cm⁻¹
+Cu-DBC,0.01 S cm⁻¹
+NbO₂(OH)-PA,3.740 mS cm⁻¹
+NbO₂(OH)-PA,102 mS cm⁻¹
+NbO₂(OH)-PA,135 mS cm⁻¹
+NbO₂(OH)-PA,2.42 mS cm⁻¹
+Ni-MOF,3.1 S cm⁻¹
+PANI/Ni-MOF,4.7 S cm⁻¹
+CuCl-TU,4.45 S/cm
+CuCl-TU,2.74e-3 S/cm
+CuCl-TU,4.0 S/cm
+CuCl-TU,2.88e-6 S/cm
+CuCl-TU,3.94e-3 S/cm
+CuCl-TU,3.20e-8 S/cm
+Cu-CAT,0.01 S/cm
+TALPy,10.17 S cm⁻¹
+PCN-222,6e-13 S/cm
+Ni-CAT-1,2 S/cm
+θ-(ET)₄CdI₄(PhCl),10 S/cm
+θ-(ET)₄CdI₄(PhCl),1.5e-3 S/cm
+θ-(ET)₄CdI₄(PhCl),10 S/cm
+θ-(ET)₄CdI₄(PhCl),0.0015 S/cm
+Tb-m-TTFTB,5.4e-7 S·cm⁻¹
+Er-m-TTFTB,9.6e-7 S·cm⁻¹
+Gd-m-TTFTB,1.0e-7 S·cm⁻¹
+[Rh₂(acam)₄(pyz)]ₙ,1.1e-5 S/cm
+[Rh₂(acam)₄(pyz)]ₙ,1.6e-6 S/cm
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],4.00E-08 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.47E-08 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.30E-07 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],4.16E-07 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.40E-06 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],5.77E-06 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.17E-05 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],8.70E-05 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.62E-07 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],5.71E-07 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],6.50E-07 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.68E-06 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],6.50E-06 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],3.46E-05 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],6.50E-05 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.04E-06 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.47E-06 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],4.00E-06 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],7.42E-06 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.30E-05 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],5.47E-05 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],5.20E-08 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.04E-07 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.26E-07 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],6.50E-07 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],5.77E-06 S cm⁻¹
+[Gd₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],4.00E-05 S cm⁻¹
+Ni₃(HITP)₂,2.3 Ω
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.73e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],5.00e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.30e-6 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],5.20e-6 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.44e-5 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],7.42e-5 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.30e-4 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.58e-4 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],3.46e-8 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.60e-8 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.60e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],8.66e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.60e-5 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],8.66e-5 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.01e-4 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],4.00e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],8.66e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.26e-6 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],8.66e-6 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.30e-5 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.03e-4 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.40e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.92e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.55e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.29e-6 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],9.43e-6 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.94e-5 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],1.73e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],2.23e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],4.59e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],6.87e-7 S cm⁻¹
+[Ho₂(η²-H₂L)₂(μ₂-H₂L)₂(Phen)₂(NO₃)₂(CH₃OH)],9.69e-6 S cm⁻¹
+Ni-CAT,0.2 S/cm
+Cu₃(BTC)₂,3.87×10⁻¹⁰ S/cm
+TCNQ@Cu₃(BTC)₂,0.11 S/cm
+TCNQ@Cu₃(BTC)₂,0.15 S/cm
+TCNQ@Cu₃(BTC)₂,0.22 S/cm
+TCNQ@Cu₃(BTC)₂,0.21 S/cm
+TCNQ@Cu₃(BTC)₂,0.17 S/cm
+PPy@Cu₃(BTC)₂,0.78 S/cm
+PPy@Cu₃(BTC)₂,0.96 S/cm
+PPy@Cu₃(BTC)₂,7.71 S/cm
+PPy@Cu₃(BTC)₂,7.13 S/cm
+Ni-mba-Na,4.002e-9 S cm⁻¹
+Ni-mba-K,>1e-11 S cm⁻¹
+NiII-NCF,11.0 mS m⁻¹
+NiIII-NCF,18.0 mS m⁻¹
+Cu3(HITP)2,0.2 S cm⁻¹
+In-L-Cl,4.75e-6 S cm⁻¹
+In-L-Cl,1.54e-5 S cm⁻¹
+In-L-Cl,1.86e-5 S cm⁻¹
+In-L-Cl,4.01e-5 S cm⁻¹
+In-L-Cl,6.05e-5 S cm⁻¹
+In-L-Cl,1.27e-4 S cm⁻¹
+In-L-Cl,2.33e-4 S cm⁻¹
+In-L-Cl,3.69e-4 S cm⁻¹
+In-L-Cl,4.78e-4 S cm⁻¹
+In-L-Cl,6.19e-4 S cm⁻¹
+In-L-Cl,8.50e-4 S cm⁻¹
+In-L-Cl,1.10e-3 S cm⁻¹
+In-L-Cl,1.32e-3 S cm⁻¹
+In-L-Cl,1.61e-3 S cm⁻¹
+In-L-Cl,1.88e-3 S cm⁻¹
+In-L-NO3,3.70e-6 S cm⁻¹
+In-L-NO3,1.18e-5 S cm⁻¹
+In-L-NO3,1.71e-5 S cm⁻¹
+In-L-NO3,3.62e-5 S cm⁻¹
+In-L-NO3,5.43e-5 S cm⁻¹
+In-L-NO3,6.14e-5 S cm⁻¹
+In-L-NO3,1.92e-4 S cm⁻¹
+In-L-NO3,2.86e-4 S cm⁻¹
+In-L-NO3,2.00e-4 S cm⁻¹
+In-L-NO3,2.82e-4 S cm⁻¹
+In-L-NO3,3.65e-4 S cm⁻¹
+In-L-NO3,4.59e-4 S cm⁻¹
+In-L-NO3,5.83e-4 S cm⁻¹
+In-L-NO3,7.26e-4 S cm⁻¹
+In-L-NO3,1.00e-3 S cm⁻¹
+NSPCFS@CoS2,6.7×10³ S/cm
+[Zn(L)Cl]n (1),4.72×10⁻³ S/cm
+[Zn(L)Cl]n (1),3.67×10⁻³ S/cm
+[Zn(L)Cl]n (1),2.66×10⁻³ S/cm
+[Zn(L)Cl]n (1),1.16×10⁻³ S/cm
+[Zn(L)Cl]n (1),7.20×10⁻⁴ S/cm
+[Zn(L)Cl]n (1),1.75×10⁻⁴ S/cm
+[Zn(L)Cl]n (1),1.65×10⁻⁵ S/cm
+[Zn(L)Cl]n (1),4.90×10⁻⁶ S/cm
+HL,1.36×10⁻³ S/cm
+HL,4.83×10⁻⁴ S/cm
+HL,1.73×10⁻⁴ S/cm
+HL,7.91×10⁻⁵ S/cm
+HL,3.57×10⁻⁵ S/cm
+HL,2.10×10⁻⁵ S/cm
+HL,1.45×10⁻⁵ S/cm
+HL,1.10×10⁻⁵ S/cm
+NiPc-Ni(NH)4,2.39e-4 S/m
+Cu-HHTC,1.97e-3 S/cm
+Cu-HHTC,3.02e-3 S/cm
+Cu-HHTC,3.32e-4 S/cm
+Cu-HHTP,1.97e-3 S/cm
+HKUST-1,1e-8 S/cm
+PPHK (PPy@HKUST-1),0.518 S/cm
+Cu[Cu(pdt)2],6×10^-4 S cm^-1
+Ni3(HITP)2,2 S cm⁻¹
+Ni3(HITP)2,40 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Ag-BHT,250 S cm⁻¹
+NiHAB,0.01-1600 S/cm
+Cu-HHTC,1.97×10⁻³ S/cm
+Cu-HHTC,3.02×10⁻³ S/cm
+Cu-HHTC,3.32×10⁻⁴ S/cm
+Cu3(TABTO)2-Ar,<1.0E-10 S/cm
+Cu3(TABTO)2-Ar,0.78 S/cm
+Cu3(TABTO)2-Ar,0.76 S/cm
+Cu3(TABTO)2-Air-1,<1.0E-10 S/cm
+Cu3(TABTO)2-Air-1,<1.0E-10 S/cm
+iodine-doped Cu3(TABTO)2-Ar,0.78 S/cm
+iodine-doped Cu3(TABTO)2-Ar,1.59 S/cm
+iodine-doped Cu3(TABTO)2-Air-1,<1.0E-10 S/cm
+HKUST-1,1×10⁻⁸ S/cm
+PPHK (PPy@HKUST-1),0.518 S/cm
+Ni-HAB-H,1.050 S/cm
+Ni-HAB-L,0.086 S/cm
+Ni₃(HITP)₂,6×10⁻⁴ S/cm
+NiPc-NiO4,4.8e-5 S m⁻¹
+NiPc-Ni(NH)4,2.39e-4 S m⁻¹
+PcCu-Cu-O,5 S m⁻¹
+CuHHTP,5.1e-5 S m⁻¹
+Ni₃(HITP)₂,37.1 S cm⁻¹
+MOF-74(Ni)-H₂O,4.43e-11 S/cm
+MOF-74(Ni)-H₂O,2.89e-6 S/cm
+MOF-74(Ni)-H₂O,1.74e-5 S/cm
+MOF-74(Ni)-H₂O-Urea,8.90e-10 S/cm
+MOF-74(Ni)-H₂O-Urea,2.36e-6 S/cm
+MOF-74(Ni)-H₂O-Urea,1.13e-5 S/cm
+MOF-74(Ni)-Urea,2.90e-12 S/cm
+MOF-74(Ni)-Urea,6.19e-4 S/cm
+MOF-74(Ni)-Urea,2.34e-3 S/cm
+MOF-74II(Ni)-H₂O,3.01e-11 S/cm
+MOF-74II(Ni)-H₂O,3.81e-9 S/cm
+MOF-74II(Ni)-H₂O,2.72e-8 S/cm
+Cu₃(C₆O₆)₂,92.95 S/cm
+Cu₃(C₆O₆)₂,0.0191 S/cm
+MOF-74II(Ni)-H₂O,3.01e-11 S/cm
+MOF-74II(Ni)-H₂O,3.81e-9 S/cm
+MOF-74II(Ni)-H₂O,2.72e-8 S/cm
+MOF-74II(Ni)-H₂O-Urea,3.75e-11 S/cm
+MOF-74II(Ni)-H₂O-Urea,6.31e-9 S/cm
+MOF-74II(Ni)-H₂O-Urea,6.68e-8 S/cm
+MOF-74II(Ni)-Urea,3.25e-11 S/cm
+MOF-74II(Ni)-Urea,6.47e-8 S/cm
+MOF-74II(Ni)-Urea,7.06e-7 S/cm
+FeTHQ,3.3 mS cm⁻¹
+FeTHQ,0.66 mS cm⁻¹
+Fe(C₂O₄)(H₂O)₂,1.3e-3 S cm⁻¹
+Fe(C₂O₄)(H₂O)₂,<1e-13 S cm⁻¹
+Ni₃(HITP)₂,2 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Cu₃(HHTP)₂,0.02 S cm⁻¹
+Fe₂(DSBDC),3.9e-6 S cm⁻¹
+TCNQ@Cu₃(BTC)₂,0.07 S cm⁻¹
+TCNQ@Cu₃(BTC)₂,1.5e-4 S cm⁻¹
+Cu₃(HHTP)₂,2×10⁻² S/cm
+Pt@Cu₃(HHTP)₂,1×10⁻³ S/cm
+Ni₃(HHTP)₂,1 × 10-3 S/cm
+Cu₃(HITP)₂,2×10⁻¹ S/cm
+ZIF-8/CNF nanocomposite,enhanced compared to pure ZIF-8 (unit not reported)
+Zn(TPP),1.3e-7 S cm⁻¹
+S-1,9.4e-2 S/cm
+S-2,7.4e-4 S/cm
+S-3,2.5e-6 S/cm
+S-4,3.5e-5 S/cm
+S-7,1.4e-6 S/cm
+S-8,3.7e-5 S/cm
+IC-MOF (Cu-TCPP),5.13e-6 S/m
+Ni₃(HITP)₂,2-150 S cm⁻¹
+Ni-HAB,70±15 S m⁻¹
+Cu-HAB,11±3 S m⁻¹
+Cu₃(HHTP)₂,0.2 S cm⁻¹
+Ni₂[CuPc(NH)₈],0.01 S m⁻¹
+Ni₂[CuPc(NH)₈],0.8 S m⁻¹
+Cu-DBC,1.0 S m⁻¹
+TCNQ@Cu₃(BTC)₂,0.46×10-3 S m⁻¹
+Ni3(HITP)2,40 S m⁻¹
+Cu3(HITP)2,0.2 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,1000 S cm⁻¹
+Cu-BHT,1000 S cm⁻¹
+Ni3(HITP)2,40 S m⁻¹
+Cu3(HITP)2,0.2 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,1000 S cm⁻¹
+Cu-BHT,1000 S cm⁻¹
+[Zn₃(H₂PO₄)₆(H₂O)₃](BTA),3.3e-7 S cm⁻¹
+[Zn₃(H₂PO₄)₆(H₂O)₃](BTA),9.0e-5 S cm⁻¹
+[Zn₃(H₂PO₄)₆(H₂O)₃](BTA),1.2e-3 S cm⁻¹
+[Zn₃(H₂PO₄)₆(H₂O)₃](BTA),3.3e-4 S cm⁻¹
+[Zn₃(H₂PO₄)₆(H₂O)₃](BTA),4.9e-3 S cm⁻¹
+[Zn₃(H₂PO₄)₆(H₂O)₃](BTA),6.5e-3 S cm⁻¹
+[Zn₃(H₂PO₄)₆(H₂O)₃](BTA),8.0e-3 S cm⁻¹
+Cu-HAB,0.01 S/cm
+Ni-HAB,1.0 S/cm
+Co-HAB,0.1 S/cm
+Co-HAB,0.0035 S/cm
+Y₆HOTP₂,9.0e-6 S/cm
+Y₆HOTP₂,5.1e-5 S/cm
+Y₆HOTP₂,3.7e-5 S/cm
+Y₆HOTP₂,2.0e-5 S/cm
+Eu₆HOTP₂,1.48e-6 S/cm
+UiO-66,Three orders of magnitude higher than pure UiO-66 comparative
+MIL-101(Cr),0.306 S/cm
+ZIF-8,0.05 S/cm
+Ni₃(HITP)₂,55.4 S cm⁻¹
+Co₃(HITP)₂,0.024 S cm⁻¹
+Cu₃(HITP)₂,0.75 S cm⁻¹
+[Fe(qsal)2][Ni(dmit)2]3·CH3CN·H2O,2.0 S cm⁻¹
+Cu3(HHB)2,7.3e-8 S cm⁻¹
+Ni3(HIB)2,8 S cm⁻¹
+Cu3(HIB)2,13 S cm⁻¹
+Cu3(HTB),1580 S cm⁻¹
+Cu3(HSeB),110 S cm⁻¹
+Li-IL@HKUST-1,1.10E-03 S cm⁻¹
+Li-IL@HKUST-1,4.59E-03 S cm⁻¹
+Fe3(PTC),10 S cm⁻¹
+Cu3(HHTT)2,~1 S cm⁻¹
+Cu3(HHTN)2,9.55e-10 S cm⁻¹
+Cu3(HHTX)2,8.38e-4 S cm⁻¹
+Ni3(Ni3HAHATN)2,2 S cm⁻¹
+Fe2FePcO8,2e-5 S cm⁻¹
+Cu3(HHTP)2,0.02 S cm⁻¹
+Ni3(HITP)2,40 S cm⁻¹
+Ni3(HITP)2,0.85 S m⁻¹
+Ni3(HITP)2,2.23 S m⁻¹
+Ni3(HITP)2,22.83 S m⁻¹
+Co3(HHTP)2,3.3e-5 S cm⁻¹
+Cu2CuPcO8,5.6e-4 S cm⁻¹
+Cu2CuPcO8,2e-3 S cm⁻¹
+Cu2CuPcO8,1e-6 to 1e-5 S cm⁻¹
+Ag5(HTB),250 S cm⁻¹
+Pd3(HTB)2,1e-7 S cm⁻¹
+Pd3(HTB)2,0.39 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Ni-BHT,0.15 S cm⁻¹
+Ni-BHT,0.0067 S cm⁻¹
+Ni-BHT,160 S cm⁻¹
+Ag-BHT,250 S cm⁻¹
+Ag-BHT,363 S cm⁻¹
+Cu3(HHB)2,7.3e-8 S cm⁻¹
+Ni3(HIB)2,8 S cm⁻¹
+Cu3(HTB),1580 S cm⁻¹
+Cu3(HSeB),110 S cm⁻¹
+Cu₃(HHTP)₂,0.2 S cm⁻¹
+Cu₃(HHTP)₂,0.002 S cm⁻¹
+Cu₃(HHTP)₂,0.02 S cm⁻¹
+Cu₃(HHTP)₂,0.023 S cm⁻¹
+Cu₃(HHTP)₂,0.023 S cm⁻¹
+Cu₃(HHTP)₂,0.02 S cm⁻¹
+Cu₃(HHTP)₂,0.03 S cm⁻¹
+Cu₃(HHTP)₂,0.01 S cm⁻¹
+Cu₃(HHTP)₂,0.027 S cm⁻¹
+Cu₃(HHTP)₂,3.80E-03 S cm⁻¹
+Cu₃(HHTP)₂,2.28E-03 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Ni₃(HITP)₂,2 S cm⁻¹
+Co-HAB-NSs,0.2 S/cm
+Dy-L,0.00645 μS/cm
+Dy-L,0.28694 μS/cm
+Dy-L,0.00022 μS/cm
+Ni₃(HITP)₂,5000 S m⁻¹
+"Ni3(2,3,6,7,10,11-hexaiminotriphenylene)2 (Ni-HITP)",97.5 S cm⁻¹
+Ni-HAB,70 S m⁻¹
+Cu-DBC,1.0 S m⁻¹
+Cu₃(HHTP)₂,20 S m⁻¹
+Cu₃(HHTP)₂,20 S m⁻¹
+Ni₃(HITP)₂,5000 S m⁻¹
+Cu-HAB,11 S m⁻¹
+Ni-HAB,70 S m⁻¹
+Cu₃(HHTP)₂,0.02 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Fe₃(HHTP)₂,0.8 S cm⁻¹
+Ni₃(HITP)₂,58.8 S cm⁻¹
+Ni₃(HITP)₂,55.4 S cm⁻¹
+Ni₃(HITP)₂,150 S cm⁻¹
+Cu-BHT,2500 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,2000 S cm⁻¹
+Cu-BHT,0.25 K
+Cu₃(HHTP)₂,0.00228 S cm⁻¹
+Ni-PTC,9 S cm⁻¹
+Zn-HAB,0.00086 S cm⁻¹
+ZIF-8@MXene,4.40 mS/cm
+ZIF-8,2.48 mS/cm
+Co-HAB,1.57 S cm⁻¹
+Cu₃(HHTP)₂,3.8e-7 S/cm
+Cu₃(HHTP)₂,2.1e-3 S/cm
+Zn3(IBT)2(H2O)2,6.16e-6 S/cm
+Zn3(IBT)2(H2O)2,1.98e-5 S/cm
+{[Fe(BTB)(H2O)4]·5H2O}n (CFA-17),2.5e-7 S/cm
+{[Fe(BTB)(H2O)4]·5H2O}n (CFA-17),1.1e-4 S/cm
+{[Fe(BTB)(H2O)4]·5H2O}n (CFA-17),1.3e-5 S/cm
+{[Fe(BTB)(H2O)4]·5H2O}n (CFA-17),3.3e-3 S/cm
+{[Fe(BTB)(H2O)4]·5H2O}n (CFA-17),5.2e-4 S/cm
+{[Fe(BTB)(H2O)4]·5H2O}n (CFA-17),7.0e-4 S/cm
+[Cu4(L-Me3)(NO3)·3H2O]n,3.3e-7 S/cm
+[Cu4(L-Me3)(NO3)·3H2O]n,8.51e-9 S/cm
+[Cu4(L-Me3)(NO3)·3H2O]n,5.81e-8 S/cm
+"[Cu4(S,S or R,R-L-OH)3(NO3)·3H2O]n",6.4e-5 S/cm
+"[Cu4(S,S or R,R-L-OH)3(NO3)·3H2O]n",7.08e-7 S/cm
+"[Cu4(S,S or R,R-L-OH)3(NO3)·3H2O]n",2.06e-6 S/cm
+Cu₃(HHTP)₂,3.8e-7 S/cm
+Cu₃(HHTP)₂,2.1e-3 S/cm
+Cu-BHT,1005 S/cm
+Cu-BHT,1532 S/cm
+{[Cd(PBPA)(OAc)(H2O)]OAc·9H2O}n,7.19e-5 S/cm
+"{[Co(4,4'-bipy)4(H2O)2](4,4'-bipy)·2NO3·(5.4H2O)}n (PCM-1)",1.85e-2 S/cm
+[Ce(Cbp)2]Br0.25Cl0.75·6H2O·2DMF (Ce-I),3.1e-7 S/cm
+[Ce(Cbp)2]Br0.25Cl0.75·6H2O·2DMF (Ce-I),1.92e-6 S/cm
+Cu₃(HITP)₂,0.2 S cm⁻¹
+Cu₃(HITP)₂,0.13 S cm⁻¹
+Cu₃(HITP)₂,0.2 S cm⁻¹
+Cu₃(HITP)₂,0.13 S cm⁻¹
+Cu-THQ,5.4e-8 S cm⁻¹
+Ni₉(HHTP)₄,0.4 S·cm⁻¹
+Ni₉(HHTP)₄,1.1e-4 S·cm⁻¹
+Ni₉(HHTP)₄,1.1e-3 S·cm⁻¹
+Ni₉(HHTP)₄,3.6e-3 S·cm⁻¹
+Ni₉(HHTP)₄,1.0e-1 S·cm⁻¹
+Ni₉(HHTP)₄,1.0e-2 S·cm⁻¹
+Ni₉(HHTP)₄,0.26 S·cm⁻¹
+Ni₉(HHTP)₄,6.0e-3 S·cm⁻¹
+Cu₃(HHTP)₂,0.1 S·cm⁻¹
+Cu₃(HHTP)₂,0.55 S·cm⁻¹
+Cu₃(HHTP)₂,1.5 S·cm⁻¹
+Cu₃(HHTP)₂,10⁻⁴ S·cm⁻¹
+Cu₃(HHTP)₂,2.3e-2 S·cm⁻¹
+Cu₃(HHTP)₂,2.0e-2 S·cm⁻¹
+Cu₃(HHTP)₂,4.5e-2 S·cm⁻¹
+Cu₃(HHTP)₂,2.0e-2 S·cm⁻¹
+Cu₃(HHTP)₂,7.6e-3 S·cm⁻¹
+Cu₃(HHTP)₂,8.0e-3 S·cm⁻¹
+Cu₃(HHTP)₂,1.0e-2 S·cm⁻¹
+Cu₃(HHTP)₂,3.0e-3 S·cm⁻¹
+Co₉(HHTP)₄,2.7e-2 S·cm⁻¹
+Co₉(HHTP)₄,3.3e-3 S·cm⁻¹
+Co₉(HHTP)₄,3.2e-2 S·cm⁻¹
+Co₉(HHTP)₄,2.7e-6 S·cm⁻¹
+Co₉(HHTP)₄,2.0e-3 S·cm⁻¹
+Fe₃(HHTP)₂,3.0e-3 S·cm⁻¹
+Fe₃(HHTP)₂,5.6e-3 S·cm⁻¹
+Ni₃(HITP)₂,150 S·cm⁻¹
+Ni₃(HITP)₂,39.7 S·cm⁻¹
+Ni₃(HITP)₂,0.00075 S·cm⁻¹
+Ni₃(HITP)₂,40 S·cm⁻¹
+Ni₃(HITP)₂,37.2 S·cm⁻¹
+Ni₃(HITP)₂,0.00085-0.23 S·cm⁻¹
+Ni₃(HITP)₂,50 S·cm⁻¹
+Ni₃(HITP)₂,58.8 S·cm⁻¹
+Ni₃(HITP)₂,55.4 S·cm⁻¹
+Ni₃(HITP)₂,39 S·cm⁻¹
+Ni₃(HITP)₂,1.896 S·cm⁻¹
+Cu₃(HITP)₂,0.75 S·cm⁻¹
+Cu₃(HITP)₂,0.2 S·cm⁻¹
+Co₃(HITP)₂,0.75 S·cm⁻¹
+Co₃(HITP)₂,67.8 S·cm⁻¹
+Co₃(HITP)₂,0.0008 S·cm⁻¹
+Mn₃(HITP)₂,0.024 S·cm⁻¹
+Mn₃(HITP)₂,44.92 S·cm⁻¹
+Ni₃(THT)₂,0.00036 S·cm⁻¹
+Na₁.₈Pt₃(THT)₂,3.86e-4 S·cm⁻¹
+Pt₃(THT)₂,1e-6 S·cm⁻¹
+Cu₃(THT)₂,2.4e-8 S·cm⁻¹
+Fe₃(THT)₂(NH₄)₃,3.4e-2 S·cm⁻¹
+Fe₃(THT)₂(NH₄)₃,0.2 S·cm⁻¹
+Co₃(TPHS)₂,1e-6 S·cm⁻¹
+Ni₃(HITP)₂,39.84 S/cm
+Cu₃(HHTP)₂,0.2 S·cm⁻¹
+Cu-THQ,5.36 ×10⁻⁶ S m⁻¹
+Cu(111)@Cu-THQ,5.36 ×10⁻⁶ S m⁻¹
+[Cd(adc)(4-phpy)₂(H₂O)₂],2.55 times higher than compound 2
+[Cd(nip)(4-clpy)(CH₃OH)],12.68 ×10⁻⁴ S m⁻¹
+[Cd(nip)(4-brpy)(CH₃OH)],19.38 ×10⁻⁴ S m⁻¹
+[Cd(nip)(4-phpy)(H₂O)]·DMF·3H₂O,22.25 ×10⁻⁴ S m⁻¹
+Cu₃(HHTP)₂,0.11 S cm⁻¹
+Ni₃(HITP)₂,150 S m⁻¹
+Cu₃(HHTP)₂,8 S m⁻¹
+Fe₂(BDT)₃,6 × 10⁻⁵ S m⁻¹
+Co-CAT-1,3.3 × 10⁻³ S m⁻¹
+Ni-CAT-1,1.1 × 10⁻³ S m⁻¹
+Cu-BHS,110 S m⁻¹
+[Ag₂(4-pyr-ph-cb)₂][CF₃SO₃]₂ (12'),increased by over 40% (unit not reported)
+Zn-HAB,0.86 mS cm⁻¹
+Ni₃(HITP)₂,2 S cm⁻¹
+[Zn(ADC)(PBT)₂(H₂O)₂],1.31e-2 S m⁻¹
+[Zn(Succ)(PBT)₂(H₂O)₂],1.80e-5 S m⁻¹
+[Co(C₉H₆NS)₂],1.7e-7 S cm⁻¹
+Ni-PTC,9.0 S cm⁻¹
+Ni-PTC,10.0 S cm⁻¹
+UiO-66,7.0e-6 S cm⁻¹
+UiO-66-SO₃H,0.171 S cm⁻¹
+UiO-66-NH₂,0.184 S cm⁻¹
+MIL-101-SO₃H,0.064 S cm⁻¹
+ZIF-67,0.042 S cm⁻¹
+MOF-1,4.2 ×10⁻² S cm⁻¹
+MOF-1,1 ×10⁻⁴ S cm⁻¹
+1 wt% MOF-1/Aquivion,3.49 ×10⁻² S cm⁻¹
+ZIF-67,1.4e-6 S cm⁻¹
+ZIF-67,2.6e-4 S cm⁻¹
+ZCPL,1.4e-6 S cm⁻¹
+ZCPL,2.6e-4 S cm⁻¹
+Cu₃(HHTP)₂,0.91 mS/cm
+Pt@cMOF,0.081 mS/cm
+Ru@cMOF,0.070 mS/cm
+PtRu@cMOF,0.10 mS/cm
+Li-HPAA,1.1e-4 S/cm
+Na-HPAA,5.6e-3 S/cm
+K-HPAA,1.3e-3 S/cm
+Cs-HPAA,3.5e-5 S/cm
+LiTFTA,1.2e-5 S/cm
+β-PCMOF2(Tz)0.30,2e-4 S/cm
+β-PCMOF2(T2)4S,510 S/cm
+Cs₃(THB)(H₂O)₃.₄ (S-2),1.1e-5 S/cm
+PCMOF2-1/2,2.1e-2 S/cm
+Ni₃(HITP)₂,1.8 S cm⁻¹
+Cu₃(HHTP)₂,0.007 S cm⁻¹
+Cu₃(HHTP)₂,0.0001-0.3 S cm⁻¹
+S-1,1.2e-6 S/cm
+S-1,7.9e-6 S/cm
+S-1,1.0e-3 S/cm
+S-2,1.1e-5 S/cm
+Ca-SBBA,8.6 × 10^-6 S/cm
+Sr-SBBA,4.4e-5 S/cm
+Ca-BTC-H₂O,1.2e-4 S/cm
+Ca-BTC-DMF,4.08e-5 S/cm
+Ni₃(HITP)₂,40 S cm⁻¹
+Fe(tri)₂,10⁻¹² S/m
+Fe(tri)₂,increased by 9 orders of magnitude S/m
+Fe₂(BDP)₃,increased by 5 orders of magnitude S/m
+NU-1000,1.3 × 10⁻⁷ S cm⁻¹
+Fe₂(DSBDC),increased by 3 orders of magnitude S/cm
+EG-MOF-74(Mn),9×10⁻¹⁰ S m⁻¹
+MnO/Mn₇C₃@NGC (Mn-L15),0.69 S m⁻¹
+Mg-(p-H6BBPA),9.4e-5 S/cm
+Zn-(m-H6BBPA),9.4e-5 S/cm
+Mg2(OBA)2(H2O)6·2H2O (S-6),1.96e-3 S/cm
+Mg2(OBA)2(H2O)6·2H2O (S-6),2.2e-3 S/cm
+Mg2(OBA)2(H2O)6·2H2O (S-6),1.27e-2 S/cm
+Mg-BPTC,1.8e-8 S/cm
+Mg-BPTC,6.9e-7 S/cm
+Mg-BPTC,2.6e-4 S/cm
+Sr-BPTC,1.6e-6 S/cm
+Sr-BPTC,2.7e-4 S/cm
+Mg2(H2O)4(H2EBTC)·H2O (PCMOF10),3.55e-2 S/cm
+Mg2(H2O)4(H2EBTC)·H2O (PCMOF10),4.17e-4 S/cm
+Mg2(H2O)4(H2EBTC)·H2O (PCMOF10),7.2e-6 S/cm
+MnO/Mn₇C₃@NGC (Mn-L18),1.38 S m⁻¹
+MnO/Mn₇C₃@NGC (Mn-L21),1.98 S m⁻¹
+MnO/Mn₇C₃@NGC (Mn-L24),4.66 S m⁻¹
+S-5,1.0e-5 S/cm
+S-5,2.5e-4 S/cm
+S-5,7.5e-9 S/cm
+S-6,1.96e-3 S/cm
+S-6,2.2e-3 S/cm
+S-6,1.27e-2 S/cm
+Ni₃(HITP)₂,40-100 S/cm
+Co₃(THT)₂,10-50 S/cm
+A-CuHHTP,0.00174 S cm⁻¹
+B-CuHHTP,0.00222 S cm⁻¹
+C-CuHHTP,0.00204 S cm⁻¹
+2D-CuTABQ,8.1e-5 S/m
+1D-CuTABQ,9.7e-3 S/m
+Co₃(HITP)₂,6779.66 S/m
+Mn₃(HITP)₂,4492.36 S/m
+S-1,7.17e-2 S/cm
+S-2,6.17e-2 S/cm
+S-2,5.76e-2 S/cm
+S-2,7.40e-7 S/cm
+S-4,1.48e-3 S/cm
+S-4,2.3e-3 S/cm
+S-4@HGO,1.09e-3 S/cm
+S-5,1.7e-4 S/cm
+S-6,1.1e-4 S/cm
+S-5@PVA-10,2.1e-4 S/cm
+S-6@PVA-10,2.9e-4 S/cm
+S-7,5.7e-5 S/cm
+Im@S-7,4.53e-4 S/cm
+Im@S-7,6.84e-4 S/cm
+S-8,1.92e-6 S/cm
+S-8,1.104e-4 S/cm
+S-10,1.19e-3 S/cm
+S-11,8.95e-4 S/cm
+S-12,4.63e-4 S/cm
+S-13,5.24e-3 S/cm
+S-13,1.19e-3 S/cm
+S-13,1.64e-3 S/cm
+S-13,4.58e-3 S/cm
+La-PCMOF-5,1.3e-3 S/cm
+La-PCMOF-5,2.5e-3 S/cm
+Ce-PCMOF-5,1.2e-3 S/cm
+Pr-PCMOF-5,3.9e-3 S/cm
+Nd-PCMOF-5,2.1e-4 S/cm
+Sm-PCMOF-5,2.3e-4 S/cm
+Eu-PCMOF-5,1.9e-4 S/cm
+Gd-PCMOF-5,1.5e-4 S/cm
+Mg₂(DOBDC)(DMF)₂,2.1e-14 S/cm
+Mg₂(DOBDC)(DMF)₂,6e-13 S/cm
+S-40,4.97e-3 S/cm
+S-41,2.8e-6 S/cm
+S-42,3.7e-6 S/cm
+SmHEDP-guest,9.17e-2 S/cm
+SmHEDP-H₂O,1.22e-6 S/cm
+SmHEDP-H₂O,3.38e-5 S/cm
+S-43,6.47e-4 S/cm
+MFM-550(Ba),1e-5 S/cm
+MFM-555(Ho)(H2SO4-doped),1e-2 S/cm
+La7-[RuC]4,1.8e-10 S/cm
+SmHEDP-TEG,1.21e-3 S/cm
+SmHEDP-TEG,9.17e-2 S/cm
+MFM-550(Ba),1e-5 S/cm
+MFM-555(Ho)(H2SO4-doped),1e-2 S/cm
+La7-[RuC]4,1.8e-10 S/cm
+SmHEDP-TEG,1.21e-3 S/cm
+SmHEDP-TEG,9.17e-2 S/cm
+Na-CS,0.235 S/cm
+Na-CS,0.23 S/cm
+Na-CS,0.21 S/cm
+K-CS,0.23 S/cm
+Na-CS,0.235 S/cm
+Na-CS,0.23 S/cm
+Na-CS,0.21 S/cm
+K-CS,0.23 S/cm
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,0.8e-2 S cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,1e-5 to 1e-4 S cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,1e-12 S cm⁻¹
+K₂(adp)[Zn₂(ox)₃]·3H₂O,1.2e-4 S cm⁻¹
+Rb₂(adp)[Zn₂(ox)₃]·3H₂O,4.3e-5 S cm⁻¹
+Fe(TA)2,6.33 S/cm
+Fe(TA)2,50.6 nS/cm
+Fe(TA)2,611 nS/cm
+Fe(TA)2,1.21 μS/cm
+Fe(TA)2,8.25 μS/cm
+Fe(TA)2,91.0 μS/cm
+Fe(TA)2,1.08 ×10^5 S/cm
+Fe(TA)2,4.84 ×10^5 S/cm
+Fe(TA)2,1.53 ×10^4 S/cm
+Fe(TA)2,6.30 ×10^4 S/cm
+Hf-UiO-66,1.24E-4 S·cm⁻¹
+Hf-UiO-66,1.77E-4 S·cm⁻¹
+Hf-UiO-66,1.89E-4 S·cm⁻¹
+Hf-UiO-66,3.14E-4 S·cm⁻¹
+Hf-UiO-66,5.95E-4 S·cm⁻¹
+Hf-UiO-66,1.11E-3 S·cm⁻¹
+Hf-UiO-66,1.82E-3 S·cm⁻¹
+Hf-UiO-66,2.51E-3 S·cm⁻¹
+Hf-UiO-66-(OH)₂,6.56E-4 S·cm⁻¹
+Hf-UiO-66-(OH)₂,7.98E-4 S·cm⁻¹
+Hf-UiO-66-(OH)₂,1.00E-3 S·cm⁻¹
+Hf-UiO-66-(OH)₂,1.37E-3 S·cm⁻¹
+Hf-UiO-66-(OH)₂,1.54E-3 S·cm⁻¹
+Hf-UiO-66-(OH)₂,2.13E-3 S·cm⁻¹
+Hf-UiO-66-(OH)₂,2.43E-3 S·cm⁻¹
+Hf-UiO-66-(OH)₂,4.33E-3 S·cm⁻¹
+Hf-UiO-66-NH₂,2.28E-5 S·cm⁻¹
+Hf-UiO-66-NH₂,4.79E-5 S·cm⁻¹
+Hf-UiO-66-NH₂,8.06E-5 S·cm⁻¹
+Hf-UiO-66-NH₂,9.94E-5 S·cm⁻¹
+Hf-UiO-66-NH₂,1.81E-4 S·cm⁻¹
+Hf-UiO-66-NH₂,3.03E-4 S·cm⁻¹
+Hf-UiO-66-NH₂,4.41E-4 S·cm⁻¹
+Hf-UiO-66-NH₂,1.10E-3 S·cm⁻¹
+Im@1,1.48e-5 S·cm⁻¹
+Im@1,2.09e-5 S·cm⁻¹
+Im@1,1.48e-4 S·cm⁻¹
+Im@1,5.13e-4 S·cm⁻¹
+Im@1,7.28e-4 S·cm⁻¹
+Im@1,1.15e-2 S·cm⁻¹
+Im@2,1.31e-5 S·cm⁻¹
+Im@2,9.55e-4 S·cm⁻¹
+Im@2,1.32e-2 S·cm⁻¹
+Im@3,7.70e-7 S·cm⁻¹
+Im@3,2.92e-4 S·cm⁻¹
+Im@3,1.32e-2 S·cm⁻¹
+NaCu₃(mtz)₄,1.93e-7 S·cm⁻¹
+NaCu₃(mtz)₄,4.55e-6 S·cm⁻¹
+NaCu₃(mtz)₄,1.03e-4 S·cm⁻¹
+NaCu₃(mtz)₄,1.39e-3 S·cm⁻¹
+NaCu₃(mtz)₄,3.47e-3 S·cm⁻¹
+NaCu₃(mtz)₄,4.99e-3 S·cm⁻¹
+NaCu₃(mtz)₄,6.54e-3 S·cm⁻¹
+NaCu₃(mtz)₄,9.24e-3 S·cm⁻¹
+NaCu₃(mtz)₄,1.33e-2 S·cm⁻¹
+Ni-HHTP,6e-3 S cm⁻¹
+Co-TPHS,1.0E-6 S cm⁻¹
+Co-TPHS,1.0E-5 S cm⁻¹
+Co-BTS,0.6 S cm⁻¹
+Cu-BHT,1414 S cm⁻¹
+Cu-BHT,2500 S cm⁻¹
+Polyacrylamide-polyethyleneimine-glycerol-salt composite hydrogel fiber,0.75 S m⁻¹
+Cu-BHT,10.92 S cm⁻¹
+rGO/Cu-BHT 1:1,1.63 S cm⁻¹
+rGO/Cu-BHT 3:1,2.31 S cm⁻¹
+rGO/Cu-BHT 1:3,1.01 S cm⁻¹
+rGO/Cu-BHT 1:10,1.22 S cm⁻¹
+Cu[Cu(pdt)₂],6×10⁻⁴ S cm⁻¹
+[Fe₂(dhbq)₃]²⁻,0.16 S cm⁻¹
+Fe-chloranilate framework,1.4×10⁻² S cm⁻¹
+Fe-chloranilate framework,5.1×10⁻⁴ S cm⁻¹
+[Zn₂(Cl₂dhbq)₃]²⁻,1.5×10⁻⁹ S cm⁻¹
+Mn₂(DSBDC),2.5×10⁻¹² S cm⁻¹
+Mn₂(DOBDC),3.9×10⁻¹³ S cm⁻¹
+Fe₂(DSBDC),3.9×10⁻⁶ S cm⁻¹
+Fe₂(DOBDC),3.2×10⁻⁷ S cm⁻¹
+[Cu₂(Hmna)(mna)][NH₄],≈11 S cm⁻¹
+ZIF-67,4.82e-3 S m⁻¹
+ZIF-67,128.5 S m⁻¹
+ZIF-67,3247 S m⁻¹
+ZIF-67,2586 S m⁻¹
+ZIF-67,3069 S m⁻¹
+Zn₂(TTFTB),3.95×10⁻⁶ S cm⁻¹
+Mn₂(TTFTB),≈10⁻⁶ to 10⁻⁴ S cm⁻¹
+Co₂(TTFTB),1.49×10⁻⁵ S cm⁻¹
+Cd₂(TTFTB),2.86×10⁻⁴ S cm⁻¹
+Zn-anthracene MOF,1.3×10⁻³ S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Cu₃(HIB)₂,1300 S m⁻¹
+Ni₃(HIB)₂,800 S m⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,2500 S cm⁻¹
+Co-THT,0.2 S cm⁻¹
+Co-TPHS,1e-6 S cm⁻¹
+NiTAA-MOF,0.01 S cm⁻¹
+PTC-Fe,10 S cm⁻¹
+K₃Fe₂[PcFe-O₈],2e-3 S m⁻¹
+NiDT,2.8 S cm⁻¹
+NiDT,1.6e2 S cm⁻¹
+PtDT,1e-7 S cm⁻¹
+PtDT,0.39 S cm⁻¹
+Zn₃(DL-lac)₂(pybz)₂,3.42 × 10⁻³ S cm⁻¹
+(NBu₄)₂Fe₂(DHBQ)₃,1.07 mS cm⁻¹
+UiO-66,8.11e-5 S cm⁻¹
+UiO-66-CO₂H,1.53e-4 S cm⁻¹
+LCMOF-1,4.42e-4 S cm⁻¹
+LCMOF-1,3.45e-5 S cm⁻¹
+LCMOF-1,1.43e-3 S cm⁻¹
+Co-MOF,1.42e-3 S/cm
+LCMOF-1,4.42e-4 S cm⁻¹
+LCMOF-1,3.45e-5 S cm⁻¹
+LCMOF-1,1.43e-3 S cm⁻¹
+LCMOF-1,4.42e-4 S cm⁻¹
+LCMOF-1,3.45e-5 S cm⁻¹
+LCMOF-1,1.43e-3 S cm⁻¹
+Ni-HATP·6HCl,0.2 S/cm
+Ni-HHTP,0.006 S/cm
+Ni-TA,6.8e-8 S/cm
+Ni-Hatz,1.5e-10 S/cm
+Ni-ATA,2.5e-10 S/cm
+UiO-66,14 S/cm
+UiO-66-NH2,14 S/cm
+UiO-66-Br,14 S/cm
+Zr-MOF-808,<10⁻¹¹ S/cm
+Zr-MOF-808,8.9×10⁻⁵ S/cm
+Zr-MOF-808,1.0×10⁻⁴ S/cm
+Zr-MOF-808,1.2×10⁻⁴ S/cm
+Zr-MOF-808,1.4×10⁻⁴ S/cm
+Zr-MOF-808,1.6×10⁻⁴ S/cm
+Zr-MOF-808,2.0×10⁻⁴ S/cm
+Zr-MOF-808,2.4×10⁻⁴ S/cm
+Zr-MOF-808,3.1×10⁻⁴ S/cm
+Ce-MOF-808,1.5×10⁻¹¹ S/cm
+Ce-MOF-808,4.4×10⁻³ S/cm
+Ce-MOF-808,4.6×10⁻³ S/cm
+Ce-MOF-808,4.9×10⁻³ S/cm
+Ce-MOF-808,5.3×10⁻³ S/cm
+Ce-MOF-808,5.6×10⁻³ S/cm
+Ce-MOF-808,6.0×10⁻³ S/cm
+Ce-MOF-808,6.4×10⁻³ S/cm
+Ce-MOF-808,6.7×10⁻³ S/cm
+Ce-MOF-808,~10⁻⁷ S/cm
+UiO-66-NO2,14 S/cm
+CuTOTP-OC2,2e-3 S cm⁻¹
+CuTOTP-OC4,6e-4 S cm⁻¹
+CuTOTP-OC6,4e-4 S cm⁻¹
+CuTOTP-OC18,1e-7 S cm⁻¹
+Cu₃(HHTP)₂,1e-3 to 1e-2 S cm⁻¹
+Cu₃(HHTP)₂,1.5 S cm⁻¹
+Cu-THQ,0.18 μS·cm⁻¹
+ZIF-8,1.56e-2 S/cm
+CZ,87.7 S/cm
+Co-NC@AZO,9.8 S cm⁻¹
+Mn₂(TTFTB),1.0e-4 S cm⁻¹
+Co₂(TTFTB),5.0e-5 S cm⁻¹
+Cd₂(TTFTB),6.79e-4 S cm⁻¹
+Zn₂(TTFTB),2.03e-7 S cm⁻¹
+Yb₆(TTFTB)₅,9e-7 S cm⁻¹
+Lu₆(TTFTB)₅,3e-7 S cm⁻¹
+Ni-HHTP,4.26e-4 S m^-1
+[K(TTFTC)H₂]ₙ,1e-3 S cm⁻¹
+[Zn₃(ExTTFTB)₂(H₂O)₄]·6EtOH,2.5e-10 S cm⁻¹
+I₂@[Zn₃(ExTTFTB)₂(H₂O)₄]·6EtOH (washed),1.8e-8 S cm⁻¹
+I₂@[Zn₃(ExTTFTB)₂(H₂O)₄]·6EtOH (unwashed),2.7e-6 S cm⁻¹
+{[Sr(ntca)(H₂O)₂]·H₂O}ₙ,~1e-4 S cm⁻¹
+PMC-1,1.0-3.3 ×10⁻³ S cm⁻¹
+PMC-1,1.2-3.7 ×10⁻² S cm⁻¹
+PMC-1,1.5-7.6 ×10⁻⁶ S cm⁻¹
+ANMOF-74(Zn),6.0 ×10⁻⁸ S cm⁻¹
+ANMOF-74(Mg),5.0 ×10⁻⁹ S cm⁻¹
+ANMOF-74(Ni),4.0 ×10⁻⁷ S cm⁻¹
+ANMOF-74(Co),4.0 ×10⁻⁸ S cm⁻¹
+ANMOF-74(Mn),3.0 ×10⁻⁸ S cm⁻¹
+HoHHTP,0.05 S cm⁻¹
+LaHHTP,0.9e-4 S cm⁻¹
+YbHHTP,0.010 S cm⁻¹
+NdHHTP,0.80e-3 S cm⁻¹
+[Mn(μ-pz)(μ-Cl)₂]ₙ,9.4e-11 S cm⁻¹
+[Sr(Hbtc)(H₂O)]ₙ,1.0e-6 S cm⁻¹
+[Sr(Hbtc)(H₂O)]ₙ,6.5e-6 S cm⁻¹
+[{Rh₂(acam)₄}₂I]ₙ·6H₂O,1.4e-3 S cm⁻¹
+[{Rh₂(acam)₄}₂I]ₙ·6H₂O,7.0e-9 S cm⁻¹
+Cu-MOF,10.96 S cm⁻¹
+[{Rh2(acam)4}2I]n·6H2O,1.4e-3 S cm⁻¹
+[{Rh2(acam)4}2I]n·6H2O,7.0e-9 S cm⁻¹
+[Rh2(acam)4Br]n,<2e-7 S cm⁻¹
+[Rh2(acam)4Cl]n·7H2O,<2e-7 S cm⁻¹
+[{Rh2(acam)4}3(μ3-Cl)2]n·4H2O,2e-7 S cm⁻¹
+[{Rh2(acam)4}2(μ4-ReO4)],8.9e-6 S cm⁻¹
+Cu-THQ,1.5e-7 S cm⁻¹
+COF-366-Co,1e-6 S cm⁻¹
+Fe(dhbq),5e-6 S cm⁻¹
+Ni-TTO,30 S/cm
+Ni-ETT,30 S cm⁻¹
+Ni-TTO,30 S cm⁻¹
+Cu-BHT,231 S cm⁻¹
+Cu₃(BTC)₂,0.0114 mS m⁻¹
+BQ@Cu₃(BTC)₂,0.169 mS m⁻¹
+DFCF 2,1.99e-5 S·cm⁻¹
+DFCF 2,6.31e-7 S·cm⁻¹
+DFCF 1,2.65e-6 S·cm⁻¹
+DFCF 1,2.77e-6 S·cm⁻¹
+DFCF 1,2.52e-5 S·cm⁻¹
+DFCF 1,4.27e-5 S·cm⁻¹
+DFCF 1,1.67e-3 S·cm⁻¹
+DFCF 1,1.53e-5 S·cm⁻¹
+DFCF 1,1.70e-5 S·cm⁻¹
+DFCF 1,4.93e-5 S·cm⁻¹
+DFCF 1,1.29e-4 S·cm⁻¹
+DFCF 1,2.08e-3 S·cm⁻¹
+DFCF 1,2.83e-5 S·cm⁻¹
+DFCF 1,3.91e-5 S·cm⁻¹
+DFCF 1,1.00e-4 S·cm⁻¹
+DFCF 1,2.59e-4 S·cm⁻¹
+DFCF 1,2.78e-3 S·cm⁻¹
+DFCF 1,5.67e-5 S·cm⁻¹
+DFCF 1,9.53e-5 S·cm⁻¹
+DFCF 1,2.50e-4 S·cm⁻¹
+DFCF 1,3.38e-4 S·cm⁻¹
+DFCF 1,5.09e-3 S·cm⁻¹
+DFCF 1,1.65e-4 S·cm⁻¹
+DFCF 1,1.85e-4 S·cm⁻¹
+DFCF 1,4.13e-4 S·cm⁻¹
+DFCF 1,3.78e-3 S·cm⁻¹
+DFCF 1,6.19e-3 S·cm⁻¹
+DFCF 1,2.66e-4 S·cm⁻¹
+DFCF 1,3.63e-4 S·cm⁻¹
+DFCF 1,8.71e-4 S·cm⁻¹
+DFCF 1,5.04e-3 S·cm⁻¹
+DFCF 1,6.95e-3 S·cm⁻¹
+DFCF 1,4.72e-4 S·cm⁻¹
+DFCF 1,6.65e-4 S·cm⁻¹
+DFCF 1,1.32e-3 S·cm⁻¹
+DFCF 1,5.91e-3 S·cm⁻¹
+DFCF 1,7.91e-3 S·cm⁻¹
+DFCF 1,9.50e-4 S·cm⁻¹
+DFCF 1,1.86e-3 S·cm⁻¹
+DFCF 1,2.86e-3 S·cm⁻¹
+DFCF 1,8.03e-3 S·cm⁻¹
+DFCF 1,1.14e-2 S·cm⁻¹
+DFCF 1,2.08e-7 S·cm⁻¹
+DFCF 1,2.47e-7 S·cm⁻¹
+DFCF 1,6.31e-7 S·cm⁻¹
+DFCF 1,2.95e-7 S·cm⁻¹
+DFCF 1,3.72e-7 S·cm⁻¹
+DFCF 1,7.34e-7 S·cm⁻¹
+DFCF 1,4.15e-7 S·cm⁻¹
+DFCF 1,6.43e-7 S·cm⁻¹
+DFCF 1,8.65e-7 S·cm⁻¹
+DFCF 1,9.54e-7 S·cm⁻¹
+DFCF 1,1.10e-6 S·cm⁻¹
+DFCF 1,1.14e-6 S·cm⁻¹
+DFCF 1,1.60e-6 S·cm⁻¹
+DFCF 1,1.89e-6 S·cm⁻¹
+DFCF 1,2.14e-6 S·cm⁻¹
+DFCF 1,1.95e-6 S·cm⁻¹
+DFCF 1,2.31e-6 S·cm⁻¹
+DFCF 1,3.57e-6 S·cm⁻¹
+DFCF 1,2.63e-6 S·cm⁻¹
+DFCF 1,3.55e-6 S·cm⁻¹
+DFCF 1,1.07e-5 S·cm⁻¹
+DFCF 1,3.60e-6 S·cm⁻¹
+DFCF 1,8.33e-6 S·cm⁻¹
+DFCF 1,1.99e-5 S·cm⁻¹
+Cu₃(C₆O₆)₂,1.2e-6 S cm⁻¹
+Cu₃(C₆O₆)₂,1.7e-4 S cm⁻¹
+Cr/sBDC-Gel-0.2M,5.0e-3 S/cm
+MIL-101-SO₃H,6.9e-5 S/cm
+MIL-101-SO₃H,8.7e-4 S/cm
+ZIF-8,9.2e-2 S cm⁻¹
+ZIF-67,9.2e-2 S cm⁻¹
+UiO-67,1.44e-3 S cm⁻¹
+MIL-101,3.0e-3 S cm⁻¹
+MIL-101,1.0e-2 S cm⁻¹
+MIL-101-NH₂,4.1e-2 S cm⁻¹
+Cr/sBDC-Gel-0.4 M,7.84e-3 S cm⁻¹
+NiPc-NiO4,4.8×10^-7 S cm^-1
+Cu3(HHTQ)2,2.74±0.15×10^-5 S cm^-1
+Cu-THQ,1.5×10^-7 S cm^-1
+Cu3(HHTP)2,2.28e-3 S/cm
+Cu3(HHTP)2,4.86e-4 S/cm
+Cu3(HHTP)2,5.59e-3 S/cm
+Cu3(HHTP)2,2.9e-3 S/cm
+MIL-101-SO3H,6.9e-5 S/cm
+MIL-101-SO3H,8.7e-4 S/cm
+Cr/sBDC-Gel-0.2M,5.0e-3 S/cm
+1IIm,2.2e-5 S cm⁻¹
+2IIm,1.0e-7 S cm⁻¹
+1IHis,1.7e-3 S cm⁻¹
+1IHis,3.0e-5 S cm⁻¹
+Cu2O@CuHHTP,4.3×10^-8 S cm^-1
+Cr/sBDC-Gel-0.4M,7.84e-3 S cm⁻¹
+Cu₃(HHTP)₂,0.2 S cm⁻¹
+Cu₃(HHTP)₂,0.002 S cm⁻¹
+Cu₃(HHTP)₂,1.5 S cm⁻¹
+Ni₃(HHTP)₂,0.29 S cm⁻¹
+Ni₃(HHTP)₂,1.5 S cm⁻¹
+Ni₃(HHTP)₂,0.5 S cm⁻¹
+Ni₃(HHTP)₂,0.02 S cm⁻¹
+Ni₃(HHTP)₂,0.1 S cm⁻¹
+Ni₃(HHTP)₂,0.006 S cm⁻¹
+Ni₃(HHTP)₂,0.0068 S cm⁻¹
+Ni₃(HHTP)₂,0.0011 S cm⁻¹
+Co₃(HHTP)₂,0.002 S cm⁻¹
+Co₃(HHTP)₂,0.032 S cm⁻¹
+Co₃(HHTP)₂,0.0033 S cm⁻¹
+Co₃(HHTP)₂,0.0000027 S cm⁻¹
+Cu₃(HITP)₂,0.2 S cm⁻¹
+Cu₃(HITP)₂,0.75 S cm⁻¹
+Ni₃(HITP)₂,55.4 S cm⁻¹
+Ni₃(HITP)₂,2 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+MIL-101-SO₃H,3.08 × 10-1 S cm⁻¹
+Cu₃(BHT)₂,1580 S cm⁻¹
+Cu₃(BHT)₂,280 S cm⁻¹
+Cu₃(BHT)₂,48 S cm⁻¹
+Cu₃(BHT)₂,2500 S cm⁻¹
+Ni₃(BHT)₂,0.15 S cm⁻¹
+Ni₃(BHT)₂,0.15 S cm⁻¹
+Ni₃(BHT)₂,6.7×10⁻³ S cm⁻¹
+Ni₃(BHT)₂,1.6×10² S cm⁻¹
+Ni₃(BHT)₂,2.8 S cm⁻¹
+Cu₃(HHB)₂,7.8×10⁻⁸ S cm⁻¹
+Cu₃(HIB)₂,13 S cm⁻¹
+Cu₃(HIB)₂,0.11 S cm⁻¹
+Ni₃(HIB)₂,8 S cm⁻¹
+Ni₃(HIB)₂,0.7 S cm⁻¹
+Cu₃(HHTP)₂,0.002 S cm⁻¹
+Cu₃(HHTP)₂,1.5 S cm⁻¹
+Cu₃(HHTP)₂,0.2 S cm⁻¹
+Ni₃(HHTP)₂,0.29 S cm⁻¹
+Ni₃(HHTP)₂,1.5 S cm⁻¹
+Ni₃(HHTP)₂,0.5 S cm⁻¹
+Ni₃(HHTP)₂,0.02 S cm⁻¹
+Ni₃(HHTP)₂,0.1 S cm⁻¹
+Ni₃(HHTP)₂,0.006 S cm⁻¹
+Ni₃(HHTP)₂,0.0068 S cm⁻¹
+Ni₃(HHTP)₂,0.0011 S cm⁻¹
+Co₃(HHTP)₂,0.002 S cm⁻¹
+Co₃(HHTP)₂,0.032 S cm⁻¹
+Co₃(HHTP)₂,0.0033 S cm⁻¹
+Co₃(HHTP)₂,0.0000027 S cm⁻¹
+Cu₃(HITP)₂,0.2 S cm⁻¹
+Cu₃(HITP)₂,0.75 S cm⁻¹
+Ni₃(HITP)₂,55.4 S cm⁻¹
+Ni₃(HITP)₂,2 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Co₃(HIB)₂,1.575 S cm⁻¹
+Fe₂(BDP)₃,4 orders of magnitude
+Cu₃(HHTN)₂,9.55 × 10⁻¹⁰ S cm⁻¹
+Cu₃(HHTN)₂,9.01 × 10⁻⁸ S cm⁻¹
+d-MOF-808,16.77 S/m
+d-MOF-808@PANI-240:1,53.8 S m⁻¹
+d-MOF-808@PANI-120:1,94.9 S m⁻¹
+PANI,272.5 S m⁻¹
+ZIF-8,297.8 S m⁻¹
+ZIF-8,63.8 S m⁻¹
+Cu₃(HHTP)₂,0.05 S cm⁻¹
+Cu₃(HHTP)₂,1.56 S cm⁻¹
+Ni₃(HITP)₂,5000 S·m⁻¹
+[Fe(L2)(N3)],1.02e-5 S m⁻¹
+[Fe(L1)(N3)],16.3e-5 S m⁻¹
+MOF-235,2e-7 S/cm
+MOF-235+5G,1e-4 S/cm
+[Dy(H₂bim)₂(NO₃)₂(H₂O)₂](NO₃),1.16e-3 S cm⁻¹
+[Dy(H₂bim)₂(NO₃)₂(H₂O)₂](NO₃),8.70e-4 S cm⁻¹
+[Dy(H₂bim)₂(NO₃)₂(H₂O)₂](NO₃),2.80e-4 S cm⁻¹
+[Dy(H₂bim)₂(NO₃)₂(H₂O)₂](NO₃),4.36e-5 S cm⁻¹
+[Dy(H₂bim)₂(NO₃)₂(H₂O)₂](NO₃),5.73e-6 S cm⁻¹
+[Dy(H₂bim)₂(NO₃)₂(H₂O)₂](NO₃),1.16e-6 S cm⁻¹
+[Dy(H₂bim)₂(NO₃)₂(H₂O)₂](NO₃),1.23e-7 S cm⁻¹
+[Dy(H₂bim)₂(NO₃)₂(H₂O)₂](NO₃),2.49e-8 S cm⁻¹
+[Dy(H₂bim)₂(NO₃)₂(H₂O)₂](NO₃),2.47e-9 S cm⁻¹
+[Dy(H₂bim)₂(NO₃)₂(H₂O)₂](NO₃),5.12e-10 S cm⁻¹
+NBu4-ZIF-8,2.3e-8 S cm⁻¹
+[Ni₂(m-pymca)₃]OH·nH₂O,1.3e-6 S cm⁻¹
+[Ni₂(m-pymca)₃]OH·nH₂O,0.8e-4 S cm⁻¹
+K[Ni₈(OH)₅(EtO)(BDP_H)₅.₅] @KOH,7.64e-8 S cm⁻¹
+K[Ni₈(OH)₅(EtO)(BDP_H)₅.₅] @KOH,3.91e-6 S cm⁻¹
+K[Ni₈(OH)₅(EtO)(BDP_NH₂)₅.₅] @KOH,5.86e-9 S cm⁻¹
+K[Ni₈(OH)₅(EtO)(BDP_NH₂)₅.₅] @KOH,2.78e-5 S cm⁻¹
+HITP-Ni-NS,0.6 S cm⁻¹
+HITP-Ni-NS,0.02 S cm⁻¹
+HITP-Ni-NS,0.5 S cm⁻¹
+PSC2,1.35 S cm⁻¹
+FJU-66,2.1e-8 S cm⁻¹
+FJU-66·[EVIm]OH,5.2e-2 S cm⁻¹
+FJU-66·[EVIm]OH,9.1e-2 S cm⁻¹
+FJU-66·3KOH,5.9e-2 S cm⁻¹
+FJU-66·0.9NBu₄OH,1.99e-7 S cm⁻¹
+ZIF-8,3.8e-12 S cm⁻¹
+TUB40,200 S m⁻¹
+TUB40,1000 S m⁻¹
+TUB40,142 S m⁻¹
+Na-MOF,0.44 mS/cm
+Mg-MOF,1.0 mS/cm
+Al-MOF,0.13 mS/cm
+Li-MOF-2,4.6 mS/cm
+UiO-66-NH₂,3.5e-6 S cm⁻¹
+UiO-66-SO₃H,8.8e-3 S cm⁻¹
+UiO-66-SO₃H,measured at 75% RH S cm⁻¹
+UiO-66,6.3e-6 S cm⁻¹
+Co-MOF,1e-3 S/m
+Zr-TCPBP,5.8e-4 S cm⁻¹
+Zr-TCPBP,1.2e-3 S cm⁻¹
+Ni-MOF,5.28e-2 S cm⁻¹
+Ni-MOF,5.98e-4 S cm⁻¹
+PHOS-100(Hf),2.34e-8 S cm⁻¹
+PHOS-100(Hf),8.55e-7 S cm⁻¹
+PHOS-100(Hf),1.23e-6 S cm⁻¹
+PHOS-100(Hf),2.81e-6 S cm⁻¹
+[Cu(bpdc)(H2O)2]n,10^-4 to 10^-3 S cm⁻¹
+[Sr(μ2-H2Ph1DC)2(H2O)4]·2H2O,1.91e-6 S cm⁻¹
+[Sr(μ2-H2Ph1DC)2(H2O)4]·2H2O,4.76e-2 S cm⁻¹
+Cu-BHT,5 S/cm
+Cu-BHT,2000 S/cm
+Cu-BHT,266 S/cm
+Cu-BHT,1749 S/cm
+Cu-BHT,1505 S/cm
+Cu-BHT,497 S/cm
+Cu-BHT,485 S/cm
+Cu-BHT,62 S/cm
+Cu-BHT,56 S/cm
+Cu-BHT,87 S/cm
+Cu-BHT,73 S/cm
+Cu-BHT,87.7 S/cm
+Cu-BHT,2100 S/cm
+Cu-BHT,326 S/cm
+Cu₃HHAE₂,2.40e-4 S m⁻¹
+Cu-BHT,5 S/cm
+Cu-BHT,2000 S/cm
+Cu-BHT,266 S/cm
+Cu-BHT,1749 S/cm
+Cu-BHT,1505 S/cm
+Cu-BHT,497 S/cm
+Cu-BHT,485 S/cm
+Cu-BHT,62 S/cm
+Cu-BHT,56 S/cm
+Cu-BHT,87 S/cm
+Cu-BHT,73 S/cm
+Cu-BHT,87.7 S/cm
+Cu-BHT,2100 S/cm
+Cu-BHT,326 S/cm
+Cu-BHT,10⁻¹-10³ S cm⁻¹
+Zr-TCPBP-HCl,5.8e-4 S cm⁻¹
+Zr-TCPBP-HCl,1.2e-3 S cm⁻¹
+H3PO4@PHOS-100(Hf),2.34e-8 S cm⁻¹
+Co-HAB,1.57 S cm⁻¹
+UiO-66-NH₂,3.5e-6 S cm⁻¹
+UiO-66-SO₃H,8.8e-3 S cm⁻¹
+UiO-66,6.3e-6 S cm⁻¹
+NiCAT@TOW,100 S·cm⁻¹
+Ni-MOF,0.52 S cm⁻¹
+Cu₃C₆S₆,240 S cm⁻¹
+Cu₄C₆S₆,270 S cm⁻¹
+Cu₅.₅C₆S₆,220 S cm⁻¹
+MOF-802,1.5e-2 S/cm
+MOF-802,3.0e-2 S/cm
+Co-MOF,1.42e-3 S/cm
+Co-MOF-6,1.42e-3 S/cm
+truxone-Cu MOF,5.48 ×10⁻⁴ S cm⁻¹
+truxone-Cu MOF,5.81 ×10⁻⁴ S cm⁻¹
+truxone-Cu MOF,7.02 ×10⁻⁴ S cm⁻¹
+truxone-Cu MOF,8.56 ×10⁻⁴ S cm⁻¹
+truxone-Cu MOF,10.9 ×10⁻⁴ S cm⁻¹
+truxone-Cu MOF,14.6 ×10⁻⁴ S cm⁻¹
+truxone-Cu MOF,19.7 ×10⁻⁴ S cm⁻¹
+truxone-Cu MOF,32.3 ×10⁻⁴ S cm⁻¹
+truxone-Cu MOF,44.7 ×10⁻⁴ S cm⁻¹
+truxone-Cu MOF,67.0 ×10⁻⁴ S cm⁻¹
+truxone-Cu MOF,4.0 mS cm⁻¹
+truxone-Cu MOF,14.5 mS cm⁻¹
+truxone-Cu MOF,2.4 mS cm⁻¹
+truxone-Cu MOF,13.2 mS cm⁻¹
+IPCE-2Ni,8.11e-3 S cm⁻¹
+IPCE-2Ni,1.55e-3 S cm⁻¹
+IPCE-2Pd,8.11e-3 S cm⁻¹
+IPCE-2Pd,2.89e-5 S cm⁻¹
+Mn₂[Ni(dbg)₂],2.0e-7 S/cm
+Mn₂[Ni(dbg)₂],1.5e-7 S/cm
+Mn₂[Ni(dbg)₂],2.7e-8 S/cm
+Mn₂[Ni(dbg)₂],2.6e-8 S/cm
+Mn₂[Ni(dbg)₂],2.1e-9 S/cm
+Mn₂[Ni(dbg)₂],4.0e-9 S/cm
+Mn₂[Ni(dbg)₂],2.0e-12 S/cm
+Mn₂[Ni(dbg)₂],1.2e-11 S/cm
+Zn₂[Ni(dbg)₂],5.0e-12 S/cm
+Zn₂[Ni(dbg)₂],6.9e-11 S/cm
+Zn₂[Ni(dbg)₂],1.6e-10 S/cm
+[Dy₂(H−HEDP)(H₂−HEDP)₃]·H₃−TPP·9H₂O,9.33e-5 S/cm
+[Dy₂(H−HEDP)(H₂−HEDP)₃]·H₃−TPP·9H₂O,3.06e-4 S/cm
+[Dy₂(H−HEDP)(H₂−HEDP)₃]·H₃−TPP·9H₂O,9.77e-5 S/cm
+[Dy₂(H−HEDP)(H₂−HEDP)₃]·H₃−TPP·9H₂O,8.59e-4 S/cm
+[Y₂(H−HEDP)(H₂−HEDP)₃]·H₃−TPP·9H₂O,6.11e-5 S/cm
+[Y₂(H−HEDP)(H₂−HEDP)₃]·H₃−TPP·9H₂O,2.90e-4 S/cm
+[Y₂(H−HEDP)(H₂−HEDP)₃]·H₃−TPP·9H₂O,2.00e-4 S/cm
+[Y₂(H−HEDP)(H₂−HEDP)₃]·H₃−TPP·9H₂O,6.34e-4 S/cm
+Cd₂[Ni(dbg)₂],2.7e-6 S/cm
+Cd₂[Ni(dbg)₂],1.5e-6 S/cm
+Cd₂[Ni(dbg)₂],7.8e-7 S/cm
+Cd₂[Ni(dbg)₂],1.2e-8 S/cm
+Cd₂[Ni(dbg)₂],1.1e-8 S/cm
+Cd₂[Ni(dbg)₂],9.3e-9 S/cm
+Cd₂[Ni(dbg)₂],2.4e-9 S/cm
+Cd₂[Ni(dbg)₂],1.3e-9 S/cm
+Cd₂[Ni(dbg)₂],1.6e-11 S/cm
+Cd₂[Ni(dbg)₂],3e-12 S/cm
+Cd₂[Ni(dbg)₂],1.5e-11 S/cm
+Zn₂TTFTB,1.34e-7 S/cm
+Zn₂TTFTB,3.95e-6 S/cm
+Cd₂TTFTB,1.74e-6 S/cm
+Cd₂TTFTB,2.86e-4 S/cm
+(TCNE)₀.₃₈@Zn₂TTFTB,1.00e-5 S/cm
+(TCNE)₀.₈₁@Zn₂TTFTB,1.17e-5 S/cm
+(TCNE)₀.₄₆@Zn₂TTFTB,2.42e-6 S/cm
+Zr-MA-K⁺,0.65 ×10⁻⁴ S cm⁻¹
+Zr-MA-K⁺,1.00 ×10⁻⁴ S cm⁻¹
+Zr-MA-K⁺,1.44 ×10⁻⁴ S cm⁻¹
+Zr-MA-K⁺,1.89 ×10⁻⁴ S cm⁻¹
+Zr-MA-K⁺,2.42 ×10⁻⁴ S cm⁻¹
+Zr-MA-K⁺,2.89 ×10⁻⁴ S cm⁻¹
+Zr-MA-K⁺,3.43 ×10⁻⁴ S cm⁻¹
+Zr-MA-K⁺,4.08 ×10⁻⁴ S cm⁻¹
+Zr-MA-K⁺,4.98 ×10⁻⁴ S cm⁻¹
+Zr-MA-K⁺,2.68 ×10⁻⁴ S cm⁻¹
+Zr-MA-Zn²⁺,0.84 ×10⁻⁴ S cm⁻¹
+Zr-MA-Zn²⁺,1.13 ×10⁻⁴ S cm⁻¹
+Zr-MA-Zn²⁺,2.03 ×10⁻⁴ S cm⁻¹
+Zr-MA-Zn²⁺,2.83 ×10⁻⁴ S cm⁻¹
+Zr-MA-Zn²⁺,3.82 ×10⁻⁴ S cm⁻¹
+Zr-MA-Zn²⁺,4.90 ×10⁻⁴ S cm⁻¹
+Zr-MA-Zn²⁺,6.25 ×10⁻⁴ S cm⁻¹
+Zr-MA-Zn²⁺,7.75 ×10⁻⁴ S cm⁻¹
+Zr-MA-Zn²⁺,9.28 ×10⁻⁴ S cm⁻¹
+Zr-MA-Zn²⁺,3.91 ×10⁻⁴ S cm⁻¹
+UiO-66,1e-14 S/cm
+UiO-66-10GO,1.1e-4 S/cm
+UiO-66-20GNR,9.6e-7 S/cm
+UiO-66-30GNR,1.5e-5 S/cm
+Mn-UiO-66,1e-14 S/cm
+Mn-UiO-66-10GO,1.1e-4 S/cm
+Mn-UiO-66-20GO,2e-4 S/cm
+Mn-UiO-66-10GNR,7.2e-9 S/cm
+Mn-UiO-66-20GNR,9.6e-7 S/cm
+Mn-UiO-66-30GNR,1.5e-5 S/cm
+Ni-THT,0.003 S/cm
+Ni-THT,0.03 S/cm
+Ni₃(HATI_C1)₂,1.1 S m⁻¹
+Ni₃(HATI_C1)₂,1.39 S m⁻¹
+Ni₃(HATI_C1)₂,1.12 S m⁻¹
+Ni₃(HATI_C1)₂,1.12 S m⁻¹
+Ni₃(HATI_C3)₂,0.45 S m⁻¹
+Ni₃(HATI_C3)₂,0.57 S m⁻¹
+Ni₃(HATI_C3)₂,0.43 S m⁻¹
+Ni₃(HATI_C3)₂,0.42 S m⁻¹
+MIL-101(Cr),1.3e-11 S/cm
+MIL-101(Cr),5.6e-12 S/cm
+MIL-101(Cr),2.9e-12 S/cm
+PANI~MIL-101 (21 wt% PANI),0.018 S/cm
+PANI~MIL-101 (21 wt% PANI),0.010 S/cm
+PANI~MIL-101 (21 wt% PANI),0.009 S/cm
+PANI~MIL-101 (36 wt% PANI),0.07 S/cm
+YCu161,1.74e-7 S cm-1
+YCu161,7.34e-7 S cm-1
+YCu161,1.52e-6 S cm-1
+YCu161,2.95e-6 S cm-1
+YCu161,4.69e-6 S cm-1
+YCu161,6.27e-6 S cm-1
+YCu161,2.28e-5 S cm-1
+YCu161,3.83e-7 S cm-1
+YCu161,7.35e-7 S cm-1
+YCu161,1.72e-6 S cm-1
+YCu161,3.16e-6 S cm-1
+YCu161,5.51e-6 S cm-1
+YCu161,1.32e-5 S cm-1
+YCu161,5.83e-5 S cm-1
+YCu161,5.64e-7 S cm-1
+YCu161,1.63e-6 S cm-1
+YCu161,2.99e-6 S cm-1
+YCu161,4.73e-6 S cm-1
+YCu161,6.52e-6 S cm-1
+YCu161,1.40e-5 S cm-1
+YCu161,1.20e-4 S cm-1
+YCu161,1.41e-6 S cm-1
+YCu161,2.75e-6 S cm-1
+YCu161,6.36e-6 S cm-1
+YCu161,1.45e-5 S cm-1
+YCu161,6.88e-5 S cm-1
+YCu161,1.33e-4 S cm-1
+YCu161,2.18e-4 S cm-1
+YCu161,4.46e-5 S cm-1
+YCu161,7.89e-5 S cm-1
+YCu161,2.14e-4 S cm-1
+YCu161,3.82e-4 S cm-1
+YCu161,5.83e-4 S cm-1
+YCu161,9.04e-4 S cm-1
+YCu161,1.84e-3 S cm-1
+H12{[Cu(en)2]6[Nb68O176(OH)12(H2O)12]}·52H2O,1.65e-5 S cm⁻¹
+H12{[Cu(en)2]6[Nb68O176(OH)12(H2O)12]}·52H2O,1.24e-4 S cm⁻¹
+H12{[Cu(en)2]6[Nb68O176(OH)12(H2O)12]}·52H2O,5.25e-3 S cm⁻¹
+H12{[Cu(en)2]10[Nb68O182(OH)8(H2O)10]}·54H2O,2.93e-6 S cm⁻¹
+H12{[Cu(en)2]10[Nb68O182(OH)8(H2O)10]}·54H2O,9.67e-5 S cm⁻¹
+H12{[Cu(en)2]10[Nb68O182(OH)8(H2O)10]}·54H2O,5.71e-3 S cm⁻¹
+Poly[Kx(Ni-ETT)],40 S cm⁻¹
+Cu-BHT,1600 S cm⁻¹
+Cu-BHT,2500 S cm⁻¹
+Cu-BHT,2 K
+Ni-BHT,160 S cm⁻¹
+Ag3BHT2,363 S cm⁻¹
+Cu-BHS,110 S cm⁻¹
+Ni3(HIB)2,10 S cm⁻¹
+Cu3(HIB)2,10 S cm⁻¹
+TCNQ@Cu₃(BTC)₂,>10⁶ S/m
+FCF 1,3.89E-7 S·cm⁻¹
+FCF 1,7.78E-7 S·cm⁻¹
+FCF 1,7.90E-6 S·cm⁻¹
+FCF 1,9.18E-6 S·cm⁻¹
+FCF 1,4.02E-5 S·cm⁻¹
+FCF 1,4.17E-7 S·cm⁻¹
+FCF 1,7.30E-6 S·cm⁻¹
+FCF 1,1.09E-5 S·cm⁻¹
+FCF 1,1.21E-6 S·cm⁻¹
+FCF 1,6.79E-5 S·cm⁻¹
+FCF 1,1.22E-6 S·cm⁻¹
+FCF 1,1.69E-5 S·cm⁻¹
+FCF 1,1.75E-5 S·cm⁻¹
+FCF 1,2.05E-5 S·cm⁻¹
+FCF 1,1.32E-4 S·cm⁻¹
+FCF 1,4.17E-6 S·cm⁻¹
+FCF 1,2.50E-5 S·cm⁻¹
+FCF 1,3.23E-5 S·cm⁻¹
+FCF 1,1.04E-4 S·cm⁻¹
+FCF 1,1.80E-4 S·cm⁻¹
+FCF 1,8.16E-6 S·cm⁻¹
+FCF 1,3.45E-5 S·cm⁻¹
+FCF 1,5.54E-5 S·cm⁻¹
+FCF 1,1.36E-4 S·cm⁻¹
+FCF 1,1.90E-4 S·cm⁻¹
+FCF 1,1.36E-5 S·cm⁻¹
+FCF 1,4.17E-5 S·cm⁻¹
+FCF 1,9.66E-5 S·cm⁻¹
+FCF 1,1.68E-4 S·cm⁻¹
+FCF 1,3.08E-4 S·cm⁻¹
+FCF 1,2.26E-5 S·cm⁻¹
+FCF 1,4.53E-5 S·cm⁻¹
+FCF 1,1.33E-4 S·cm⁻¹
+FCF 1,2.31E-4 S·cm⁻¹
+FCF 1,4.81E-4 S·cm⁻¹
+FCF 1,4.08E-5 S·cm⁻¹
+FCF 1,5.26E-5 S·cm⁻¹
+FCF 1,2.20E-4 S·cm⁻¹
+FCF 1,3.51E-4 S·cm⁻¹
+FCF 1,7.70E-4 S·cm⁻¹
+NiCAT@TOW,40 S cm⁻¹
+Cu-BHT,1600 S cm⁻¹
+Cu-BHT,2500 S cm⁻¹
+Cu-BHT,2 K
+Ni-BHT,160 S cm⁻¹
+Ag₃BHT₂,363 S cm⁻¹
+Cu-BHS,110 S cm⁻¹
+Ni₃(HIB)₂,10 S cm⁻¹
+Cu₃(HIB)₂,10 S cm⁻¹
+FCF 2,1.05e-8 S·cm⁻¹
+FCF 2,4.07e-8 S·cm⁻¹
+FCF 2,6.27e-8 S·cm⁻¹
+FCF 2,6.86e-8 S·cm⁻¹
+FCF 2,8.87e-8 S·cm⁻¹
+FCF 2,1.93e-6 S·cm⁻¹
+FCF 2,4.53e-6 S·cm⁻¹
+FCF 2,8.71e-6 S·cm⁻¹
+FCF 2,7.91e-8 S·cm⁻¹
+FCF 2,9.63e-8 S·cm⁻¹
+FCF 2,9.18e-8 S·cm⁻¹
+FCF 2,3.57e-7 S·cm⁻¹
+FCF 2,1.08e-6 S·cm⁻¹
+FCF 2,1.00e-5 S·cm⁻¹
+FCF 2,1.65e-5 S·cm⁻¹
+FCF 2,1.78e-5 S·cm⁻¹
+FCF 2,1.35e-5 S·cm⁻¹
+FCF 2,1.42e-5 S·cm⁻¹
+FCF 2,1.86e-5 S·cm⁻¹
+FCF 2,2.42e-5 S·cm⁻¹
+FCF 2,3.99e-5 S·cm⁻¹
+FCF 2,6.69e-5 S·cm⁻¹
+FCF 2,8.98e-5 S·cm⁻¹
+FCF 2,1.94e-4 S·cm⁻¹
+FCF 2,8.23e-9 S·cm⁻¹
+FCF 2,2.10e-7 S·cm⁻¹
+FCF 2,2.82e-7 S·cm⁻¹
+FCF 2,9.35e-7 S·cm⁻¹
+FCF 3,5.35e-5 S·cm⁻¹
+FCF 3,6.61e-5 S·cm⁻¹
+FCF 3,9.22e-5 S·cm⁻¹
+FCF 3,1.77e-4 S·cm⁻¹
+FCF 3,3.09e-4 S·cm⁻¹
+FCF 3,4.93e-4 S·cm⁻¹
+FCF 3,1.81e-3 S·cm⁻¹
+FCF 3,3.46e-3 S·cm⁻¹
+FCF 3,4.49e-8 S·cm⁻¹
+FCF 3,3.15e-7 S·cm⁻¹
+FCF 3,1.54e-6 S·cm⁻¹
+FCF 3,4.99e-6 S·cm⁻¹
+FCF 3,6.62e-6 S·cm⁻¹
+FCF 3,1.03e-5 S·cm⁻¹
+FCF 3,1.17e-5 S·cm⁻¹
+FCF 3,7.69e-5 S·cm⁻¹
+FCF 3,5.67e-8 S·cm⁻¹
+FCF 3,4.69e-7 S·cm⁻¹
+FCF 3,5.51e-6 S·cm⁻¹
+FCF 3,1.06e-5 S·cm⁻¹
+FCF 3,2.17e-5 S·cm⁻¹
+FCF 3,2.86e-5 S·cm⁻¹
+FCF 3,4.76e-5 S·cm⁻¹
+FCF 3,1.21e-4 S·cm⁻¹
+FCF 3,1.59e-7 S·cm⁻¹
+FCF 3,5.33e-7 S·cm⁻¹
+FCF 3,7.25e-6 S·cm⁻¹
+FCF 3,1.25e-5 S·cm⁻¹
+FCF 3,4.11e-5 S·cm⁻¹
+FCF 3,1.58e-4 S·cm⁻¹
+FCF 3,3.21e-4 S·cm⁻¹
+FCF 3,7.22e-4 S·cm⁻¹
+FCF 3,1.24e-7 S·cm⁻¹
+FCF 3,4.07e-7 S·cm⁻¹
+FCF 3,1.52e-6 S·cm⁻¹
+FCF 3,5.88e-6 S·cm⁻¹
+FCF 3,8.43e-6 S·cm⁻¹
+HKUST-1,>6 orders magnitude increase S/cm
+Cu-HHTP,0.045 S cm⁻¹
+Mn-TTA,1.43e-7 S cm⁻¹
+Zn-TTA,1.18e-9 S cm⁻¹
+Ni₃(BHT)₂,2.8 S cm⁻¹
+Ni₃(BHT)₂,160 S cm⁻¹
+Cu₃BHT,2500 S cm⁻¹
+Cu₃BHT,158 S cm⁻¹
+Co₃(HIB)₂,4 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Ni₃(HITP)₂,150 S cm⁻¹
+Ni₃(HITP)₂,1 S cm⁻¹
+Ni₃(HITP)₂,0.6 S cm⁻¹
+Cu₃(HHTP)₂,0.087 S cm⁻¹
+Cu₃(HHTP)₂,0.75 S cm⁻¹
+Fe₃(THT)₂(NH₄)₃,0.03 S cm⁻¹
+Fe₃(THT)₂(NH₄)₃,0.2 S cm⁻¹
+Pd₃(BHT)₂,0.39 S cm⁻¹
+Pt₃(BHT)₂,0.39 S cm⁻¹
+Co₃(THT)₂,1.4×10⁻³ S cm⁻¹
+Pt₃(THT)₂,0.2 S cm⁻¹
+Fe₃PTC,10 S cm⁻¹
+Ni₃PTC,9 S cm⁻¹
+Co₃PTC,45 S cm⁻¹
+Pd₃(HITP)₂,0.261 S cm⁻¹
+Cu₃(HHB)₂,1.5 S cm⁻¹
+Zn₃(HHTP)₂,5.7×10⁻⁶ S cm⁻¹
+Cu₂[CuPcO₈],1×10⁻⁶ S cm⁻¹
+Cu₂[CuPcO₈],5.6×10⁻⁴ S cm⁻¹
+Ni₂[CuPc(NH)₈],8×10⁻³ S cm⁻¹
+Cu₂[CuPc(NH)₈],6×10⁻⁵ S cm⁻¹
+Cu₂[NiPcO₈],1.43×10⁻² S cm⁻¹
+Ni₂[NiPcO₈],7.22×10⁻⁴ S cm⁻¹
+Cu₃BHS,110 S cm⁻¹
+(PhenQ)[Fe2(Clan)3]·yDMF (1b),4.9e-4 S cm⁻¹
+(PhenQ)[Fe2(Clan)3]·yDMF (1b),4.2e-4 S cm⁻¹
+(PhenQ)[Fe2(Clan)3]·yMeCN·zH2O (1a),5.6e-4 S cm⁻¹
+ZIF-67-2@Ti₃C₂Tₓ,220 S cm⁻¹
+Ag₃BHT,290 S cm⁻¹
+Au₃BHT,9.2e-5 S cm⁻¹
+Mn₃BHT,1.48 S cm⁻¹
+Mn₃BHT,2.8 S cm⁻¹
+Co₃(HIB)₂,4 S cm⁻¹
+Cu₃(HIB)₂,13 S cm⁻¹
+Mn₃(HITP)₂,44.9 S cm⁻¹
+Pd₃(HITP)₂,0.261 S cm⁻¹
+Pt₃(HITP)₂,0.327 S cm⁻¹
+Cu₃(HAB)₂,2.15e-5 S cm⁻¹
+Cu₃(HAB)₂,1.56e-2 S cm⁻¹
+Co₃(HAB)₂,2.55 S cm⁻¹
+Co₃(HAB)₂,15.23 S cm⁻¹
+Cu₃(TATHB)₂,2.83e-9 S cm⁻¹
+Cu₃(TATHB)₂,1.54e-7 S cm⁻¹
+Cu3(HHB)2,1.5 S cm⁻¹
+Ni3(HIB)2,8 S cm⁻¹
+Co3(HIB)2,4 S cm⁻¹
+Cu3(HIB)2,13 S cm⁻¹
+Cu3(TIBTO)2,0.78 S cm⁻¹
+Cu3(TIBTO)2,<10⁻¹⁰ S cm⁻¹
+Zn3(HHTP)2,5.7×10⁻⁶ S cm⁻¹
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,3.92e-6 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,8.76e-6 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,1.53e-5 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,1.97e-5 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,2.72e-5 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,4.59e-5 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,8.12e-5 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,1.34e-4 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,2.81e-9 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,1.60e-8 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,8.69e-8 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,1.19e-7 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,2.93e-7 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,7.29e-7 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,1.68e-6 S cm-1
+{[Eu(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·6H2O}n,3.42e-6 S cm-1
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,2.28e-7 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,2.56e-7 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,3.54e-7 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,5.69e-7 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,1.49e-6 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,3.88e-6 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,4.90e-6 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,7.82e-6 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,1.10e-8 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,2.77e-8 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,4.90e-8 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,1.16e-7 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,2.55e-7 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,5.65e-7 S cm⁻¹
+{[Dy(m-FPhH2IDC)2(H2O)6]·(m-FPhH2IDC)·13H2O}n,7.94e-7 S cm⁻¹
+Ni₃(HIB)₂,8 S cm⁻¹
+ZIF-8,9.8 S/m
+NH₂-UiO-66-10-OH,2.0E-6 S/cm
+NH₂-UiO-66-10-OH,2.0E-8 S/cm
+NH₂-UiO-66-50-OH,2.0E-6 S/cm
+NH₂-UiO-66-50-OH,1.04E-7 S/cm
+ZIF-8,9.8 S m⁻¹
+Mn₃(C₆S₆),0.39 S/cm
+Mn₃(C₆S₆),1.48 S/cm
+Mn₃(C₆S₆),0.32 S/cm
+Mn₃(C₆S₆),1.48 S/cm
+Mn₃(C₆S₆),0.03 S/cm
+Mn₃(C₆S₆),0.16 S/cm
+Mn₃(C₆S₆),0.3 S/cm
+Mn₃(C₆S₆),0.06 S/cm
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,2500 S cm⁻¹
+Cu-BHT,960 S cm⁻¹
+Cu-BHT,1440 S cm⁻¹
+Cu₃(HITP)₂,0.2 S cm⁻¹
+Ni-BHT,0.15 S cm⁻¹
+Ag-BHT,250 S cm⁻¹
+Ni-ETT,30 S cm⁻¹
+Cu-HITP,0.29 S cm⁻¹
+Cu-HHTP,0.21 S cm⁻¹
+Cu-HHTP,0.02 S cm⁻¹
+MOF-Fe3,3.39e-2 S cm⁻¹
+MOF-Fe3,3.96e-4 S cm⁻¹
+MOF-Fe3,1.92e-9 S cm⁻¹
+Cu-THQ,7.3×10⁻⁸ S cm⁻¹
+Cu(TANC)F₀.₅,5.00 S cm⁻¹
+MOF-Fe3@PP-20,6.01e-4 S cm⁻¹
+MOF-Fe3@PP-20,7.10e-4 S cm⁻¹
+MOF-Fe3@PP-20,1.09e-3 S cm⁻¹
+MOF-Fe3@PP-20,1.45e-3 S cm⁻¹
+MOF-Fe3@PP-20,1.99e-3 S cm⁻¹
+MOF-Fe3@PP-20,2.15e-3 S cm⁻¹
+MOF-Fe3@PP-20,2.47e-3 S cm⁻¹
+MOF-Fe3@PP-20,2.75e-8 S cm⁻¹
+MOF-Fe3@PP-20,6.01e-4 S cm⁻¹
+MOF-Fe3@PP-40,8.87e-4 S cm⁻¹
+MOF-Fe3@PP-40,1.14e-3 S cm⁻¹
+MOF-Fe3@PP-40,1.37e-3 S cm⁻¹
+MOF-Fe3@PP-40,1.85e-3 S cm⁻¹
+MOF-Fe3@PP-40,2.16e-3 S cm⁻¹
+MOF-Fe3@PP-40,3.00e-3 S cm⁻¹
+MOF-Fe3@PP-40,3.63e-3 S cm⁻¹
+MOF-Fe3@PP-40,1.42e-6 S cm⁻¹
+MOF-Fe3@PP-40,8.87e-4 S cm⁻¹
+MOF-Fe3@PP-60,1.76e-3 S cm⁻¹
+MOF-Fe3@PP-60,2.18e-3 S cm⁻¹
+MOF-Fe3@PP-60,2.50e-3 S cm⁻¹
+MOF-Fe3@PP-60,3.02e-3 S cm⁻¹
+MOF-Fe3@PP-60,3.53e-3 S cm⁻¹
+MOF-Fe3@PP-60,3.95e-3 S cm⁻¹
+MOF-Fe3@PP-60,5.46e-3 S cm⁻¹
+MOF-Fe3@PP-60,2.60e-6 S cm⁻¹
+MOF-Fe3@PP-60,1.76e-3 S cm⁻¹
+Ag(SPh-NO2)·AgNO3,2.70e-6 S cm⁻¹
+PANI-Co,0.50 S cm⁻¹
+CoMQ2,1.70e-7 S cm⁻¹
+Co3(μ3-OH)(BTB)2(BPE)Co0.5N(C5H5),5.00e-4 S cm⁻¹
+Cu3(C5H5NS)8(SH)8(BF4)n,1.60e-3 S cm⁻¹
+CuCu(pdt)2,6.00e-4 S cm⁻¹
+Cu4CuBr4(Pyr-dtc)4·CHCl3n,4.70e-10 S cm⁻¹
+Cu(C5H5N3O2)In,1.10e-8 S cm⁻¹
+Cu(sphen),5.00e-3 S cm⁻¹
+Cu'(3-Py-CHO)n,1.83e-8 S cm⁻¹
+Cu2Br2(tt2)n,8.17e-10 S cm⁻¹
+CuBr(pyz)n,8.30e-16 S cm⁻¹
+ZIF-8,0.3 ×10⁻⁴ S cm⁻¹
+[DMA][In(TDC)₂],1.3e-11 S cm⁻¹
+I₂@[DMA][In(TDC)₂],2.0e-8 S cm⁻¹
+[Ag₂(HATHCN)(CF₃SO₃)₂]ₙ,7.3e-4 S/cm
+[Ag₂(HATHCN)(CF₃SO₃)₂]ₙ,5e-4 S/cm
+Cu₃(HHTP)₂,0.2 S/cm
+Pt₃(C₁₂N₆O₆)₂,885.5 S/m
+Pt₃(C₁₂N₉H₃O₃)₂,602.5 S/m
+Pt₃(C₁₂N₁₂H₆)₂,426.9 S/m
+[CuL(NCS)],6.49e-4 S m⁻¹
+[CuL(NCS)],21.29e-4 S m⁻¹
+Co-PTC,45 S cm⁻¹
+Co-PTC,61 S cm⁻¹
+Ga₉(HOTP)₄,3.3 mS/cm
+[Ni3(HHTP)2]n/CC,0.141 S m⁻¹
+Mn-THBQ,6e-8 S cm⁻¹
+Me2NH2@1,3.5e-8 S cm⁻¹
+20-ZB-A/PAn/PSS2,1.32e-7 S cm⁻¹
+Ni₃(HITP)₂,5 S·m⁻¹
+c-MOF/CNT-0.5,6.250 S·cm⁻¹
+c-MOF/CNT-1.0,7.429 S·cm⁻¹
+{[Gd₂(L1)₃(H₂O)₂]ₙ·2nCH₃OH}·2nH₂O,1.5e-5 S cm⁻¹
+{[Tb₂(L1)₃(H₂O)₂]ₙ·2nCH₃OH}·2nH₂O,2.07e-4 S cm⁻¹
+{[Dy₂(L1)₃(H₂O)₂]ₙ·2nCH₃OH}·2nH₂O,1.1e-3 S cm⁻¹
+{[Gd(L2)(Ox)(H₂O)]ₙ·3H₂O},4.7e-4 S cm⁻¹
+Ni₃(HHTP)₂,10 S·m⁻¹
+Ni₃(HHTP)₂,4.2 S·m⁻¹
+{[Dy(L2)(Ox)(H₂O)]ₙ·1.5H₂O},9.06e-5 S cm⁻¹
+{[Gd₂(CO₃)(Ox)₂(H₂O)₂]·3H₂O}ₙ,1.98e-3 S cm⁻¹
+[H₄BAPEN]₁.₅·[Gd₂(HEDP)₃]·5H₂O,6.47e-4 S cm⁻¹
+[Dy(L3)(H₂O)₂]ₙ,1.13e-6 S cm⁻¹
+Bi(HHTP),5.3e-3 S·cm⁻¹
+[Er(L3)(H₂O)₂]ₙ,2.73×10⁻³ S cm⁻¹
+[{Gd₂(L3)₂(H₂O)₃}·H₂O]ₙ,6.27×10⁻⁶ S cm⁻¹
+{[Gd₄(OH)₄(L4)₂(H₂O)₈]·4.6H₂O·1.4CH₃CN}ₙ,2.02×10⁻⁶ S cm⁻¹
+{[Dy₄(OH)₄(L4)₂(H₂O)₈]·4.6H₂O·1.4CH₃CN}ₙ,2.96×10⁻⁶ S cm⁻¹
+{[Ho₄(OH)₄(L4)₂(H₂O)₈]·4.6H₂O·1.4CH₃CN}ₙ,4.56×10⁻³ S cm⁻¹
+{[Gd₂(L1)₃(H₂O)₂]ₙ·2nCH₃OH}·2nH₂O,1.5e-5 S cm⁻¹
+{[Tb₂(L1)₃(H₂O)₂]ₙ·2nCH₃OH}·2nH₂O,2.07e-4 S cm⁻¹
+{[Dy₂(L1)₃(H₂O)₂]ₙ·2nCH₃OH}·2nH₂O,1.1e-3 S cm⁻¹
+{[Gd(L2)(Ox)(H₂O)]ₙ·3H₂O},4.7e-4 S cm⁻¹
+{[Gd₂(CO₃)(Ox)₂(H₂O)₂]·3H₂O}ₙ,1.98e-3 S cm⁻¹
+[H₄BAPEN]₁.₅·[Gd₂(HEDP)₃]·5H₂O,6.47e-4 S cm⁻¹
+HKUST-1,0.2 S/m
+HKUST-1/C,17.2 S/m
+HKUST-1/C,7.6 S/m
+Ni₃(HITP)₂,2 S/cm
+Ni₃(HITP)₂,40 S/cm
+Ni₃(HITP)₂,150 S/cm
+5,1.71e-2 S·cm⁻¹
+7,2.41e-4 S·cm⁻¹
+7,5.62e-8 S·cm⁻¹
+7,1.2e-2 S·cm⁻¹
+11,1.7e-2 S·cm⁻¹
+11,6.39e-3 S·cm⁻¹
+12,6.39e-3 S·cm⁻¹
+17-DMA,3.64e-5 S·cm⁻¹
+17-DMA,8.09e-5 S·cm⁻¹
+17-DMA,1.33e-3 S·cm⁻¹
+17-H₂O,1.33e-3 S·cm⁻¹
+18,1.15e-4 S·cm⁻¹
+18,8.924e-5 S·cm⁻¹
+18,1.174e-5 S·cm⁻¹
+19,1.37e-5 S·cm⁻¹
+19,3.59e-6 S·cm⁻¹
+"Ba(H,PO₄)₂",2×10⁻⁷ S·cm⁻¹
+Fe(H₂PO₄)₂F,2.6×10⁻⁷ S·cm⁻¹
+Fe(H₂PO₄)₂F,5.8×10⁻⁸ S·cm⁻¹
+Ni-CAT,584 mS·cm⁻¹
+Zr-TCBPE-MOL,3.49 ×10⁻¹⁰ S/m
+Zr-TCBPE-MOL/MXene,7.12 ×10⁻³ S/m
+Zn-HHTP·H₂O,4.6e-2 S cm⁻¹
+Zn-HHTP·H₂O,1.8e-2 S cm⁻¹
+Zn-HHTP·H₂O,4.5e-2 S cm⁻¹
+Zn-HHTP·H₂O,1.5e-7 S cm⁻¹
+Zn-HHTP·H₂O,6.9e-7 S cm⁻¹
+Zn-HHTP·H₂O,1.1e-6 S cm⁻¹
+Zn-HHTP·H₂O,1.6e-5 S cm⁻¹
+Cu-HHTP,7.9e-3 S cm⁻¹
+Cu-HITP,0.75 S/cm
+Ni-HITP,55.4 S/cm
+Cu-BHT,1580 S/m
+Co₃(HITP)₂,1150 S/m
+ZY-8,1.75e-4 S/cm
+Ni₃(HITP)₂,5000 S m⁻¹
+CuPc-Cu-NH,0.1 S/cm
+CuPc-Cu-O,0.05 S/cm
+NiPc-Cu-O,0.08 S/cm
+Ni₃(HHTP)₂,1 S m⁻¹
+Cu-CAT,0.0001 S·cm⁻¹
+Au₃BHT₂,19.8 S·cm⁻¹
+sql-TBA-MOF,4.48e-4 S/cm
+sql-TBA-MOF,2.90e-3 S/cm
+kgm-TBA-MOF,1.65e-3 S/cm
+kgm-TBA-MOF,3.33e-2 S/cm
+Cu-CAT,2500 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Cu₃(HITP)₂,0.2 S cm⁻¹
+Ag-BHT,250 S cm⁻¹
+Ni-BHT,160 S cm⁻¹
+Cu₃(BTC)₂,1.2 × 10⁻⁷ S/cm
+Ni₃(HITP)₂,40 S/cm
+ZIF-8,1.0 × 10⁻¹⁰ S/cm
+MOF-5,5.0 × 10⁻¹² S/cm
+Sb@Ni₃(HHTP)₂-15,0.12 S/cm
+Cu₃(HHTP)₂,0.08 S/cm
+Co₃(HHTP)₂,0.05 S/cm
+Cu₃(HHTP)₂,0.004 S/cm
+Cu₃(HHTP)₂,0.001 S/cm
+Cu₃(HHTP)₂,0.003 S/cm
+Cu₃(HHTP)₂,0.01 S/cm
+Cu₃(HHTP)₂,0.01 S/cm
+Cu₃(HHTP)₂,0.007 S/cm
+Cu₃(HHTP)₂,0.001 S/cm
+Cu₃(HHTP)₂,0.004 S/cm
+Cu-BHT,342 S/cm
+Cu-BHT,634 S/cm
+Cu-BHT,342 S/cm
+Cu-BHT,634 S/cm
+Cu-BHT,342 S/cm
+Cu-BHT,634 S/cm
+1,5.12E-4 S cm⁻¹
+1,5.20E-4 S cm⁻¹
+1,5.53E-4 S cm⁻¹
+1,6.97E-4 S cm⁻¹
+1,7.50E-4 S cm⁻¹
+1,8.78E-4 S cm⁻¹
+1,5.41E-10 S cm⁻¹
+2,1.19E-4 S cm⁻¹
+2,1.48E-4 S cm⁻¹
+2,1.60E-4 S cm⁻¹
+2,1.81E-4 S cm⁻¹
+2,1.91E-4 S cm⁻¹
+2,1.96E-4 S cm⁻¹
+UiO-66-SO3H,0.268 S cm-1
+UiO-66-NH2,5.21e-2 S cm-1
+UiO-66-NH2,3.78e-3 S cm-1
+Cr-MIL-101,0.030 S cm-1
+Cr-MIL-101,41.00e-3 S cm-1
+Cr-MIL-101-NH2,0.034 S cm-1
+Cu-TBC,0.068 S m⁻¹
+Cu-TBC,6.8e-4 S cm⁻¹
+ZIF-8,3.1e-2 S cm⁻¹
+ZIF-8,1.6e-2 S cm⁻¹
+ZIF-8,2.5e-3 S cm⁻¹
+ZIF-67,4.1e-2 S cm⁻¹
+ZIF-67,1.5e-2 S cm⁻¹
+ZIF-67,1.6e-3 S cm⁻¹
+UiO-66-SO3H,0.268 S cm⁻¹
+UiO-66-NH2,5.21×10⁻² S cm⁻¹
+UiO-66-NH2,3.78×10⁻³ S cm⁻¹
+Cr-MIL-101-NH2,0.25 S cm⁻¹
+Fe-MIL-101-NH2,0.25 S cm⁻¹
+S-MIL-101,0.064 S cm⁻¹
+PTA@MOF-199,1.695e-9 S cm⁻¹
+PTA@MOF-199,2.713e-9 S cm⁻¹
+PTA@MOF-199,2.061e-9 S cm⁻¹
+PTA@MOF-199,4.978e-9 S cm⁻¹
+PTA@MOF-199,2.510e-9 S cm⁻¹
+PTA@MOF-199,4.828e-9 S cm⁻¹
+PTA@MOF-199,6.110e-9 S cm⁻¹
+PTA@MOF-199,2.036e-8 S cm⁻¹
+PTA@MOF-199,1.696e-8 S cm⁻¹
+PTA@MOF-199,7.799e-9 S cm⁻¹
+PTA@MOF-199,4.978e-9 S cm⁻¹
+PTA@MOF-199,1.054e-8 S cm⁻¹
+PTA@MOF-199,1.753e-8 S cm⁻¹
+PTA@MOF-199,1.393e-7 S cm⁻¹
+PTA@MOF-199,2.212e-7 S cm⁻¹
+PTA@MOF-199,6.110e-9 S cm⁻¹
+PTA@MOF-199,6.926e-9 S cm⁻¹
+PTA@MOF-199,1.751e-8 S cm⁻¹
+PTA@MOF-199,1.910e-8 S cm⁻¹
+PTA@MOF-199,1.927e-8 S cm⁻¹
+Co₃(HADQ)₂,8385.744 S m⁻¹
+MIL-47,279 mS/cm
+MIL-47/CNT,825 mS/cm
+NiCAT@TOW,4.227 S·m⁻¹
+NiCAT@TOW,0.164 S·m⁻¹
+NiCAT@TOW,4.105 S·m⁻¹
+ZIF-67,10^-10 S/m
+UiO-66-SH,2.11e-9 S cm⁻¹
+UiO-66-S-Bi,2.57e-8 S cm⁻¹
+UiO-66-S-Bi,5.09e-6 S cm⁻¹
+Bi@UiO-66-S,5.09e-6 S cm⁻¹
+Zn-HHTP-H,1.94E-05 S/cm
+Zn-HHTP-HS,8.51E-05 S/cm
+Zn-HHTP-B,1.23E-04 S/cm
+PcCu-Zn-H,2.73E-06 S/cm
+PcCu-Zn-B,2.03E-04 S/cm
+Co-HHTP-H,6.21E-06 S/cm
+Co-HHTP-B,7.03E-04 S/cm
+Ni₃(HITP)₂,1580 S cm⁻¹
+ZIF-8,58 S cm⁻¹
+Ni-TTC,1.0 S m⁻¹
+Ni-TTC,5.0 S m⁻¹
+Ni-dittmarite,4.20E-05 S cm⁻¹
+Ni-dittmarite,3.50E-04 S cm⁻¹
+Co-dittmarite,1.40E-04 S cm⁻¹
+Co-dittmarite,3.20E-04 S cm⁻¹
+Amorphous Ni-phosphate,1.56E-06 S cm⁻¹
+NH4CoPO4 (ACP),7.48E-06 S cm⁻¹
+NH4CoPO4 (ACP),6.42E-05 S cm⁻¹
+Ni-THQ,5.73e-4 S·cm⁻¹
+Ni-struvite,4.20E-05 S cm⁻¹
+Ni-dittmarite,4.20E-05 S cm⁻¹
+Ni-dittmarite,3.50E-04 S cm⁻¹
+Co-dittmarite,1.40E-04 S cm⁻¹
+Co-dittmarite,3.20E-04 S cm⁻¹
+Amorphous Ni-phosphate,1.56E-06 S cm⁻¹
+Fe-THQ,1.79 S cm⁻¹
+NH4CoPO4 (ACP),7.479E-06 S cm⁻¹
+NH4CoPO4 (ACP),6.422E-05 S cm⁻¹
+Co2P2O7 (CPY),9.897E-07 S cm⁻¹
+Co2P2O7 (CPY),2.374E-05 S cm⁻¹
+Ni2P2O7 (NPY),3.443E-06 S cm⁻¹
+Ni2P2O7 (NPY),8.914E-06 S cm⁻¹
+[Mn(3-HPyIDC)(H2O)2]n,2.53e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,3.26e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,4.18e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,5.90e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,7.04e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,3.28e-5 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,4.89e-5 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,1.58e-4 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,1.63e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,2.72e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,6.15e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,2.14e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,5.49e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,1.03e-5 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,2.92e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,3.43e-5 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,1.59e-5 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,3.19e-6 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,3.92e-5 S/cm
+[Mn(3-HPyIDC)(H2O)2]n,4.15e-5 S/cm
+[Cd(4-HPyIDC)(H2O)]n,2.16e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,3.34e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,7.02e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,1.95e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,4.81e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,2.66e-5 S/cm
+[Cd(4-HPyIDC)(H2O)]n,7.13e-5 S/cm
+[Cd(4-HPyIDC)(H2O)]n,7.77e-5 S/cm
+[Cd(4-HPyIDC)(H2O)]n,3.27e-8 S/cm
+[Cd(4-HPyIDC)(H2O)]n,2.12e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,7.68e-8 S/cm
+[Cd(4-HPyIDC)(H2O)]n,6.52e-8 S/cm
+[Cd(4-HPyIDC)(H2O)]n,9.95e-8 S/cm
+[Cd(4-HPyIDC)(H2O)]n,4.79e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,1.24e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,1.50e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,2.66e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,1.05e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,2.95e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,3.46e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,5.86e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,1.85e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,5.31e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,6.32e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,1.03e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,3.15e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,9.26e-7 S/cm
+[Cd(4-HPyIDC)(H2O)]n,1.14e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,1.83e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,3.62e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,1.47e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,1.95e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,3.85e-6 S/cm
+[Cd(4-HPyIDC)(H2O)]n,5.76e-6 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,1.0e-5 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,1.12e-5 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,1.46e-5 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,1.58e-5 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,1.98e-5 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,2.10e-5 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,5.4e-5 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,6.2e-5 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,5.31e-7 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,6.63e-7 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,9.35e-7 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,1.32e-6 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,9.76e-7 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,1.02e-6 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,1.09e-6 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,1.52e-6 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,8.29e-7 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,8.71e-7 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,1.53e-6 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,2.24e-6 S/cm
+[Co(BBOT)2(H2O)3·2H2O]n,2.78e-6 S/cm
+CZZ-300,2.0e-4 S/cm
+"[Cu(muco)(3,5-dcp)]ₙ (11)",6.02 S m⁻¹
+[Cd(nip)(4-clpy)(CH₃OH)] (12),8.51 10⁻⁴ S m⁻¹
+[Cd(nip)(4-clpy)(CH₃OH)] (12),12.68 10⁻⁴ S m⁻¹
+[Cd(nip)(4-brpy)(CH₃OH)] (13),10.02 10⁻⁴ S m⁻¹
+[Cd(nip)(4-brpy)(CH₃OH)] (13),19.38 10⁻⁴ S m⁻¹
+[Cd(nip)(4-phpy)(H₂O)]·DMF·3H₂O (14),13.64 10⁻⁴ S m⁻¹
+[Cd(nip)(4-phpy)(H₂O)]·DMF·3H₂O (14),22.25 10⁻⁴ S m⁻¹
+[Co₂(bpd)₂(nac)₂]·2CH₃OH·H₂O (15),19.97 10⁻⁶ S m⁻¹
+[Co₂(bpd)₂(nac)₂]·2CH₃OH·H₂O (15),70.61 10⁻⁶ S m⁻¹
+Ni-BTA,6.25e-3 S cm⁻¹
+Cu-HATN,2.15e-6 S m⁻¹
+Ni MOF nanosheets (NMS),0.017 mS cm⁻¹
+Cu(BDC),0.24 mS cm⁻¹
+Cu[Cu(pdt)2],6e-4 S cm⁻¹
+Laₙ(HTFTB)ₘ,5.4e-6 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+C-ZG-4,25.3 S/cm
+C-ZG-7,36.9 S/cm
+[(CH₃)₂NH₂][In(m-TTFTB)],0.59 eV
+[(CH₃)₂NH₂][In(TTFOC)],0.09 eV
+Zn-HHTP·H₂O,0.52 eV
+Zn-HHTP-urea,0.38 eV
+truxone-Cu MOF,4.0 mS cm⁻¹
+Fe₃O₄@Fe@C-800,increased from 0.02 S/m
+Fe₃O₄@Fe@C-900,0.33 S/m
+Zn-HHTP,8.47e-6 S/m
+Ni-HAB,90 S m⁻¹
+Ni-HAB@CNT,1.362 ×10⁻³ S cm⁻¹
+2D-Co-NS-PBS,3.84e-4 S cm^-1
+2D-Co-NS-PBS,2.03e-5 S cm^-1
+2D-Co-NS-PBS,4.85e-5 S cm^-1
+2D-Co-NS-PBS,7.12e-6 S cm^-1
+2D-Co-NS-PBS,2.02e-5 S cm^-1
+2D-Co-NS-PBS,1.70e-6 S cm^-1
+2D-Co-NS-PBS,5.85e-6 S cm^-1
+2D-Co-NS-PBS,4.25e-7 S cm^-1
+(NBu4)2Fe2(DHBQ)3,1.07 mS cm⁻¹
+[HN(CH3)2][Mn(HCO2)3],0.4237 S cm⁻¹
+[HN(CH3)2][Mn(HCO2)3],47.846 S cm⁻¹
+[HN(CH3)2][Co(HCO2)3],0.3015 S cm⁻¹
+[HN(CH3)2][Co(HCO2)3],21.231 S cm⁻¹
+[HN(CH3)2][Ni(HCO2)3],0.004872 S cm⁻¹
+[HN(CH3)2][Ni(HCO2)3],31.847 S cm⁻¹
+[HN(CH3)2][Zn(HCO2)3],0.004785 S cm⁻¹
+[HN(CH3)2][Zn(HCO2)3],15.923 S cm⁻¹
+Ag₅BHT,6.6 S cm⁻¹
+ZIF-67,4.5e-10 S cm⁻¹
+Cu-BTC,1.0E-7 S cm⁻¹
+JUK-14,1.8e-3 S/cm
+JUK-14,3.7e-7 S/cm
+JUK-14_MeOH,8.8e-6 S/cm
+JUK-14_MeOH,1.2e-5 S/cm
+JUK-14_MeOH,2.4e-5 S/cm
+JUK-14_MeOH,3.4e-5 S/cm
+JUK-14_MeOH,5.3e-5 S/cm
+JUK-14_MeOH,1.2e-5 S/cm
+JUK-14_MeOH,1.7e-5 S/cm
+JUK-14_MeOH,3.1e-5 S/cm
+JUK-14_MeOH,4.8e-5 S/cm
+JUK-14_MeOH,7.1e-5 S/cm
+JUK-14_MeOH,2.1e-5 S/cm
+JUK-14_MeOH,2.9e-5 S/cm
+JUK-14_MeOH,5.1e-5 S/cm
+JUK-14_MeOH,8.2e-5 S/cm
+JUK-14_MeOH,1.3e-4 S/cm
+JUK-14_MeOH,3.5e-5 S/cm
+JUK-14_MeOH,5.0e-5 S/cm
+JUK-14_MeOH,9.6e-5 S/cm
+JUK-14_MeOH,1.5e-4 S/cm
+JUK-14_MeOH,2.2e-4 S/cm
+JUK-14_MeOH,2.3e-4 S/cm
+JUK-14_MeOH,3.4e-4 S/cm
+JUK-14_MeOH,6.1e-4 S/cm
+JUK-14_MeOH,1.1e-3 S/cm
+JUK-14_MeOH,1.8e-3 S/cm
+JUK-14_MeOH,1.7e-7 S/cm
+JUK-14_MeOH,2.1e-7 S/cm
+JUK-14_MeOH,2.6e-7 S/cm
+JUK-14_MeOH,2.9e-7 S/cm
+JUK-14_MeOH,3.2e-7 S/cm
+JUK-14_MeOH,3.5e-7 S/cm
+JUK-14_MeOH,3.7e-7 S/cm
+JUK-14_H2O,1.0e-6 S/cm
+JUK-14_H2O,1.6e-6 S/cm
+JUK-14_H2O,3.7e-6 S/cm
+JUK-14_H2O,5.9e-6 S/cm
+JUK-14_H2O,8.2e-6 S/cm
+JUK-14_H2O,3.5e-6 S/cm
+JUK-14_H2O,5.1e-6 S/cm
+JUK-14_H2O,1.0e-5 S/cm
+JUK-14_H2O,1.8e-5 S/cm
+JUK-14_H2O,2.4e-5 S/cm
+JUK-14_H2O,7.4e-6 S/cm
+JUK-14_H2O,1.0e-5 S/cm
+JUK-14_H2O,1.9e-5 S/cm
+JUK-14_H2O,3.7e-5 S/cm
+JUK-14_H2O,5.2e-5 S/cm
+JUK-14_H2O,2.1e-5 S/cm
+JUK-14_H2O,2.8e-5 S/cm
+JUK-14_H2O,5.5e-5 S/cm
+JUK-14_H2O,8.9e-5 S/cm
+JUK-14_H2O,1.3e-4 S/cm
+JUK-14_H2O,5.6e-5 S/cm
+JUK-14_H2O,1.2e-4 S/cm
+JUK-14_H2O,1.7e-4 S/cm
+JUK-14_H2O,2.5e-4 S/cm
+JUK-14_H2O,3.6e-4 S/cm
+JUK-14_HCl,1.3e-6 S/cm
+JUK-14_HCl,1.7e-6 S/cm
+JUK-14_HCl,3.3e-6 S/cm
+JUK-14_HCl,4.6e-6 S/cm
+JUK-14_HCl,5.7e-6 S/cm
+JUK-14_HCl,4.7e-6 S/cm
+JUK-14_HCl,5.9e-6 S/cm
+JUK-14_HCl,1.0e-5 S/cm
+JUK-14_HCl,1.4e-5 S/cm
+JUK-14_HCl,2.0e-5 S/cm
+JUK-14_HCl,2.8e-5 S/cm
+JUK-14_HCl,3.6e-5 S/cm
+JUK-14_HCl,5.9e-5 S/cm
+JUK-14_HCl,8.5e-5 S/cm
+JUK-14_HCl,1.1e-4 S/cm
+JUK-14_HCl,8.8e-5 S/cm
+JUK-14_HCl,1.1e-4 S/cm
+JUK-14_HCl,1.8e-4 S/cm
+JUK-14_HCl,2.4e-4 S/cm
+JUK-14_HCl,3.1e-4 S/cm
+JUK-14_HCl,2.0e-4 S/cm
+JUK-14_HCl,2.4e-4 S/cm
+JUK-14_HCl,3.4e-4 S/cm
+JUK-14_HCl,4.4e-4 S/cm
+JUK-14_HCl,5.8e-4 S/cm
+Cu₃(HHTP)₂,2.6e-2 S cm⁻¹
+Cu₃(HHTP)₂,2.6e-2 S cm⁻¹
+Cu₃(HHTP)₂,2.6e-2 S cm⁻¹
+Cu₃(HHTP)₂,2.6e-2 S cm⁻¹
+Cu₃(HHTP)₂,2.7e-2 S cm⁻¹
+Cu₃(HHTP)₂,2.7e-2 S cm⁻¹
+Cu₃(HHTP)₂,2.8e-2 S cm⁻¹
+Cu₃(HHTP)₂,2.7e-2 S cm⁻¹
+DUT-5 (1),2.63E-10 S cm⁻¹
+DUT-5 (1),7.49E-7 S cm⁻¹
+DUT-5 (1),9.71E-6 S cm⁻¹
+DUT-5 (1),4.12E-5 S cm⁻¹
+DUT-5 (1),9.09E-5 S cm⁻¹
+DUT-5 (1),2.78E-3 S cm⁻¹
+DUT-5 (1),2.12E-8 S cm⁻¹
+DUT-5 (1),2.27E-5 S cm⁻¹
+DUT-5 (1),5.23E-4 S cm⁻¹
+DUT-5 (1),8.46E-4 S cm⁻¹
+DUT-5 (1),1.65E-3 S cm⁻¹
+DUT-5 (1),1.39E-2 S cm⁻¹
+DUT-4 (2),1.92E-9 S cm⁻¹
+DUT-4 (2),7.02E-6 S cm⁻¹
+DUT-4 (2),4.07E-5 S cm⁻¹
+DUT-4 (2),2.48E-4 S cm⁻¹
+DUT-4 (2),2.65E-4 S cm⁻¹
+DUT-4 (2),8.38E-3 S cm⁻¹
+DUT-4 (2),4.34E-8 S cm⁻¹
+DUT-4 (2),8.90E-5 S cm⁻¹
+DUT-4 (2),1.51E-4 S cm⁻¹
+DUT-4 (2),1.27E-3 S cm⁻¹
+DUT-4 (2),5.12E-3 S cm⁻¹
+DUT-4 (2),2.98E-2 S cm⁻¹
+MIL-47,243 mS/cm
+MIL-47,0.23 mS/cm
+Im@1,2.63E-10 S cm⁻¹
+Im@1,7.49E-7 S cm⁻¹
+Im@1,9.71E-6 S cm⁻¹
+Im@1,4.12E-5 S cm⁻¹
+Im@1,9.09E-5 S cm⁻¹
+Im@1,2.78E-3 S cm⁻¹
+Im@1,2.12E-8 S cm⁻¹
+Im@1,1.39E-2 S cm⁻¹
+Im@1,4.00E-2 S cm⁻¹
+Im@2,1.92E-9 S cm⁻¹
+Im@2,7.02E-6 S cm⁻¹
+Im@2,4.07E-5 S cm⁻¹
+Im@2,2.48E-4 S cm⁻¹
+Im@2,2.65E-4 S cm⁻¹
+Im@2,8.38E-3 S cm⁻¹
+Im@2,4.34E-8 S cm⁻¹
+Im@2,2.98E-2 S cm⁻¹
+Im@2,7.11E-2 S cm⁻¹
+Im@3,2.55e-1 S cm⁻¹
+Im@3,9.29e-2 S cm⁻¹
+Im@3,1.09e-1 S cm⁻¹
+Im@3,1.25e-1 S cm⁻¹
+Im@3,1.65e-1 S cm⁻¹
+Im@3,1.91e-1 S cm⁻¹
+Im@3,2.21e-1 S cm⁻¹
+Im@3,8.13e-5 S cm⁻¹
+Im@3,1.04e-4 S cm⁻¹
+Im@3,1.26e-4 S cm⁻¹
+Im@3,1.89e-4 S cm⁻¹
+Im@3,2.67e-4 S cm⁻¹
+Im@3,3.74e-4 S cm⁻¹
+Im@3,9.35e-4 S cm⁻¹
+ZIF-8,0.713 mS/cm
+ZIF-8,0.948 mS/cm
+ZIF-8,0.023 mS/cm
+Cu-TCPP,1.37e-4 S cm⁻¹
+Cu-TCPP,2.19e-6 S cm⁻¹
+Cu-TCPP,1.47e-6 S cm⁻¹
+Cu-TCPP,1.29e-7 S cm⁻¹
+Cu-TCPP,1.10e-3 S cm⁻¹
+Cu-TCPP,4.12e-4 S cm⁻¹
+NiPc,3.9209 S cm⁻¹
+Cu₃(HHTP)₂,0.2 S/cm
+2D-vc-MOF(Cu),2.25e-5 S/m
+Bi-HHTP,1.65 S m⁻¹
+Cu-HHTP,65.5 S/m
+Cu-HHTP,10 S/m
+[Fe₄S₄Cl₂(Me-NHC)],1.0 mS cm⁻¹
+[Fe₄S₄Cl₂(Me-NHC)],0.12 eV
+[(TMA)₂Fe₄S₄(BDT)₂] (pristine),5.3×10⁻¹⁰ mS cm⁻¹
+Cu-HHTP,0.02-0.2 S cm⁻¹
+Mn-HOF-MA,7.0×10⁻⁷ S cm⁻¹
+Mn-HOF-MA,6.4×10⁻⁶ S cm⁻¹
+Mn-HOF-MA,7.1×10⁻⁵ S cm⁻¹
+Mn-HOF-MA,2.7×10⁻⁴ S cm⁻¹
+Mn-HOF-MA,4.6×10⁻⁴ S cm⁻¹
+Mn-HOF-MA,2.1×10⁻⁵ S cm⁻¹
+Mn-HOF-MA,5.8×10⁻⁵ S cm⁻¹
+Mn-HOF-MA,2.3×10⁻⁴ S cm⁻¹
+Mn-HOF-MA,6.1×10⁻⁴ S cm⁻¹
+Mn-HOF-MA,9.2×10⁻⁴ S cm⁻¹
+Mn-HOF-MA,1.5×10⁻⁴ S cm⁻¹
+Mn-HOF-MA,4.3×10⁻⁴ S cm⁻¹
+Mn-HOF-MA,7.0×10⁻⁴ S cm⁻¹
+Mn-HOF-MA,8.5×10⁻⁴ S cm⁻¹
+Mn-HOF-MA,1.0×10⁻³ S cm⁻¹
+JUK-2,7.0×10⁻⁶ S cm⁻¹
+JUK-2,1.9×10⁻⁵ S cm⁻¹
+JUK-2,5.2×10⁻⁵ S cm⁻¹
+JUK-2,1.1×10⁻⁴ S cm⁻¹
+JUK-2,2.3×10⁻⁴ S cm⁻¹
+JUK-2,1.4×10⁻⁵ S cm⁻¹
+JUK-2,2.9×10⁻⁵ S cm⁻¹
+JUK-2,7.1×10⁻⁵ S cm⁻¹
+JUK-2,1.4×10⁻⁴ S cm⁻¹
+JUK-2,2.8×10⁻⁴ S cm⁻¹
+JUK-2,1.5×10⁻⁴ S cm⁻¹
+JUK-2,1.6×10⁻⁴ S cm⁻¹
+JUK-2,2.8×10⁻⁴ S cm⁻¹
+JUK-2,9.4×10⁻⁴ S cm⁻¹
+JUK-2,1.3×10⁻³ S cm⁻¹
+ZIF-67,1.12e-4 S cm⁻¹
+ZIF-67,5.92e-5 S cm⁻¹
+Cu-HHTP,0.02-0.2 S cm⁻¹
+Co-HHTP,2.72e-2 S cm⁻¹
+Mn₂[TTF],9.26e-5 S/m
+Mn₂[NiS₄],2.88e-7 S/m
+Cu[Cu(pdt)₂],6.00E-04 S cm⁻¹
+Cu₃(HHTP)₂,2.10E-01 S cm⁻¹
+Cu₃(HHTP)₂,2.00E-02 S cm⁻¹
+Ni₃(HHTP)₂,4.00E-01 S cm⁻¹
+Ni₃(HHTP)₂,1.00E-01 S cm⁻¹
+Co₃(HHTP)₂,3.30E-03 S cm⁻¹
+Co₃(HHTP)₂,3.00E-03 S cm⁻¹
+Fe₃(HHTP)₂,2.70E-06 S cm⁻¹
+Ni₃(HITP)₂,150 S cm⁻¹
+Ni₃(HITP)₂,189.6 S m⁻¹
+Ni₃(HITP)₂,55.4 S cm⁻¹
+Cu₃(HITP)₂,0.75 S cm⁻¹
+Co₃(HITP)₂,0.024 S cm⁻¹
+Cu₃(HHTP)₂ (rod-like),1.50e-2 S cm⁻¹
+Cu₃(HHTP)₂ (rod-like),4.2e-5 S cm⁻¹
+Cu₃(HHTP)₂ (rod-like),1.3e-5 S cm⁻¹
+Cu₃(HHTP)₂ (flake-like),1.50e-2 S cm⁻¹
+Cu₃(HHTP)₂ (flake-like),3.6e-5 S cm⁻¹
+Cu₃(HHTP)₂ (flake-like),1.9e-5 S cm⁻¹
+[AgI₃L₂]·30Tf (1),2.1e-7 S/cm
+iGMOF1,30 S m⁻¹
+iGMOF1,25 S m⁻¹
+Cu₃(HATP)₂,2.7 S m⁻¹
+Cu₃(HATP)₂,2.1 S m⁻¹
+Cu[Cu(pdt)₂],6e-4 S cm⁻¹
+Cu-CAT,0.21 S cm⁻¹
+Ni₃(BHT)₂,160 S cm⁻¹
+Ni₃(BHT)₂,0.15 S cm⁻¹
+Cu₃(BHT)₂,1580 S cm⁻¹
+Pd₃(BHT)₂,2.8e-3 S cm⁻¹
+Cu₃(HITP)₂,0.2 S cm⁻¹
+Cu₃(HIB)₂,13 S cm⁻¹
+Ni₃(HIB)₂,8 S cm⁻¹
+HITP-Ni-NS,0.6 S cm⁻¹
+Fe₃(HHTP)₂,2.7e-6 S cm⁻¹
+Co₃(HHTP)₂,1e-1 S cm⁻¹
+Cu₃(HHTP)₂,2e-2 S cm⁻¹
+Cu₃(HIB)₂,13 S cm⁻¹
+Cu₃(HHB)₂,7.3e-8 S cm⁻¹
+Cu-BHT,15.5 S cm⁻¹
+Cu-BHT,134.37 S cm⁻¹
+Cu-BHT,21.97 S cm⁻¹
+Cu-BHT,1.63 S cm⁻¹
+Cu-BHT,9.51 S cm⁻¹
+Cu-HHB,3.07E-06 S cm⁻¹
+Cu-HHB,4.93E-05 S cm⁻¹
+Cu-HITP,1.27E-03 S cm⁻¹
+Co-HITP,9.51E-04 S cm⁻¹
+Zn-HHTP,4.51E-05 S cm⁻¹
+Ni-HHTP,5.84E-05 S cm⁻¹
+Cu-HITP,1.27E-03 S cm⁻¹
+Co-HITP,9.51E-04 S cm⁻¹
+Zn-HHTP,4.51E-05 S cm⁻¹
+Zn-HHB,1.49E-06 S cm⁻¹
+Ni₃(HITP)₂,3720 S·m⁻¹
+Cu-BHT,231 S·cm⁻¹
+(NBu₄)₂Fe₂(DHBQ)₃,1.07 mS·cm⁻¹
+Ni-HHTP@CP,6×10⁻³ S·cm⁻¹
+Fe(DHBQ)-(H₂O)₂,5×10⁻⁶ S·cm⁻¹
+Fe(DHBQ)-(H₂O)₂,1.0×10⁴ S·cm⁻¹
+Zn-TTF-MOF,3.95 S cm⁻¹
+SQDL (Solid Quasi-Dissociated LiPF6),7.20e-6 S cm⁻¹
+SQDL (Solid Quasi-Dissociated LiPF6),5.16e-4 S cm⁻¹
+ICM (Ion-Conductive Membrane),1.07e-3 S cm⁻¹
+ICM (Ion-Conductive Membrane),4.62e-3 S cm⁻¹
+ICM (Ion-Conductive Membrane),5.54e-5 S cm⁻¹
+ICM (Ion-Conductive Membrane),7.03e-5 S cm⁻¹
+CZIF (Carbonized ZIF-67),6.4-40.3 S/m
+PcNi-Cu,0.66 mS cm⁻¹
+PcCu-Cu,4.4 mS cm⁻¹
+PcH2-Cu,0.84 mS cm⁻¹
+1,1.47e-13 S cm⁻¹
+1,1.86e-13 S cm⁻¹
+1,1.63e-11 S cm⁻¹
+[Co(H₂TTFTB)(H₂O)₄DMF],8.97e-9 S cm⁻¹
+[Co₆(HTTFTB)₄(H₂O)],1.66e-7 S cm⁻¹
+[Mn₄(TTFTB)₄(H₂O)₇DMF],3.17e-6 S cm⁻¹
+Ni₃(HITP)₂,40 S/cm
+[Cu(H₃L)Cl]ₙ,1.64e-4 S cm⁻¹
+[Cu(H₃L)Cl]ₙ,1.71e-4 S cm⁻¹
+[Cu(H₃L)Cl]ₙ,1.80e-4 S cm⁻¹
+[Cu(H₃L)Cl]ₙ,1.90e-4 S cm⁻¹
+[Cu(H₃L)Cl]ₙ,1.96e-4 S cm⁻¹
+[Cu(H₃L)Cl]ₙ,1.97e-3 S cm⁻¹
+[Cu(H₃L)Cl]ₙ,2.22e-3 S cm⁻¹
+[Cu(H₃L)Cl]ₙ,4.17e-3 S cm⁻¹
+[Cu(H₃L)Cl]ₙ,4.19e-3 S cm⁻¹
+[Cu(H₃L)Cl]ₙ,4.32e-3 S cm⁻¹
+[Ni(H₂ttp)₂]·3H₂O,8.53e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,9.69e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,1.17e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,1.59e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,1.89e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,2.22e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,2.28e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,4.00e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,4.99e-7 S/cm
+[Ni(H₂ttp)₂]·3H₂O,1.90e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,4.47e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,5.85e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,1.12e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,2.06e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,2.64e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,2.14e-6 S/cm
+[Ni(H₂ttp)₂]·3H₂O,4.61e-6 S/cm
+[Ni(H₂ttp)₂]·3H₂O,1.14e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,2.91e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,6.22e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,1.08e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,2.18e-4 S/cm
+[Ni(H₂ttp)₂]·3H₂O,3.29e-6 S/cm
+[Ni(H₂ttp)₂]·3H₂O,7.58e-6 S/cm
+[Ni(H₂ttp)₂]·3H₂O,1.85e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,3.75e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,6.89e-5 S/cm
+[Ni(H₂ttp)₂]·3H₂O,9.79e-5 S/cm
+Cu3(HHTP)2,0.02 S·cm⁻¹
+Ni3(HITP)2,58.8 S·cm⁻¹
+Ni3(HITP)2,40 S·cm⁻¹
+Ni3(HITP)2,2 S·cm⁻¹
+Co3(HITP)2,11.5 S·cm⁻¹
+Cu-BHT,1414 S·cm⁻¹
+Cu-BHT,1005-1532 S·cm⁻¹
+Cu-BHT,10^3 S·cm⁻¹
+Ni-HAB,0.7 S·cm⁻¹
+Co-HAB,0.7 S·cm⁻¹
+Cu-HAB,0.11 S·cm⁻¹
+Zn-HAB,8.6×10⁻⁴ S·cm⁻¹
+Cu3(HHTQ)2,0.005 S·cm⁻¹
+NiPc-Ni,7.22×10⁻⁴ S·cm⁻¹
+NiPc-Cu,1.43×10⁻² S·cm⁻¹
+Cu-DBC,1.0 S·m⁻¹
+CM-7,224 mS/cm
+Cu-CAT,0.02 S·cm⁻¹
+Co-HAB,0.7 S·cm⁻¹
+Cu-DBC,1.0 S·m⁻¹
+NiAT,3×10⁻⁶ to 1×10⁻¹ S·cm⁻¹
+Co3(HITP)2,11.5 S·cm⁻¹
+Co3(HITP)2,1150 S·m⁻¹
+Cu3(HHTP)2,0.02 S·cm⁻¹
+Ni3(HITP)2,58.8 S·cm⁻¹
+Ni3(HITP)2,40 S·cm⁻¹
+Ni3(HITP)2,2 S·cm⁻¹
+Co3(HITP)2,11.5 S·cm⁻¹
+Cu-BHT,1414 S·cm⁻¹
+Cu-BHT,1005-1532 S·cm⁻¹
+Cu-BHT,10^3 S·cm⁻¹
+Ni-HAB,0.7 S·cm⁻¹
+Cu3(HAB)2,1.56e-2 S·cm⁻¹
+NiPC-MOF,0.2 S·cm⁻¹
+UiO-66-Ce,3.59e-7 S·cm⁻¹
+UiO-66-Ce,1.63e-5 S·cm⁻¹
+UiO-66-Ce,3.73e-8 S·cm⁻¹
+UiO-66-COOH-Ce,1.90e-5 S·cm⁻¹
+UiO-66-COOH-Ce,2.25e-4 S·cm⁻¹
+UiO-66-(COOH)₂-Ce,9.65e-5 S·cm⁻¹
+UiO-66-(COOH)₂-Ce,1.10e-3 S·cm⁻¹
+MOF-801,1.0e-3 S·cm⁻¹
+MOF-801,1.57e-3 S·cm⁻¹
+MOF-801,2.45e-3 S·cm⁻¹
+MOF-802,1.0e-2 S·cm⁻¹
+NH₂-MIL-53(Fe)/PANI,improved compared to pure NH₂-MIL-53(Fe) (unit not reported)
+SA-1,3.67E-08 S·cm⁻¹
+SA-1,9.55E-06 S·cm⁻¹
+SA-1,2.37E-05 S·cm⁻¹
+SA-1,4.33E-05 S·cm⁻¹
+SA-1,2.59E-04 S·cm⁻¹
+SA-1,2.62E-07 S·cm⁻¹
+SA-1,5.63E-05 S·cm⁻¹
+SA-1,7.01E-05 S·cm⁻¹
+SA-1,7.43E-05 S·cm⁻¹
+SA-1,9.64E-04 S·cm⁻¹
+SA-1,2.34E-06 S·cm⁻¹
+SA-1,8.92E-05 S·cm⁻¹
+SA-1,1.08E-04 S·cm⁻¹
+SA-1,1.38E-04 S·cm⁻¹
+SA-1,1.32E-03 S·cm⁻¹
+SA-1,1.57E-05 S·cm⁻¹
+SA-1,1.39E-04 S·cm⁻¹
+SA-1,3.36E-04 S·cm⁻¹
+SA-1,7.30E-04 S·cm⁻¹
+SA-1,1.90E-03 S·cm⁻¹
+SA-1,3.67E-05 S·cm⁻¹
+SA-1,2.27E-04 S·cm⁻¹
+SA-1,1.11E-03 S·cm⁻¹
+SA-1,1.13E-03 S·cm⁻¹
+SA-1,2.59E-03 S·cm⁻¹
+SA-1,6.11E-05 S·cm⁻¹
+SA-1,6.69E-04 S·cm⁻¹
+SA-1,1.44E-03 S·cm⁻¹
+SA-1,1.46E-03 S·cm⁻¹
+SA-1,2.84E-03 S·cm⁻¹
+SA-1,7.86E-05 S·cm⁻¹
+SA-1,1.19E-03 S·cm⁻¹
+SA-1,1.60E-03 S·cm⁻¹
+SA-1,2.20E-03 S·cm⁻¹
+SA-1,5.95E-03 S·cm⁻¹
+SA-1,1.54E-04 S·cm⁻¹
+SA-1,1.65E-03 S·cm⁻¹
+SA-1,1.72E-03 S·cm⁻¹
+SA-1,4.40E-03 S·cm⁻¹
+SA-1,1.23E-02 S·cm⁻¹
+HKUST-1,10-100 times increase
+DUT-67(Zr),1.52E-7 S·cm⁻¹
+DUT-67(Zr),2.75E-7 S·cm⁻¹
+DUT-67(Zr),5.45E-7 S·cm⁻¹
+DUT-67(Zr),9.26E-7 S·cm⁻¹
+DUT-67(Zr),4.41E-4 S·cm⁻¹
+DUT-67(Zr),1.32E-4 S·cm⁻¹
+DUT-67(Zr),2.98E-3 S·cm⁻¹
+DUT-67(Zr),1.36E-3 S·cm⁻¹
+DUT-67(Hf),1.31E-7 S·cm⁻¹
+DUT-67(Hf),1.42E-6 S·cm⁻¹
+DUT-67(Hf),2.21E-6 S·cm⁻¹
+DUT-67(Hf),3.35E-6 S·cm⁻¹
+DUT-67(Hf),6.94E-4 S·cm⁻¹
+DUT-67(Hf),1.83E-4 S·cm⁻¹
+DUT-67(Hf),3.86E-3 S·cm⁻¹
+DUT-67(Hf),8.22E-4 S·cm⁻¹
+Zr-FDC,1.20E-04 S·cm⁻¹
+Zr-FDC,1.47E-04 S·cm⁻¹
+Zr-FDC,2.09E-04 S·cm⁻¹
+Zr-FDC,2.89E-04 S·cm⁻¹
+Zr-FDC,3.89E-04 S·cm⁻¹
+Zr-FDC,5.98E-04 S·cm⁻¹
+Zr-FDC,1.40E-03 S·cm⁻¹
+Zr-FDC,2.80E-03 S·cm⁻¹
+Zr-FDC,2.05E-07 S·cm⁻¹
+Zr-FDC,8.03E-07 S·cm⁻¹
+Zr-FDC,1.61E-06 S·cm⁻¹
+Zr-FDC,4.28E-06 S·cm⁻¹
+Zr-FDC,7.58E-06 S·cm⁻¹
+Zr-FDC,1.74E-05 S·cm⁻¹
+Zr-FDC,6.26E-05 S·cm⁻¹
+TPQG-Cu-MOF,2.39e-4 S·m⁻¹
+Hf-FDC,1.68E-7 S·cm⁻¹
+Hf-FDC,2.94E-7 S·cm⁻¹
+Hf-FDC,6.38E-5 S·cm⁻¹
+Hf-FDC,1.11E-7 S·cm⁻¹
+Hf-FDC,1.73E-7 S·cm⁻¹
+Hf-FDC,3.61E-7 S·cm⁻¹
+Hf-FDC,7.70E-7 S·cm⁻¹
+Hf-FDC,7.97E-5 S·cm⁻¹
+Hf-FDC,4.77E-7 S·cm⁻¹
+Hf-FDC,7.59E-7 S·cm⁻¹
+Hf-FDC,1.14E-6 S·cm⁻¹
+Hf-FDC,2.59E-6 S·cm⁻¹
+Hf-FDC,1.90E-4 S·cm⁻¹
+Hf-FDC,6.16E-7 S·cm⁻¹
+Hf-FDC,9.75E-7 S·cm⁻¹
+Hf-FDC,4.29E-6 S·cm⁻¹
+Hf-FDC,5.62E-6 S·cm⁻¹
+Hf-FDC,3.89E-4 S·cm⁻¹
+Hf-FDC,2.15E-6 S·cm⁻¹
+Hf-FDC,3.12E-6 S·cm⁻¹
+Hf-FDC,9.60E-6 S·cm⁻¹
+Hf-FDC,1.77E-5 S·cm⁻¹
+Hf-FDC,5.04E-4 S·cm⁻¹
+Hf-FDC,3.79E-6 S·cm⁻¹
+Hf-FDC,9.90E-6 S·cm⁻¹
+Hf-FDC,3.42E-5 S·cm⁻¹
+Hf-FDC,9.76E-5 S·cm⁻¹
+Hf-FDC,9.38E-4 S·cm⁻¹
+Hf-FDC,6.23E-5 S·cm⁻¹
+Hf-FDC,1.12E-5 S·cm⁻¹
+Hf-FDC,2.35E-4 S·cm⁻¹
+Hf-FDC,4.46E-4 S·cm⁻¹
+Hf-FDC,1.65E-3 S·cm⁻¹
+Hf-FDC,2.50E-5 S·cm⁻¹
+Hf-FDC,4.66E-5 S·cm⁻¹
+Hf-FDC,6.33E-4 S·cm⁻¹
+Hf-FDC,7.64E-4 S·cm⁻¹
+Hf-FDC,3.38E-3 S·cm⁻¹
+Hf-FDC,1.68E-7 S·cm⁻¹
+Hf-FDC,2.94E-7 S·cm⁻¹
+Hf-FDC,6.38E-5 S·cm⁻¹
+Hf-FDC,1.11E-7 S·cm⁻¹
+Hf-FDC,1.73E-7 S·cm⁻¹
+Hf-FDC,3.61E-7 S·cm⁻¹
+Hf-FDC,7.70E-7 S·cm⁻¹
+Hf-FDC,7.97E-5 S·cm⁻¹
+Hf-FDC,4.77E-7 S·cm⁻¹
+Hf-FDC,7.59E-7 S·cm⁻¹
+Hf-FDC,1.14E-6 S·cm⁻¹
+Hf-FDC,2.59E-6 S·cm⁻¹
+Hf-FDC,1.90E-4 S·cm⁻¹
+Hf-FDC,6.16E-7 S·cm⁻¹
+Hf-FDC,9.75E-7 S·cm⁻¹
+Hf-FDC,4.29E-6 S·cm⁻¹
+Hf-FDC,5.62E-6 S·cm⁻¹
+Hf-FDC,3.89E-4 S·cm⁻¹
+Hf-FDC,2.15E-6 S·cm⁻¹
+Hf-FDC,3.12E-6 S·cm⁻¹
+Hf-FDC,9.60E-6 S·cm⁻¹
+Hf-FDC,1.77E-5 S·cm⁻¹
+Hf-FDC,5.04E-4 S·cm⁻¹
+Hf-FDC,3.79E-6 S·cm⁻¹
+Hf-FDC,9.90E-6 S·cm⁻¹
+Hf-FDC,3.42E-5 S·cm⁻¹
+Hf-FDC,9.76E-5 S·cm⁻¹
+Hf-FDC,9.38E-4 S·cm⁻¹
+Hf-FDC,6.23E-5 S·cm⁻¹
+Hf-FDC,1.12E-5 S·cm⁻¹
+Hf-FDC,2.35E-4 S·cm⁻¹
+Hf-FDC,4.46E-4 S·cm⁻¹
+Hf-FDC,1.65E-3 S·cm⁻¹
+Hf-FDC,2.50E-5 S·cm⁻¹
+Hf-FDC,4.66E-5 S·cm⁻¹
+Hf-FDC,6.33E-4 S·cm⁻¹
+Hf-FDC,7.64E-4 S·cm⁻¹
+Hf-FDC,3.38E-3 S·cm⁻¹
+[Fe2(BDDTC)2(OH)]·5DMF,2e-5 S cm⁻¹
+[Fe2(BDDTC)2(OH)]·5DMF,5e-3 S cm⁻¹
+[Zn2(BDDTC)3][Zn(DMF)5(H2O)]·2.5DMF,2e-12 S cm⁻¹
+[Mn(BDDTC)(DMF)2]·0.9DMF,2e-12 S cm⁻¹
+[Fe2(BDDTC)2(OH)]·5DMF,2e-5 S cm⁻¹
+[Fe2(BDDTC)2(OH)]·5DMF,5e-3 S cm⁻¹
+[Zn2(BDDTC)3][Zn(DMF)5(H2O)]·2.5DMF,2e-12 S cm⁻¹
+[Mn(BDDTC)(DMF)2]·0.9DMF,2e-12 S cm⁻¹
+JXUST-34,1.13 ×10⁻³ S·cm⁻¹
+JXUST-35,3.40 ×10⁻³ S·cm⁻¹
+JXUST-36,7.18 ×10⁻³ S·cm⁻¹
+JXUST-37,9.66 ×10⁻³ S·cm⁻¹
+JXUST-37,7.00 ×10⁻⁴ S·cm⁻¹
+JXUST-37,6.71 ×10⁻⁸ S·cm⁻¹
+NH3+·SO3-@ZIFs,4.133e-5 S/cm
+MOF-801-Ce,1.67E-6 S·cm⁻¹
+MOF-801-Ce,4.92E-6 S·cm⁻¹
+MOF-801-Ce,3.68E-5 S·cm⁻¹
+MOF-801-Ce,4.64E-5 S·cm⁻¹
+MOF-801-Ce,1.00E-6 S·cm⁻¹
+MOF-801-Ce,6.39E-6 S·cm⁻¹
+MOF-801-Ce,1.50E-5 S·cm⁻¹
+MOF-801-Ce,4.85E-5 S·cm⁻¹
+MOF-801-Ce,1.41E-4 S·cm⁻¹
+MOF-801-Ce,1.24E-5 S·cm⁻¹
+MOF-801-Ce,2.11E-5 S·cm⁻¹
+MOF-801-Ce,3.45E-5 S·cm⁻¹
+MOF-801-Ce,7.99E-5 S·cm⁻¹
+MOF-801-Ce,2.07E-4 S·cm⁻¹
+MOF-801-Ce,3.31E-5 S·cm⁻¹
+MOF-801-Ce,3.86E-5 S·cm⁻¹
+MOF-801-Ce,6.84E-5 S·cm⁻¹
+MOF-801-Ce,1.05E-4 S·cm⁻¹
+MOF-801-Ce,2.31E-4 S·cm⁻¹
+MOF-801-Ce,6.30E-5 S·cm⁻¹
+MOF-801-Ce,6.52E-5 S·cm⁻¹
+MOF-801-Ce,1.29E-4 S·cm⁻¹
+MOF-801-Ce,1.45E-4 S·cm⁻¹
+MOF-801-Ce,3.39E-4 S·cm⁻¹
+MOF-801-Ce,1.12E-4 S·cm⁻¹
+MOF-801-Ce,1.13E-4 S·cm⁻¹
+MOF-801-Ce,2.13E-4 S·cm⁻¹
+MOF-801-Ce,2.34E-4 S·cm⁻¹
+MOF-801-Ce,9.31E-4 S·cm⁻¹
+MOF-801-Ce,1.92E-4 S·cm⁻¹
+MOF-801-Ce,2.76E-4 S·cm⁻¹
+MOF-801-Ce,3.45E-4 S·cm⁻¹
+MOF-801-Ce,3.52E-4 S·cm⁻¹
+MOF-801-Ce,2.18E-3 S·cm⁻¹
+MOF-801-Ce,3.15E-4 S·cm⁻¹
+MOF-801-Ce,4.28E-4 S·cm⁻¹
+MOF-801-Ce,4.95E-4 S·cm⁻¹
+MOF-801-Ce,1.52E-4 S·cm⁻¹
+MOF-801-Ce,2.59E-3 S·cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.19e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.48e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.60e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.81e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.91e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.96e-4 S cm⁻¹
+Cu-BHT,750-1580 S/cm
+Cu-BHT,250-300 S/cm
+Cu-BHT,150-200 S/cm
+Cu-BHT,40-60 S/cm
+Hf-UiO-66-NO2,4.75E-5 S·cm⁻¹
+Hf-UiO-66-NO2,8.94E-4 S·cm⁻¹
+Hf-UiO-66-NO2,9.09E-7 S·cm⁻¹
+Hf-UiO-66-NO2,7.74E-5 S·cm⁻¹
+Im@Hf-UiO-66-NO2,5.06E-4 S·cm⁻¹
+Im@Hf-UiO-66-NO2,7.95E-3 S·cm⁻¹
+Im@Hf-UiO-66-NO2,3.17E-6 S·cm⁻¹
+Im@Hf-UiO-66-NO2,6.85E-4 S·cm⁻¹
+[Zn₃(L1)₂(dib)₂(H₂O)]·9H₂O (1),5.12e-4 S cm⁻¹
+[Zn₃(L1)₂(dib)₂(H₂O)]·9H₂O (1),5.20e-4 S cm⁻¹
+[Zn₃(L1)₂(dib)₂(H₂O)]·9H₂O (1),5.53e-4 S cm⁻¹
+[Zn₃(L1)₂(dib)₂(H₂O)]·9H₂O (1),6.97e-4 S cm⁻¹
+[Zn₃(L1)₂(dib)₂(H₂O)]·9H₂O (1),7.50e-4 S cm⁻¹
+[Zn₃(L1)₂(dib)₂(H₂O)]·9H₂O (1),8.78e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.19e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.48e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.60e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.81e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.91e-4 S cm⁻¹
+[Cu₃(L2)₂(dib)₂]·3H₂O (2),1.96e-4 S cm⁻¹
+ZIF-8,0.24 S cm⁻¹
+BUT-77,3.08×10⁻² S cm⁻¹
+BUT-77,1.25×10⁻³ S cm⁻¹
+BUT-76,8.55×10⁻³ S cm⁻¹
+UCPBA,0.36 mS cm⁻¹
+UCPBA,1.01 ×10⁻⁴ S cm⁻¹
+UCPBA,0.95 ×10⁻⁴ S cm⁻¹
+SCPBA,0.29 ×10⁻⁴ S cm⁻¹
+Ni₃HHTP₂,2.2 S cm⁻¹
+Cu₄DHTTB,0.2 S/cm
+Ni₂(NDISA),3.4e-10 S/cm
+Ni₂(NDISA)⊃PEDOT-10,1.1e-5 S/cm
+Ni₂(NDISA)⊃PEDOT-15,4.3e-5 S/cm
+Ni₂(NDISA)⊃PEDOT-20,1.2e-4 S/cm
+Ni₂(NDISA)⊃PEDOT-30,2.3e-4 S/cm
+Na-ZSM-5 (9.8),1e-7 S/cm
+Zn-HHTP,0.1746 S/m
+Cu-HHTP,0.1070 S/m
+Cu-HHTP,0.1070 S/m
+Co-HHTP,0.0987 S/m
+Ni-HHTP,0.0027 S/m
+UiO-66,0.23 mS/cm
+UiO-66,5.37e-10 mS/cm
+UiO-66-(COOH)₂,1.91 mS/cm
+UiO-66-(COOH)₂,1.41e-9 mS/cm
+c-HBC-6O-Cu,1.95e-2 S m⁻¹
+c-HBC-8O-Cu,1.14e-1 S m⁻¹
+c-HBC-12O-Cu,3.31 S m⁻¹
+c-HBC-6O-Cu,1.95e-2 S m⁻¹
+c-HBC-8O-Cu,1.14e-1 S m⁻¹
+c-HBC-12O-Cu,3.31 S m⁻¹
+Ni(Ni₃·HAHATN)₂,2 S cm⁻²
+Cu-HHTP,1.05 S cm⁻¹
+Cu-HHTP,0.2 S cm⁻¹
+Cu-HHTP,0.00912 S cm⁻¹
+Cu-HHTP,0.03041 S cm⁻¹
+Cu-HHTP,0.3777 S cm⁻¹
+Cu-HHTP,0.5080 S cm⁻¹
+Cu-HHTP,5.454e-5 S cm⁻¹
+Cu-HHTP,0.00158 S cm⁻¹
+Cu-HHTP,0.1750 S cm⁻¹
+Cu-HHTP,0.6918 S cm⁻¹
+Cu-HHTP,0.00102 S cm⁻¹
+Cu-HHTP,0.01392 S cm⁻¹
+Cu-HHTP,0.1042 S cm⁻¹
+Cu-HHTP,0.02021 S cm⁻¹
+Cu-HHTP,0.2201 S cm⁻¹
+Cu-HHTP,0.1418 S cm⁻¹
+Cu-TAPT,400 S m⁻¹
+Cu-TAPT,3100 S m⁻¹
+Cu-TAPT,11 S m⁻¹
+Mn-CP,6.1e-5 S m⁻¹
+Mn-CP,3.50e-3 S m⁻¹
+Mn-CP,3.60e-3 S m⁻¹
+Mn-CP,3.80e-3 S m⁻¹
+Mn-CP,4.20e-3 S m⁻¹
+Mn-CP,4.60e-3 S m⁻¹
+Mn-CP,4.60e-3 S m⁻¹
+Mn-CP,4.70e-3 S m⁻¹
+Cu₃(HHTP)₂,1.5 S·cm⁻¹
+Cu₃(HHTP)₂,0.5 S·cm⁻¹
+Cu₃(HHTP)₂,0.031 S·cm⁻¹
+UiO-66-NH₂,0.00250 S·cm⁻¹
+UiO-66-NH₂,0.215 S·cm⁻¹
+UiO-66-NH₂,0.153 S·cm⁻¹
+UiO-66-NH₂,0.116 S·cm⁻¹
+UiO-66-NH₂,0.0346 S·cm⁻¹
+UiO-66-NH₂,0.0158 S·cm⁻¹
+UiO-66-NH₂,0.0127 S·cm⁻¹
+UiO-66-NH₂,0.00524 S·cm⁻¹
+UiO-66-NH₂,0.005827 S·cm⁻¹
+Ni3(HITAT)2,44 mS cm⁻¹
+Ni3(HITBim)2,0.5 mS cm⁻¹
+Ni3(HITAT)2_2Ms,9.6 mS cm⁻¹
+Ni3(HITAT)2_4Ms,2.7 mS cm⁻¹
+Cu₃(HFcHBC)₂,5.2 S cm⁻¹
+Cu₃(HFcHBC)₂,4.25 S cm⁻¹
+Cu₃(HFcHBC)₂,0.037 S cm⁻¹
+(Cu-S)n MOF,10.96 S cm⁻¹
+1wtMOF-PANI,5.44e-5 S cm⁻¹
+1wtMOF-PANI,5.15e-2 S cm⁻¹
+PEDOT/UiO-67 (63 μL),2.86e-4 S·cm⁻¹
+PEDOT/UiO-67 (94.5 μL),3.03e-3 S·cm⁻¹
+PEDOT/UiO-67 (126 μL),5.96e-3 S·cm⁻¹
+PEDOT/UiO-67 (126 μL),1.42e-2 S·cm⁻¹
+Ni₃(HITP)₂,50 S·cm⁻¹
+3wtMOF-PANI,8.00e-4 S cm⁻¹
+3wtMOF-PANI,4.78e-1 S cm⁻¹
+Ni-PTC,9 S·cm⁻¹
+Cu₃(BTC)₂,1e-8 S·cm⁻¹
+Cu₃(BTC)₂,0.07 S·cm⁻¹
+Cr-MIL-101,1.1e-3 S·cm⁻¹
+La(BTC),2.3e-8 S·cm⁻¹
+UiO-66-PEDOT,1e-3 S·cm⁻¹
+MIL-101-PANI,1e-6 S·cm⁻¹
+NU-1000-polythiophene,1.3e-7 S·cm⁻¹
+UiO-66-PPy,2e-2 S·cm⁻¹
+YbBTC@AC,2 S/cm
+UiO-66-R-OSO₃H,3.82e-3 mS/cm
+UiO-66-NH₂,8.88e-4 mS/cm
+IL@UiO-66-NH2,4.842 ×10⁻⁴ S·cm⁻¹
+Zr-MOF (NH2-UIO-66),1112.25 Ω
+Ni-HHTP,9.68e-4 S/cm
+Ni-HHTP-Flower,1.23e-4 S/cm
+Ni-HHTP-Disc,9.00e-6 S/cm
+Silver acetate,2.7 ×10^7 S/m
+Silver acetate,0.4 ×10^7 S/m
+NiCAT,1.2 S/cm
+NH-Zr framework,0.292 S/cm
+NH-Zr framework,0.031 S/cm
+Copper formate-CNT composite,6 times higher (unit not reported)
+IEF-7,1.39e-2 S cm⁻¹
+IEF-7,4.19e-5 S cm⁻¹
+LPS-MOF-808,improved compared to MOF-808 due to Li3PS4 (unit not reported)
+GDUT-8,2.3e-5 S cm⁻¹
+GDUT-8-Ox,6.1e-3 S cm⁻¹
+Cu-BHT,0.033 S/cm
+Ni₃(BHT)₂,160 S·cm⁻¹
+Ni₃(BHT)₂,0.15 S·cm⁻¹
+Ni₃(BHT)₂,2.8-160 S·cm⁻¹
+Cu-BHT,1580 S·cm⁻¹
+Ni₃(HITP)₂,40 S·cm⁻¹
+Ni₃(HITP)₂,55.4 S·cm⁻¹
+Ni₃(HITP)₂,5000 S·m⁻¹
+Cu₃(HHTP)₂,0.21 S·cm⁻¹
+Cu₃(HHTP)₂,0.2 S·cm⁻¹
+Co₃(HITP)₂,5.8 × 10⁻³ S·cm⁻¹
+Co₃(HITP)₂,5.8 × 10⁻³ S·cm⁻¹
+Cu₃(THQ)₂,7.3 × 10⁻⁸ S·cm⁻¹
+Ni-BHT,0.15 S cm⁻¹
+PDA@NiO-CNT,5 S/cm
+PDA@NiO,0 S/cm
+Cu₃(HHB)₂,7.3 × 10⁻⁸ S·cm⁻¹
+Fe-PTC,10 S·cm⁻¹
+NiPc-MOF,0.2 S·cm⁻¹
+Ni₃(HITP)₂,1000 S·cm⁻¹
+PANI@Co-PA-0.5,5.63e-11 S/m
+PANI@Co-PA-1.0,1.18e-10 S/m
+PANI@Co-PA-2.0,3.23e-10 S/m
+Co-HAB,0.2 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Cu-DBC,1.2e-2 S m⁻¹
+Co-MOF,223 S m⁻¹
+Cu-BHT,1580 S·cm⁻¹
+Ni-BHT,0.15 S·cm⁻¹
+Ni-BHT,160 S·cm⁻¹
+Ni-BHT,2.8-160 S·cm⁻¹
+Co-HHTP,0.21 S·cm⁻¹
+Nd-HHTP,0.05 S·cm⁻¹
+Cu-BHT,2500 S cm⁻¹
+Cu-TATHB,4.2e-8 S cm⁻¹
+Cu-HAB,2.9e-5 S cm⁻¹
+Cu-THQ,7.3e-8 S·cm⁻¹
+Cu-HHTN,9.01e-8 S·cm⁻¹
+Ni-BHT,90-110 S cm⁻¹
+MOF-525,1e-8 S/cm
+ZIF-4,8.21e-5 S·cm⁻¹
+ZIF-4,4.51e-7 S·cm⁻¹
+Cu₃(HCl-HH-cHBC)₂,4.26e-4 S cm⁻¹
+Cu₃(HF-HH-cHBC)₂,1.82e-2 S cm⁻¹
+Fe₃(HITP)₂,0.0409 S/m
+Cu₃(HITP)₂,1580 S cm⁻¹
+HKUST-1,<10⁻⁹ S m⁻¹
+FeHOBP,1e-6 S/cm
+Cu₃(HHTC)₂,0.002 S/cm
+sql-TBA-MOF,4.48e-4 S/cm
+kgm-TBA-MOF,1.65e-3 S/cm
+Cu-DBC,0.07 S/cm
+Cu₃(6OH-c-HBC)₂,1.95e-4 S/cm
+Co-BHT,1000 S cm⁻¹
+Ni3(Ni3-HAHATN)2,2 S cm⁻²
+Ni-DBH,8.1e-4 S cm⁻¹
+Mn-DBH,8.9e-2 S cm⁻¹
+Cu₂(8OH-c-HBC),1.14e-3 S/cm
+Cu₃(12OH-c-HBC),0.0331 S/cm
+Co₃(HIB)₂,50 S/m
+Cu₃(HHTP)₂,150 S/m
+Cu₃(HHTP)₂,20 S/m
+Cu₃THQ₂,2.15e-3 μS/cm
+Co-DBH,3.7e-2 S cm⁻¹
+FeHOBP,1e-6 S/cm
+Cu₃(HHTC)₂,2e-3 S/cm
+sql-TBA-MOF,4.48e-4 S/cm
+kgm-TBA-MOF,1.65e-3 S/cm
+Cu-DBC,0.07 S/cm
+NiPc-MOF,0.2 S cm⁻¹
+Co₃(HITP)₂,50 S/m
+Cu₃(HHTP)₂,150 S/m
+Cu₃(HHTP)₂,20 S/m
+Ni₃BHT,500 S/m
+Mn-GLA,Mn-GLA-900 > Mn-GLA-800 >> Mn-GLA-700 (unit not reported)
+Cu-BHT,10^3 S cm⁻¹
+NiAT,3×10^-6 to 1×10^-1 S cm⁻¹
+M-1,0 S/m
+Mn-MOF,20.5 S/m
+Cu-HHTP,50.1 mS/cm
+Cu-BTC,<0.01 mS/cm
+Cu[Cu(pdt)₂],6.00E-04 S cm⁻¹
+Cd₂(TTFTB),2.86E-04 S cm⁻¹
+Fe-THQ,3.30E-03 S cm⁻¹
+Fe-THQ,6.60E-04 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,1360 S cm⁻¹
+Ni₃(HITP)₂,150 S cm⁻¹
+Ni₃(HITP)₂,0.13 S cm⁻¹
+Ni₃(HITP)₂,22.83 S m⁻¹
+Ni₃(HITP)₂,4000 S m⁻¹
+Ni₃(HITP)₂,200 S m⁻¹
+Cu₃(HHTP)₂,0.91 mS cm⁻¹
+Cu₃(HHTP)₂,0.10 mS cm⁻¹
+Cu₃(HHTP)₂,2.70 S m⁻¹
+Cu₃(HHTP)₂,2.10E-03 S cm⁻¹
+TAN-EO5/Li,0.001 mS/cm
+TAN-EO34/Li,0.125 mS/cm
+TAN-EO34/Li,0.139 mS/cm
+TAN-EO34/Li,0.005 mS/cm
+TAN-EO68/Li,0.122 mS/cm
+TAN-EO90/Li,0.074 mS/cm
+TAN-EO/Li,0.125 mS cm⁻¹
+Co-BHT,0.15 S cm⁻¹
+Co-THT,0.53 V
+Ni₃(Ni₃•HAHATN)₂,2 S cm⁻²
+Cu-BTA-H,0.1-1000 S cm⁻¹
+MOFD,0.55 S m⁻¹
+CNT10-MOFD,3.36 × 10^-4 S m⁻¹
+CNT20-MOFD,3.36e-4 S m⁻¹
+Cu[Cu(pdt)₂],6e-4 S cm⁻¹
+Cd₂(TTFTB),2.86e-4 S cm⁻¹
+Fe-THQ,3.3 mS cm⁻¹
+Fe-THQ,0.66 mS cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,1360 S cm⁻¹
+Ni₃(HITP)₂,150 S cm⁻¹
+Ni₃(HITP)₂,0.13 S cm⁻¹
+Ni₃(HITP)₂,22.83 S m⁻¹
+Ni₃(HITP)₂,4000 S m⁻¹
+Ni₃(HITP)₂,200 S m⁻¹
+Cu₃(HHTP)₂,2.7 S m⁻¹
+Cu₃(HHTP)₂,0.91 mS cm⁻¹
+Cu₃(HHTP)₂,2.1e-3 S cm⁻¹
+HKUST-1,63.4 mS/cm
+Cu[Cu(pdt)₂],6e-4 S cm⁻¹
+Cd₂(TTFTB),2.86e-4 S cm⁻¹
+Fe-THQ,3.3 mS cm⁻¹
+Fe-THQ,0.66 mS cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,1360 S cm⁻¹
+Ni₃(HITP)₂,150 S cm⁻¹
+Ni₃(HITP)₂,0.13 S cm⁻¹
+Ni₃(HITP)₂,22.83 S m⁻¹
+Ni₃(HITP)₂,4000 S m⁻¹
+Ni₃(HITP)₂,200 S m⁻¹
+Cu₃(HHTP)₂,2.7 S m⁻¹
+Cu₃(HHTP)₂,0.91 mS cm⁻¹
+Cu₃(HHTP)₂,2.1e-3 S cm⁻¹
+UiO-66-SO₃H,0.34 S cm⁻¹
+Cu-CoOAPc,0.35 mS/cm
+Cu-NiOAPc,0.68 mS/cm
+Cu-CuOAPc,0.13 mS/cm
+Cu-HHTP,0.91 mS cm⁻¹
+Cu-HHTP,2.7 S m⁻¹
+Cu-HHTP,0.01 S cm⁻¹
+Ni-HHTP,10 S m⁻¹
+Co-HHTP,2.7e-4 S cm⁻¹
+Co-HHTP,3.2 S m⁻¹
+Fe-HHTP,0.3 S m⁻¹
+Cu-HHTC,3.02e-1 S cm⁻¹
+Cu₃(HHTP)₂,0.02 S/cm
+Cu₃(HHTP)₂,0.29 S/cm
+Cu₃(HITP)₂,0.75 S/cm
+Cu₃(HITP)₂,40 S/cm
+Cu₃(HITP)₂,150 S/cm
+Ni₃(HITP)₂,55.4 S/cm
+Co-CuOAPc,0.20 mS/cm
+Ni-CuOAPc,17.3 mS/cm
+Ni-NiOAPc,54.3 mS/cm
+Co₃(HITP)₂,0.024 S/cm
+Cu₃(BHT)₂,48-280 S/cm
+Cu₃(BHT)₂,2500 S/cm
+Ni(BHT)₂,2.8 S/cm
+Pd₃(BHT)₂,0.028 S/cm
+Cu₃(HIB)₂,13 S/cm
+Ni₃(HIB)₂,8 S/cm
+Co-NiOAPc,0.21 mS/cm
+Ni-CoOAPc,0.10 mS/cm
+Co-CoOAPc,0.00089 mS/cm
+Cu[Cu(pdt)],6.0E-4 S cm⁻¹
+Cu CATs,>10^-10 S cm^-1
+Co-HAB,1.57 S cm⁻¹
+Cu[Cu(pdt)],6×10⁻⁴ S cm⁻¹
+(NBu₄)₂Fe₂(dhbq)₃,0.16 S cm⁻¹
+K_xFe₂(BDP)₃,10⁻³-10⁻² S cm⁻¹
+Fe₂(BDT)₃,6×10⁻⁵ S cm⁻¹
+Fe₂(BDT)₃,1.8 S cm⁻¹
+Fe-HHTP,5.6×10⁻³ S cm⁻¹
+Cu-TAPT,4.04 S cm⁻¹
+Cu-TAPT,0.11 S cm⁻¹
+Co-MOF/NF,4.8 S cm⁻¹
+MgMOF@PPy,3.68 S/cm
+Ce-HHTP,0.1-1 S/cm
+Cu-BHT,95 S/cm
+Cu₃(HAB)₂,4.2e-8 S cm⁻¹
+Cu₃(HAB)₂,700-fold increase S cm⁻¹
+Cu₃(TATHB)₂,2.9e-5 S cm⁻¹
+Ni-HHTP-Flower,1.23e-4 S cm⁻¹
+Ni-HHTP-Disc,9.00e-6 S cm⁻¹
+Cu₃HHTT₂,~1 S cm⁻¹
+Cu₃HHTT₂,~0.1 S cm⁻¹
+FO@NCNFs-4,284 Ω
+FO@NCNFs-6,227 Ω
+FO@NCNFs-8,343 Ω
+[La(bpdc)(H₂O)Cl] (1),1.42e-4 S cm⁻¹
+[La(bpdc)(H₂O)Cl] (1),3.34e-4 S cm⁻¹
+[La(pda)(H₂O)₂Cl]·2H₂O (2),3.10e-5 S cm⁻¹
+[La(pda)(H₂O)₂Cl]·2H₂O (2),1.23e-4 S cm⁻¹
+MIL-68-In,2.40E-5 S/cm
+MIL-68-In,2.37E-4 S/cm
+MIL-68-In,6.7E-8 S/cm
+MIL-68-In,1.6E-5 S/cm
+MIL-68-In-NH₂,2.12E-4 S/cm
+MIL-68-In-NH₂,1.70E-3 S/cm
+MIL-68-In-NH₂,1.2E-6 S/cm
+MIL-68-In-NH₂,6.7E-5 S/cm
+MIL-68-In-OH,4.74E-5 S/cm
+MIL-68-In-OH,1.72E-3 S/cm
+MIL-68-In-OH,3.2E-7 S/cm
+MIL-68-In-OH,4.9E-5 S/cm
+Cd₂(TTFTB),9.44e-5 S/cm
+Cd₂(TTFTB),1.03e-6 S/cm
+Cd₂(TTFTB),1.06e-6 S/cm
+Cd₂(TTFTB),5.24e-5 S/cm
+Cd₂(TTFTB),9.38e-5 S/cm
+MIL-68-In-Br,1.0e-5 S/cm
+MIL-68-In-Br,4.11e-4 S/cm
+MIL-68-In-Br,1.1e-7 S/cm
+MIL-68-In-Br,5.6e-8 S/cm
+MIL-68-In-Br,2.6e-7 S/cm
+MIL-68-In-Br,5.6e-7 S/cm
+MIL-68-In-Br,9.3e-7 S/cm
+MIL-68-In-Br,1.8e-6 S/cm
+MIL-68-In-Br,4.9e-6 S/cm
+MIL-68-In-Br,1.7e-5 S/cm
+MIL-68-In-Br,4.2e-5 S/cm
+MIL-68-In-Br,5.0e-5 S/cm
+MIL-68-In-Br,1.1e-5 S/cm
+MIL-68-In-Br,1.4e-5 S/cm
+MIL-68-In-Br,1.8e-5 S/cm
+MIL-68-In-Br,2.8e-5 S/cm
+MIL-68-In-Br,5.4e-5 S/cm
+MIL-68-In-Br,9.0e-5 S/cm
+Cu-BHT,1007.55 S/cm
+Cu-BHT,650.15 S/cm
+MIL-68-In-NO2,2.04E-5 S/cm
+MIL-68-In-NO2,4.47E-4 S/cm
+MIL-68-In-NO2,3.1E-6 S/cm
+MIL-68-In-NO2,1.0E-5 S/cm
+MIL-68-In-NO2,2.2E-7 S/cm
+MIL-68-In-NO2,3.7E-6 S/cm
+MIL-68-In-NO2,1.2E-5 S/cm
+MIL-68-In-NO2,2.7E-5 S/cm
+MIL-68-In-NO2,7.7E-7 S/cm
+MIL-68-In-NO2,4.6E-6 S/cm
+MIL-68-In-NO2,2.4E-5 S/cm
+MIL-68-In-NO2,3.1E-5 S/cm
+MIL-68-In-NO2,1.3E-6 S/cm
+MIL-68-In-NO2,6.2E-6 S/cm
+MIL-68-In-NO2,2.7E-5 S/cm
+MIL-68-In-NO2,4.0E-5 S/cm
+MIL-68-In-NO2,1.6E-6 S/cm
+MIL-68-In-NO2,1.0E-5 S/cm
+MIL-68-In-NO2,4.2E-5 S/cm
+MIL-68-In-NO2,6.3E-5 S/cm
+MIL-68-In-NO2,5.5E-7 S/cm
+MIL-68-In-NO2,2.1E-6 S/cm
+MIL-68-In-NO2,2.5E-5 S/cm
+MIL-68-In-NO2,5.3E-5 S/cm
+MIL-68-In-NO2,1.1E-4 S/cm
+MIL-68-In-NO2,1.6E-6 S/cm
+MIL-68-In-NO2,5.5E-6 S/cm
+MIL-68-In-NO2,3.9E-5 S/cm
+MIL-68-In-NO2,8.0E-5 S/cm
+MIL-68-In-NO2,2.0E-4 S/cm
+MIL-68-In-NO2,2.3E-6 S/cm
+MIL-68-In-NO2,9.6E-6 S/cm
+MIL-68-In-NO2,9.4E-5 S/cm
+MIL-68-In-NO2,1.2E-4 S/cm
+MIL-68-In,2.40E-5 S/cm
+MIL-68-In,2.37E-4 S/cm
+MIL-68-In-NH₂,2.12E-4 S/cm
+MIL-68-In-NH₂,1.70E-3 S/cm
+MIL-68-In-OH,4.74E-5 S/cm
+MIL-68-In-OH,1.72E-3 S/cm
+MIL-68-In-Br,1.05E-5 S/cm
+MIL-68-In-Br,4.11E-4 S/cm
+Ni-HITP,40 S cm⁻¹
+Ni-HHTP,0.004 S cm⁻¹
+MIL-68-In-NO₂,2.04e-5 S/cm
+MIL-68-In-NO₂,4.47e-4 S/cm
+MIL-68-In-NO₂,3.1e-6 S/cm
+MIL-68-In-NO₂,1.0e-5 S/cm
+MIL-68-In-NO₂,2.2e-7 S/cm
+MIL-68-In-NO₂,3.7e-6 S/cm
+MIL-68-In-NO₂,1.2e-5 S/cm
+MIL-68-In-NO₂,2.7e-5 S/cm
+MIL-68-In-NO₂,7.7e-7 S/cm
+MIL-68-In-NO₂,4.6e-6 S/cm
+MIL-68-In-NO₂,2.4e-5 S/cm
+MIL-68-In-NO₂,3.1e-5 S/cm
+MIL-68-In-NO₂,1.3e-6 S/cm
+MIL-68-In-NO₂,6.2e-6 S/cm
+MIL-68-In-NO₂,2.7e-5 S/cm
+MIL-68-In-NO₂,4.0e-5 S/cm
+MIL-68-In-NO₂,1.6e-6 S/cm
+MIL-68-In-NO₂,1.0e-5 S/cm
+MIL-68-In-NO₂,4.2e-5 S/cm
+MIL-68-In-NO₂,6.3e-5 S/cm
+MIL-68-In-NO₂,5.5e-7 S/cm
+MIL-68-In-NO₂,2.1e-6 S/cm
+MIL-68-In-NO₂,2.5e-5 S/cm
+MIL-68-In-NO₂,5.3e-5 S/cm
+MIL-68-In-NO₂,1.1e-4 S/cm
+MIL-68-In-NO₂,1.6e-6 S/cm
+MIL-68-In-NO₂,5.5e-6 S/cm
+MIL-68-In-NO₂,3.9e-5 S/cm
+MIL-68-In-NO₂,8.0e-5 S/cm
+MIL-68-In-NO₂,2.0e-4 S/cm
+MIL-68-In-NO₂,2.3e-6 S/cm
+MIL-68-In-NO₂,9.6e-6 S/cm
+MIL-68-In-NO₂,9.4e-5 S/cm
+MIL-68-In-NO₂,1.2e-4 S/cm
+Ni-HITP,40 S cm⁻¹
+Ni-HHTP,0.004 S cm⁻¹
+Cu-HHTP,0.2 S/cm
+C-Cu-HHTP,0.2 S/cm
+B-Cu-HHTP,0.2 S/cm
+A-Cu-HHTP,0.2 S/cm
+Cu-CAT,0.25 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,1414 S cm⁻¹
+Cu-BHT,960 S cm⁻¹
+Cu-BHT,1440 S cm⁻¹
+Ag₃BHT₂,363 S cm⁻¹
+Au₃BHT₂,1.12e-4 S cm⁻¹
+Au₃BHT₂,1.12e-4 S cm⁻¹
+Cu-CAT-1,1e-4 S cm⁻¹
+Cu₃(HHTP)₂,0.02 S cm⁻¹
+Cu₃(HHTP)₂,0.29 S cm⁻¹
+Cu₃(HHTP)₂,2.28e-3 S cm⁻¹
+Cu₃(HHTP)₂,0.087 S cm⁻¹
+Cu₃(HHTP)₂,0.095 S cm⁻¹
+Cu(TCPP),0.007 S cm⁻¹
+Cu₂[PcCu-O₈],5.6e-4 S cm⁻¹
+MIL-53-FcDC-Al,8.48e-4 S/cm
+MIL-53-FcDC-Al,5.20e-3 S/cm
+MIL-53-FcDC-Al,3.39e-5 S/cm
+MIL-53-FcDC-Ga,1.39e-4 S/cm
+MIL-53-FcDC-Ga,2.31e-3 S/cm
+MIL-53-FcDC-Ga,2.47e-5 S/cm
+CAU-43,7.81e-6 S/cm
+CAU-43,1.72e-4 S/cm
+CAU-43,6.06e-6 S/cm
+Ni-CAT,3.7 kΩ
+Ni-CAT,25000 kΩ
+Ni-CAT,22 kΩ
+Ni-CAT,78 kΩ
+Ni-CAT,380 kΩ
+Cu-TBPQ MOF,0.04 mS/cm
+Ni3(HITP)2,40 S/cm
+Zr-DTD,8.63e-6 S·cm⁻¹
+Zr-DTD,1.64e-5 S·cm⁻¹
+Zr-DTD,5.07e-4 S·cm⁻¹
+Zr-DTD,6.91e-4 S·cm⁻¹
+Zr-DTD,1.31e-3 S·cm⁻¹
+Zr-DTD,2.33e-3 S·cm⁻¹
+Zr-DTD,2.60e-3 S·cm⁻¹
+Zr-DTD,3.33e-3 S·cm⁻¹
+Zr-DTD,0.67e-2 S·cm⁻¹
+Hf-DTD,1.22e-4 S·cm⁻¹
+Hf-DTD,8.70e-4 S·cm⁻¹
+Hf-DTD,1.02e-3 S·cm⁻¹
+Hf-DTD,2.10e-3 S·cm⁻¹
+Hf-DTD,4.08e-3 S·cm⁻¹
+Hf-DTD,4.85e-3 S·cm⁻¹
+UiO-66-(SO₃H)₂,0 S/m
+Cu-TAC,3.20e-5 S m⁻¹
+Cu-ci-3D,1.95e-7 S cm⁻¹
+Cu-ci-3D,7.51e-6 S cm⁻¹
+Cu-ci-3D,7.65e-5 S cm⁻¹
+Cu-ci-3D,3.31e-3 S cm⁻¹
+Cu-ci-3D,3.63e-3 S cm⁻¹
+Cu-ci-3D,3.96e-3 S cm⁻¹
+Cu-ci-3D,4.60e-3 S cm⁻¹
+Cu-ci-3D,5.29e-3 S cm⁻¹
+Cu-ci-3D,5.82e-3 S cm⁻¹
+Cu-ci-3D,6.73e-3 S cm⁻¹
+Cu-ci-3D,7.44e-3 S cm⁻¹
+Cu-ci-3D,8.53e-3 S cm⁻¹
+Cu-ci-3D,1.00e-2 S cm⁻¹
+Cu-ci-3D,1.16e-2 S cm⁻¹
+Cu-ci-3D,1.37e-2 S cm⁻¹
+Co-ppca-2D,4.55e-9 S cm⁻¹
+Co-ppca-2D,7.35e-9 S cm⁻¹
+Co-ppca-2D,4.68e-7 S cm⁻¹
+Co-ppca-2D,1.67e-5 S cm⁻¹
+Co-ppca-2D,1.81e-5 S cm⁻¹
+Co-ppca-2D,1.94e-5 S cm⁻¹
+Co-ppca-2D,2.16e-5 S cm⁻¹
+Co-ppca-2D,2.47e-5 S cm⁻¹
+Co-ppca-2D,2.73e-5 S cm⁻¹
+Co-ppca-2D,2.94e-5 S cm⁻¹
+Co-ppca-2D,3.21e-5 S cm⁻¹
+[K(HONDI)(H₂O)₂]ₙ (1),2.3e-6 S/cm
+[K(HONDI)(H₂O)₂]ₙ (1),7.1e-6 S/cm
+[K(HONDI)]ₙ (2),1.9e-7 S/cm
+[K(HONDI)]ₙ (2),1.0e-6 S/cm
+Ni-BTA,higher than Ni2+/VOH (unit not reported)
+Ni-BTA/VOH,higher than Ni2+/VOH (unit not reported)
+Ni-HAB,0.34 S/cm
+Ni-HAB,52 S/cm
+Ni-HAB,93 S/cm
+Ni-HAB,100-200 S/cm
+Ni-HATP,200 S/cm
+Ni-HATI-H,10 S/cm
+Ni-HATI-Me,0.09 S/cm
+Ni₃(HITP)₂,5000 S/m
+Li-dhta,3.16e-5 (Ω cm)^-1
+Li-dhta,1e-4 (Ω cm)^-1
+Li-dhta,2.95e-9 (Ω cm)^-1
+Na-dhta,3.55e-6 (Ω cm)^-1
+Na-dhta,2.0e-8 (Ω cm)^-1
+Na-dhta,9.33e-10 (Ω cm)^-1
+K-dhta,4.47e-7 (Ω cm)^-1
+K-dhta,8.0e-4 (Ω cm)^-1
+K-dhta,5.62e-10 (Ω cm)^-1
+Rb-dhta,7.24e-7 (Ω cm)^-1
+Rb-dhta,2.0e-3 (Ω cm)^-1
+Rb-dhta,1.15e-9 (Ω cm)^-1
+Cs-dhta,4.45e-6 (Ω cm)⁻¹
+Cs-dhta,2.0e-7 (Ω cm)⁻¹
+Cs-dhta,1.86e-10 (Ω cm)⁻¹
+CUST-961,4.3e-7 S·cm⁻¹
+CUST-961,3.3e-6 S·cm⁻¹
+CUST-961,5.4e-6 S·cm⁻¹
+CUST-961,1.0e-5 S·cm⁻¹
+CUST-961,4.6e-6 S·cm⁻¹
+CUST-961,6.0e-6 S·cm⁻¹
+CUST-961,8.5e-6 S·cm⁻¹
+CUST-961,1.7e-5 S·cm⁻¹
+CUST-961,4.6e-5 S·cm⁻¹
+CUST-961,5.1e-5 S·cm⁻¹
+CUST-961,7.4e-5 S·cm⁻¹
+CUST-961,9.3e-5 S·cm⁻¹
+CUST-961,1.2e-4 S·cm⁻¹
+CUST-961,1.4e-4 S·cm⁻¹
+HITP-Ni-NS,0.6 S cm⁻¹
+HAN-Cu-MOF,1.76e-7 S cm⁻¹
+Cu-DCB-MOF,0.107 S m⁻¹
+Cu-DCBT-MOF,0.058 S m⁻¹
+Cu-DCBBT-MOF,6.8e-4 S m⁻¹
+Cu₃(C₆O₆)₂,92.95 S cm⁻¹
+Ni₃(HITP)₂,37.1 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Ni₃(HITP)₂,375 S cm⁻¹
+Co₃(HITP)₂,1.2 ×10³ S m⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,1414 S cm⁻¹
+Cu-BHT,960 S cm⁻¹
+Cu-BHT,1440 S cm⁻¹
+Ni-TIB,<10^-8 S/cm
+Cu-CAT,0.13 S/m
+Cu-CAT,0.13 S/m
+Zn-HHTP,4.2 mS cm⁻¹
+EFB-MOF,1.13e-9 S cm⁻¹
+PA-MOF,1.32e-9 S cm⁻¹
+DPT-MOF,1.55e-9 S cm⁻¹
+CuBTC,1.18 × 10⁻¹⁰ S cm⁻¹
+CPP-7,0.026 S cm⁻¹
+CPP-7,0.61 S cm⁻¹
+CPP-15,1.32 S cm⁻¹
+Ni₃(THT)₂,0.32 S/cm
+Ni₃(THT)₂,0.40 S/cm
+Ni₃(THT)₂,0.39 S/cm
+Fe₃(THT)₂,0.078 S/cm
+Cu₃(HHTATP)₂,1.21 S/cm
+Cu₃(HHTATP)₂,0.039 S/cm
+Cu₃(HHTATP)₂,0.12 S/cm
+Cu₃(HHTATP)₂,0.025 S/cm
+Cu₃(HHTATP)₂,0.00064 S/cm
+Cu₃(HHTATP)₂,0.00049 S/cm
+Cu₃(HHTP)₂,0.00044 S/cm
+La-HHTP,1.21 × 10⁻³ S m⁻¹
+La-HHTP,18.1 S m⁻¹
+Ho-HHTP,6.16 × 10⁻¹ S m⁻¹
+Ho-HHTP,46.7 S m⁻¹
+Yb-HHTP,3.39 × 10⁻¹ S m⁻¹
+Yb-HHTP,46.5 S m⁻¹
+Bi-HHTP,0.53 S m⁻¹
+HKUST-1,4.0e-4 S cm⁻¹
+Ni₃(HITT)₂,4.5 S/cm
+Ni₃(HITT)₂,3.45 S/cm
+Cu₃(HITT)₂,0.05 S/cm
+Cu₃(HITT)₂,0.029 S/cm
+Cu₃(HITT)₂,2.9e-2 S/cm
+Cu₃(HITT)₂,7.1e-6 S/cm
+Cu-thiaTRX,2.2e-2 S cm⁻¹
+Cu-thiaTRX,0.10 eV
+Cu-thiaTRX,2.0e-6 S cm⁻¹
+Cu-thiaTRX,0.33 eV
+Cu-sulfinicTRX,3.0e-6 S cm⁻¹
+Cu-sulfinicTRX,0.27 eV
+Cu-sulfinicTRX,4.3e-4 S cm⁻¹
+Cu-sulfinicTRX,0.52 eV
+Ni3(HITP)2,5.64 S cm⁻¹
+Ni(DIB)2,8.52e-8 S cm⁻¹
+HKUST-1,10.96 S·cm⁻¹
+Cu3(HHTATP)2,4.3 S m⁻¹
+TTFTP-La MOF,7.2e-6 S cm⁻¹
+TTFTP-La MOF,2.9e-6 S cm⁻¹
+TTFTP-La MOF,3.1e-6 S cm⁻¹
+TTFTP-La MOF,4.9e-5 S cm⁻¹
+In-TCPP,8300 s
+CuTTPD,1.70E-06 S/cm
+CuTTPD,5.01E-04 S/cm
+Cu₃(C₆O₆)₂,92.95 S/cm
+Cu₃(HHTATP)₂,0.12 S/cm
+Cu₃(HHTATP)₂,0.025 S/cm
+Cu₃(HHTP)₂,2.09e-1 S/cm
+Cu₃(HHTP)₂,2.6e-2 S/cm
+Cu₃(HHTP)₂,2.3e-2 S/cm
+Cu₃(HHTP)₂,~10-4 S/cm
+Cu₃(HHTP)₂,2e-2 S/cm
+Cu₃(HHTP)₂,2.9e-1 S/cm
+Cu₃(HHTP)₂,2e-4 S/cm
+Cu-BHT,342-634 S/cm
+Cu-BHT,1007.5 S/cm
+Cu-BHT,1414 S/cm
+Ni₃(HITP)₂,40 S/cm
+Ni₃(HITP)₂,37.1 S/cm
+Cu3(HHTT)2,2.10e-8 S/cm
+Cu3(HHTT)2,2.40e-8 S/cm
+Cu3(HHTT)2,2.54e-8 S/cm
+H₃PW₁₂O₄₀·29H₂O,1.7e-1 S/cm
+H₃PW₁₂O₄₀·29H₂O,1.7e-1 S/cm
+H₃PMo₁₂O₄₀·29H₂O,1.8e-1 S/cm
+H₃PMo₁₂O₄₀·29H₂O,1.8e-1 S/cm
+Cu3HHTT2,2.10e-8 S cm⁻¹
+Cu3HHTT2,2.40e-8 S cm⁻¹
+Cu3HHTT2,2.54e-8 S cm⁻¹
+Cu-HITP,0.2 S cm^-1
+NiBHT-Bulk,7.2 S m⁻¹
+Co-CAT-WO,6.9 S/m
+Co-CAT-W,5.8 S/m
+Zn(NDI),4.3 μS/cm
+CuW6-TPT,1.7e-10 S·cm⁻¹
+CuW6-TPT,1.136e-11 S·cm⁻¹
+Cu-HHTP,0.2 S cm⁻¹
+c-HBC-6O-Cu,1.95e-4 S cm⁻¹
+c-HBC-8O-Cu,1.14e-3 S cm⁻¹
+c-HBC-12O-Cu,3.31e-2 S cm⁻¹
+sql-TBA-MOF,4.48e-4 S cm⁻¹
+kgm-TBA-MOF,1.65e-3 S cm⁻¹
+Cu-DBC,0.01 S cm⁻¹
+Cu₃(HHTP)₂,0.2 S cm⁻¹
+Zr-MOF,1.82e-2 S cm⁻¹
+Zr-MOF,1.81e-2 S cm⁻¹
+Zr-MOF,9.69e-4 S cm⁻¹
+Zr-MOF,1.93e-4 S cm⁻¹
+Zr-MOF,1.45e-4 S cm⁻¹
+Zr-MOF,7.27e-5 S cm⁻¹
+Zr-MOF,4.84e-5 S cm⁻¹
+Gd-MOF,3.01e-3 S cm⁻¹
+Gd-MOF,8.98e-5 S cm⁻¹
+Gd-MOF,2.52e-6 S cm⁻¹
+Gd-MOF,1.01e-6 S cm⁻¹
+Gd-MOF,6.28e-7 S cm⁻¹
+Gd-MOF,1.04e-7 S cm⁻¹
+MIL-101(Cr)PEDOT,~4000 times higher than MIL-101(Cr) relative improvement
+ZIF-67,5.9 S/cm
+Co-NC,7.2 S/cm
+FeTHBQ/Graphene,1.27 S cm⁻¹
+FeTHBQ,4.02E-05 S cm⁻¹
+Ni₃(HITP)₂,~5000 S/cm
+H-MOF,1.9 mS/cm
+Et-MOF,1.1 mS/cm
+Bu-MOF,0.50 mS/cm
+Pent-MOF,0.13 mS/cm
+CuCN-MOF,9.61e-7 S/cm
+DDA-Cu,1.63 ×10⁻⁴ S cm⁻¹
+DDA-Cu,1.32 ×10⁻⁴ S cm⁻¹
+Cu-MOF-1,11 S m⁻¹
+Cu-MOF-1,80 S m⁻¹
+Cu-MOF-1,151 S m⁻¹
+Cu-MOF-2,2.0 S m⁻¹
+Cu-MOF-3,3.4e-3 S m⁻¹
+Ni₃(HITP)₂,0.032 S/m
+Ni₃(HITP)₂,0.737 S/m
+Ni₃(HITP)₂,0.649 S/m
+Co-DHHBTN,2.92e-8 S/cm
+Co-DHHBTN,0.2 S/cm
+Ni-DHHBTN,4.52e-7 S/cm
+Ni-DHHBTN,0.8 S/cm
+HKUST-1,1.0E-8 S cm⁻¹
+HKUST-1,7.0E-2 S cm⁻¹
+HKUST-1,1.5E-4 S cm⁻¹
+HKUST-1,1.0E-1 S cm⁻¹
+HKUST-1,2.0E-9 S cm⁻¹
+Mg-MOF-74,3.1E-4 S cm⁻¹
+Mg-MOF-74,1.8E-6 S cm⁻¹
+Mg-MOF-74,1.2E-5 S cm⁻¹
+UiO-66,1.8E-5 S cm⁻¹
+[Cu₂(BPY)₄(DSNDI)],4.65E-12 S cm⁻¹
+[Cu₂(BPY)₄(DSNDI)],2.3E-6 S cm⁻¹
+Rb-CD-MOF,6.8E-10 S cm⁻¹
+Rb-CD-MOF,3.1E-9 S cm⁻¹
+Rb-CD-MOF,1.8E-8 S cm⁻¹
+Cu-DHHBTN,0.21 S/cm
+Cu-DHHBTN,1.2 S/cm
+NU-1000,1.0E-12 S cm⁻¹
+NU-1000,1.2E-7 S cm⁻¹
+NU-1000,1.2E-7 S cm⁻¹
+NU-1000,1.8E-7 S cm⁻¹
+Cu-TCNQ,7.0E-7 S cm⁻¹
+Cu-TCNQ,4.7E-4 S cm⁻¹
+Cu-TCNQ,1.0E-5 S cm⁻¹
+Cu-TCNQ,1.0E-3 S cm⁻¹
+[Cu₃(HHTP)₂],1.0E-6 S cm⁻¹
+[Cu₃(HHTP)₂],2.0E-1 S cm⁻¹
+Mg₂(dobdc),3.1e-4 S/cm
+pancake-MIL-125 (PLM),6.60e-4 S/cm
+UiO-66-SO₃Na,3.6e-4 S/cm
+MIL-101-SO₃Na,1.32e-2 S/cm
+Cu₃(HHTP)₂,2.4 S/m
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),4.84e-8 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),2.55e-7 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),2.64e-7 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),2.42e-6 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.62e-5 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.14e-7 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),4.73e-7 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),5.34e-7 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),5.38e-6 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.69e-5 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.77e-7 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),8.85e-7 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),7.66e-7 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.05e-5 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),3.39e-5 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),2.12e-7 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),2.33e-6 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),2.31e-6 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.73e-4 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),3.08e-4 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),5.12e-7 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),2.07e-5 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),5.81e-5 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),2.37e-4 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),8.66e-4 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.34e-6 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),6.64e-5 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.21e-4 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),2.90e-4 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.98e-3 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),3.02e-6 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.11e-4 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.26e-4 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),8.13e-4 S/cm
+{[Sr(H₂tmidc)₂(H₂O)₃]·4H₂O}ₙ (1),1.22e-2 S/cm
+NUS-8,1.2e-9 S·cm⁻¹
+Cu₃(HHTP)₂,3×10⁻³ S/cm
+Cu₂(N₀-OHPTP),76.5 mS cm⁻¹
+Cu₂(N₁-OHPTP),8.1 mS cm⁻¹
+Cu₂(N₂-OHPTP),2.0 mS cm⁻¹
+ZIF-8,0.45 mS cm⁻¹
+Cu₃(HIB)₂,3.23e-2 S cm⁻¹
+Ni₃(HIB)₂,78.3 S cm⁻¹
+Lu-HHTP,1.7e-4 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,1.31e-7 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,2.52e-7 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,5.45e-7 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,7.88e-7 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,1.22e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,2.87e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,4.15e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,1.13e-5 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,8.34e-7 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,1.71e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,2.69e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,2.99e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,3.49e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,5.23e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,7.11e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,1.41e-5 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,1.32e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,2.51e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,3.36e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,4.59e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,4.80e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,5.40e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,8.26e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,3.64e-5 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,1.67e-7 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,3.34e-7 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,3.52e-7 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,5.18e-7 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,1.54e-6 S/cm
+[Sr(μ₅-p-FPhHIDC)(H₂O)]ₙ,5.27e-6 S/cm
+Al-TCPP,1.02e-7 S/cm
+Al-TCPP,1.68e-7 S/cm
+Al-TCPP,2.67e-7 S/cm
+Al-TCPP,8.54e-7 S/cm
+Al-TCPP,1.40e-6 S/cm
+Al-TCPP,2.37e-6 S/cm
+Al-TCPP,4.29e-6 S/cm
+Al-TCPP,6.10e-6 S/cm
+Al-TCPP,1.79e-7 S/cm
+Al-TCPP,4.52e-7 S/cm
+Al-TCPP,9.96e-7 S/cm
+Al-TCPP,1.34e-6 S/cm
+Al-TCPP,2.69e-6 S/cm
+Al-TCPP,3.57e-6 S/cm
+Al-TCPP,6.70e-6 S/cm
+Al-TCPP,9.81e-6 S/cm
+Al-TCPP,9.19e-7 S/cm
+Al-TCPP,1.71e-6 S/cm
+Al-TCPP,2.31e-6 S/cm
+Al-TCPP,5.34e-6 S/cm
+Al-TCPP,5.83e-6 S/cm
+Al-TCPP,1.44e-5 S/cm
+Al-TCPP,2.80e-5 S/cm
+Al-TCPP,5.63e-5 S/cm
+Al-TCPP,7.61e-6 S/cm
+Al-TCPP,1.50e-5 S/cm
+Al-TCPP,2.74e-5 S/cm
+Al-TCPP,4.30e-5 S/cm
+Al-TCPP,6.47e-5 S/cm
+Al-TCPP,8.45e-5 S/cm
+Al-TCPP,1.20e-4 S/cm
+Al-TCPP,2.54e-4 S/cm
+Al-TCPP,4.66e-5 S/cm
+Al-TCPP,7.03e-5 S/cm
+Al-TCPP,1.02e-4 S/cm
+Al-TCPP,1.30e-4 S/cm
+Al-TCPP,1.84e-4 S/cm
+Al-TCPP,2.35e-4 S/cm
+Al-TCPP,2.66e-4 S/cm
+Al-TCPP,3.20e-4 S/cm
+Co₃(HADQ)₂,8385.7 S/m
+(Cu-S)n MOF,10.96 S cm⁻¹
+Ni3(HITP)2,55.4 S/cm
+HKUST-1,7.98e-5 S·cm⁻¹
+HKUST-1,1.07e-4 S·cm⁻¹
+HKUST-1,1.49e-4 S·cm⁻¹
+HKUST-1,1.64e-4 S·cm⁻¹
+HKUST-1,1.86e-4 S·cm⁻¹
+HKUST-1,4.83e-5 S·cm⁻¹
+HKUST-1,1.76e-3 S·cm⁻¹
+HKUST-1,3.45e-3 S·cm⁻¹
+HKUST-1,4.34e-3 S·cm⁻¹
+HKUST-1,7.24e-3 S·cm⁻¹
+HKUST-1,2.56e-3 S·cm⁻¹
+HKUST-1,1.13e-2 S·cm⁻¹
+LP-HKUST-1,9.86e-5 S·cm⁻¹
+LP-HKUST-1,1.47e-4 S·cm⁻¹
+LP-HKUST-1,2.01e-4 S·cm⁻¹
+LP-HKUST-1,2.09e-4 S·cm⁻¹
+LP-HKUST-1,1.09e-3 S·cm⁻¹
+LP-HKUST-1,1.53e-4 S·cm⁻¹
+LP-HKUST-1,4.33e-4 S·cm⁻¹
+LP-HKUST-1,8.52e-4 S·cm⁻¹
+LP-HKUST-1,3.93e-3 S·cm⁻¹
+LP-HKUST-1,1.68e-2 S·cm⁻¹
+LP-HKUST-1,2.56e-2 S·cm⁻¹
+LP-HKUST-1,5.00e-2 S·cm⁻¹
+MIM-CF₃SO₃@HKUST-1-100%,1.06e-6 S·cm⁻¹
+MIM-CF₃SO₃@HKUST-1-100%,4.69e-6 S·cm⁻¹
+MIM-CF₃SO₃@HKUST-1-100%,5.94e-6 S·cm⁻¹
+MIM-CF₃SO₃@HKUST-1-100%,7.40e-6 S·cm⁻¹
+MIM-CF₃SO₃@HKUST-1-100%,1.79e-5 S·cm⁻¹
+MIM-CF₃SO₃@HKUST-1-100%,2.29e-5 S·cm⁻¹
+Cu₃(HITP)₂-2,0.20 S/cm
+TMA₂NiGe₄S₁₀,1.0E-9 S/cm
+Cu₃(HITP)₂-4,0.20 S/cm
+MIM-CF₃SO₃@LP-HKUST-1-25%,8.51e-3 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,1.46e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,2.19e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,3.37e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,4.00e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,4.77e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,2.82e-7 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,5.14e-7 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,3.24e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,4.53e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,1.13e-5 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-25%,7.25e-5 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,1.61e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,2.13e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,3.73e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,3.69e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,4.38e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,5.61e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,9.04e-7 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,1.24e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,1.97e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,1.64e-5 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,1.85e-5 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-50%,2.10e-4 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,3.36e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,6.34e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,7.64e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,7.82e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,7.13e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,7.46e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,4.36e-7 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,5.28e-7 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,1.47e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,4.18e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,8.73e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-75%,7.66e-5 S·cm⁻¹
+ZIF-8/IL-TFSI,2.24e-8 S/cm
+ZIF-8/IL-TFSI,2.72e-7 S/cm
+ZIF-8/IL-TFSI,1.66e-5 S/cm
+ZIF-8/IL-TFSI,8.67e-9 S/cm
+ZIF-8/IL-TFSI,3.46e-7 S/cm
+ZIF-8/IL-TFSI,8.24e-6 S/cm
+ZIF-8/IL-TFSI,1.38e-8 S/cm
+ZIF-8/IL-TFSI,1.82e-6 S/cm
+ZIF-8/IL-TFSI,7.42e-5 S/cm
+ZIF-8/IL-TFSI,1.21e-8 S/cm
+ZIF-8/IL-TFSI,1.76e-8 S/cm
+ZIF-8/IL-TFSI,9.37e-6 S/cm
+ZIF-8/IL-TFSI,3.11e-7 S/cm
+ZIF-8/IL-TFSI,1.14e-5 S/cm
+ZIF-8/IL-TFSI,1.80e-5 S/cm
+ZIF-8/IL-TFSI,1.16e-6 S/cm
+ZIF-8/IL-TFSI,8.94e-4 S/cm
+ZIF-8/IL-TFSI,2.73e-3 S/cm
+Cu₃(HHTP)₂,0.022 S cm⁻¹
+Cu₃(HHTP)₂,0.72 S cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,3.89e-3 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,9.55e-3 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,2.72e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,7.42e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.51e-2 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,3.41e-1 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.05e-1 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.21e-1 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.36e-1 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.60e-1 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.69e-1 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.79e-1 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.80e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,2.17e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,3.51e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,4.51e-6 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.75e-5 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.31e-3 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,2.42e-5 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,3.76e-5 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,8.62e-5 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.47e-4 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,1.87e-4 S·cm⁻¹
+MIM-CF₃SO₃@LP-HKUST-1-100%,2.31e-4 S·cm⁻¹
+ZIF-8/IL-TFSI 1:0.1,8.67e-9 S/cm
+ZIF-8/IL-TFSI 1:0.1,1.38e-8 S/cm
+ZIF-8/IL-TFSI 1:0.1,1.21e-8 S/cm
+ZIF-8/IL-TFSI 1:0.1,3.11e-7 S/cm
+ZIF-8/IL-TFSI 1:0.1,1.16e-6 S/cm
+ZIF-8/IL-TFSI 1:1,8.24e-6 S/cm
+ZIF-8/IL-TFSI 1:1,7.42e-5 S/cm
+ZIF-8/IL-TFSI 1:1,9.37e-6 S/cm
+ZIF-8/IL-TFSI 1:1,1.80e-5 S/cm
+ZIF-8/IL-TFSI 1:1,2.73e-3 S/cm
+NiPc-NiTAA,3.01e-4 S m⁻¹
+NiPc-NiN₄,2.27e-5 S m⁻¹
+SKIER-5,8 μS m⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,2500 S cm⁻¹
+Cu-BHT,48-280 S cm⁻¹
+Ni-BHT,6.7 × 10⁻³ S cm⁻¹
+Ni-BHT,0.15 S cm⁻¹
+Ni-BHT,2.8 S cm⁻¹
+Ni-BHT,160 S cm⁻¹
+Ni-BHT,1440 S cm⁻¹
+Pd-BHT,2.8 × 10⁻² S cm⁻¹
+Ag-BHT,250 S cm⁻¹
+Ag-BHT,363 S cm⁻¹
+Cu-HAB,1.1 × 10⁻⁴ S cm⁻¹
+Cu-HAB,1.6 × 10⁻² S cm⁻¹
+Cu-HAB,0.11 S cm⁻¹
+Cu-HAB,13 S cm⁻¹
+In(III)-(bdtdb(Ni)),3.97 S/cm
+Cu[Cu(pdt)₂],6×10⁻⁴ S·cm⁻¹
+Cu₃(BTC)₂,~10⁻⁸ S·cm⁻¹
+Cu₃(BTC)₂,0.075 S·cm⁻¹
+MIL-53(Fe),0.7×10⁻⁵ S·cm⁻¹
+Cu[Cu(pdt)₂],1.0 × 10⁻⁴ S cm⁻¹
+Cu₃(HAB)₂,13 S cm⁻¹
+Cu₃(HAB)₂,1.6 × 10⁻² S cm⁻¹
+Cu₃(HAB)₂,0.11 S cm⁻¹
+Ni₃(HAB)₂,8 S cm⁻¹
+Co-HAB,0.7 S cm⁻¹
+Co-HAB,15.2 S cm⁻¹
+Co-HAB,0.2 S cm⁻¹
+Co-HAB,0.5 S cm⁻¹
+Fe-HAB,1.6 S cm⁻¹
+Mn-HAB,149.2 S cm⁻¹
+Cu-HHB,7.3 × 10⁻⁸ S cm⁻¹
+Cu-HHB,1.5 × 10⁻⁷ S cm⁻¹
+Cu-BHS,110 S cm⁻¹
+HTTP-Ni-CC,1.95 × 10⁻³ S cm⁻¹
+HTTP-Co-CC,1.42 × 10⁻³ S cm⁻¹
+NiPc-NiN4 c-MOF,2.39e-4 S·m⁻¹
+Zr-TNDC,7.88e-5 S·m⁻¹
+Zr-TNDC,3.16e-2 S·m⁻¹
+Fe-HHTP,2.35e-1 S·cm⁻¹
+Cu-HHTC,3.0e-3 S/cm
+Cu-EP,1.0e-3 S/cm
+Zn-HHTP-H₂O,4.5e-2 S/cm
+Zn-HHTP-H₂O,1.6e-5 S/cm
+Ni₃(HITP)₂,50 S·cm⁻¹
+Cu₃(HITP)₂,0.2 S/cm
+Ni₃(HITP)₂,2 S/cm
+Ni₃(HITP)₂,40 S/cm
+Cu₃(HHTP)₂,0.21 S/cm
+Cu₃(HIB)₂,8 S/cm
+Cu-BHT,1580 S/cm
+Fe-MIL-101-NH₂,0.202 S cm⁻¹
+Fe-MIL-101-NH₂,2.26e-2 S cm⁻¹
+Fe-MIL-101-NH₂,1.83e-2 S cm⁻¹
+Fe-MIL-101-NH₂,6.4e-3 S cm⁻¹
+ZIF-8,3.8e-8 S/cm
+iron-quinoid MOF,1.7 S/m
+iron-quinoid MOF,0.5 S/m
+Cu₃(HHTN)₂,9.55e-10 S cm⁻¹
+Cu₃(HHTN)₂,3.44e-7 S cm⁻¹
+Cu₃(HHTP)₂,1e-3 to 1e-2 S cm⁻¹
+NiTAA-MOF,1e-2 S cm⁻¹
+truxene-Cu-cMOF,0.29 S cm⁻¹
+truxene-Cu-cMOF,1.18 S cm⁻¹
+Co-THQ,0.12 S/m
+Fe-THQ,0.08 S/m
+Cu₃(HHTN)₂,9.55e-10 S cm⁻¹
+Cu₃(HHTN)₂,3.44e-7 S cm⁻¹
+Cu₃(HHTP)₂,1e-3 to 1e-2 S cm⁻¹
+NiTAA-MOF,1e-2 S cm⁻¹
+truxene-Cu-cMOF,0.29 S cm⁻¹
+truxene-Cu-cMOF,1.18 S cm⁻¹
+Cu₃(HHTN)₂,9.55e-10 S cm⁻¹
+Cu₃(HHTN)₂,3.44e-7 S cm⁻¹
+Cu₃(HHTP)₂,1e-3 to 1e-2 S cm⁻¹
+NiTAA-MOF,1e-2 S cm⁻¹
+truxene-Cu-cMOF,0.29 S cm⁻¹
+truxene-Cu-cMOF,1.18 S cm⁻¹
+Zn-CAT,13.83 μS/m²
+Co-HHTP,1.90e-4 S cm⁻¹
+Cu₃(HHTN)₂,9.55e-10 S cm⁻¹
+Cu₃(HHTN)₂,3.44e-7 S cm⁻¹
+Cu₃(HHTP)₂,0.8 S cm⁻¹
+Cu₃(HHTP)₂,2 S cm⁻¹
+Ni-CAT-1,0.8 S cm⁻¹
+Ni-CAT-1,2 S cm⁻¹
+Fe₅(C₆O₆)₃,2.0e-2 S cm⁻¹
+Fe₁₂(C₆O₆)₆,2.7e-4 S cm⁻¹
+Fe₂(BDP)₃,10000 fold increase
+LiₓFe₃(THT)₂,10000 fold increase
+NiTTFtt,1200 S cm⁻¹
+CUST-860,3.86e-9 S cm⁻¹
+CUST-860,4.81e-7 S cm⁻¹
+CUST-860,5.56e-6 S cm⁻¹
+CUST-860,2.43e-5 S cm⁻¹
+CUST-861,6.61e-5 S cm⁻¹
+CUST-861,2.41e-4 S cm⁻¹
+CUST-861,4.15e-4 S cm⁻¹
+CUST-861,2.96e-2 S cm⁻¹
+Cr-MOF,9.0 mS cm⁻¹
+Zr-DHPAZ PCP,2.52E-3 S cm⁻¹
+Zr-DHPAZ PCP,2.73E-3 S cm⁻¹
+Zr-DHPAZ PCP,2.85E-3 S cm⁻¹
+Zr-DHPAZ PCP,2.87E-3 S cm⁻¹
+Zr-DHPAZ PCP,2.93E-3 S cm⁻¹
+Zr-DHPAZ PCP,3.14E-3 S cm⁻¹
+Zr-DHPAZ PCP,6.88E-3 S cm⁻¹
+Zr-DHPAZ PCP,4.67E-5 S cm⁻¹
+Zr-DHPAZ PCP,7.15E-5 S cm⁻¹
+Zr-DHPAZ PCP,1.00E-4 S cm⁻¹
+Zr-DHPAZ PCP,1.23E-4 S cm⁻¹
+Zr-DHPAZ PCP,1.51E-4 S cm⁻¹
+Zr-DPA PCP,1.51E-4 S cm⁻¹
+Zr-DPA PCP,1.42E-4 S cm⁻¹
+Zr-DPA PCP,1.74E-4 S cm⁻¹
+Zr-DPA PCP,2.26E-4 S cm⁻¹
+Zr-DPA PCP,2.42E-4 S cm⁻¹
+Zr-DPA PCP,2.72E-4 S cm⁻¹
+Zr-DPA PCP,2.95E-4 S cm⁻¹
+Zr-DPA PCP,6.82E-7 S cm⁻¹
+Zr-DPA PCP,1.18E-6 S cm⁻¹
+Zr-DPA PCP,2.06E-6 S cm⁻¹
+Zr-DPA PCP,2.88E-6 S cm⁻¹
+Zr-DPA PCP,4.15E-6 S cm⁻¹
+Ni-BTA,1.9e-5 S cm⁻¹
+YHOTP,3e-1 S cm⁻¹
+Y₆HOTP₂,1e-4 S cm⁻¹
+In-ABTC-H₂O,9.10e-8 S cm⁻¹
+In-ABTC-H₂O,3.71e-3 S cm⁻¹
+In-ABTC-H₂O,3.99e-3 S cm⁻¹
+In-ABTC-H₂O,8.80e-3 S cm⁻¹
+Mn-ABTC-DMA,4.85e-7 S cm⁻¹
+Mn-ABTC-DMA,5.39e-4 S cm⁻¹
+Mn-ABTC-DMA,6.07e-4 S cm⁻¹
+Mn-ABTC-DMA,2.31e-3 S cm⁻¹
+Mn(H₂O)₆@Mn-ABTC-H₂O,6.89e-7 S cm⁻¹
+Mn(H₂O)₆@Mn-ABTC-H₂O,5.36e-3 S cm⁻¹
+Mn(H₂O)₆@Mn-ABTC-H₂O,6.42e-3 S cm⁻¹
+Mn(H₂O)₆@Mn-ABTC-H₂O,1.15e-2 S cm⁻¹
+Zn-MOF,0.96 S m⁻¹
+Zn-MOF,0.79 S m⁻¹
+Zn-MOF,0.68 S m⁻¹
+Ni₃(BHT)₂,0.15 S·cm⁻¹
+Ni₃(BHT)₂,160 S·cm⁻¹
+Cu₃(HHTP)₂,0.21 S·cm⁻¹
+VB-1,1.15 ×10⁻⁴ S cm⁻¹
+VB-1,1.78 ×10⁻⁴ S cm⁻¹
+VB-1,1.21 ×10⁻⁵ S cm⁻¹
+VB-1,6.45 ×10⁻⁶ S cm⁻¹
+VB-1,1.49 ×10⁻⁵ S cm⁻¹
+UiO-66-NH₂,149.69 %
+Cu₃(HHTP)₂,0.154 S/cm
+Cu-BHT,1575 S/cm
+Ag₃BHT,290 S/cm
+UiO-66,10^-13 S/cm
+Cu[Cu(pdt)2],6e-4 S cm⁻¹
+Ni3(HITP)2,40 S cm⁻¹
+Co-HAB,1.57 S cm⁻¹
+Cu-BHT,231 S cm⁻¹
+Co-HAB,1.57 S cm⁻¹
+Cu₃(HHTP)₂@PPy,0.54 S/cm
+MOF-801,1e-6 S cm⁻¹
+Co-HAB,1.57 S cm⁻¹
+Cd-MOF,4.9e-11 S cm⁻¹
+I₂@Cd-MOF,3.7e-8 S cm⁻¹
+Cu-HHTP,0.154 S m⁻¹
+Ag-BHT MOF,0.178 S·m⁻¹
+Fe-MET,0.19 S m⁻¹
+Fe-MET,0.19 S m⁻¹
+Co-MOF,4.8 S cm⁻¹
+Co-m-TTFTB,1.59e-7 S cm⁻¹
+Co-m-TTFTB,2.35e-7 S cm⁻¹
+Co-m-TTFTB,7.29e-6 S cm⁻¹
+Ni-m-TTFTB,3.62e-8 S cm⁻¹
+Ni-m-TTFTB,1.59e-7 S cm⁻¹
+Ni-m-TTFTB,4.74e-6 S cm⁻¹
+Cd-m-TTFTB,2.64e-8 S cm⁻¹
+Cd-m-TTFTB,4.43e-8 S cm⁻¹
+Cd-m-TTFTB,1.56e-7 S cm⁻¹
+Cu₃(HAB)₂,2.9e-5 S cm⁻¹
+Cu₃(TATHB)₂,4.2e-8 S cm⁻¹
+Cu[Cu(pdt)2],6×10^-4 S cm⁻¹
+Cu3(BTC)2 (HKUST-1),0.07 S cm⁻¹
+Cu-TATAB,0.07 S cm⁻¹
+Mn2(DSBDC),1.2×10^-12 S cm⁻¹
+Fe2(DSBDC),~10^-6 S cm⁻¹
+Co-dithiolene MOF,1.4×10^-3 S cm⁻¹
+Ni-BTC MOF,1.16×10^-6 S cm⁻¹
+Ni-HHTP-Flower,1.23e-4 S cm⁻¹
+Ni-HHTP-Disc,9.00e-6 S cm⁻¹
+Cu₃(HAB)₂ (healed),700x increased S cm⁻¹
+Cu-TOC,0.2 S cm⁻¹
+Cu-TOC,1.0 S cm⁻¹
+Zn-TOC,0.008 S cm⁻¹
+Cu[Cu(pdt)2],6e-4 S cm⁻¹
+Mn2(DSBDC),1.2e-12 S cm⁻¹
+Fe2(DSBDC),1e-6 S cm⁻¹
+Co-dithiolene MOF,1.4e-3 S cm⁻¹
+Ni-BTC MOF,1.16e-6 S cm⁻¹
+Cu-TATAB,0.07 S cm⁻¹
+RbCD-MOF,6.8e-10 S cm⁻¹
+RbCD-MOF,3.1e-9 S cm⁻¹
+RbCD-MOF,1.47e-8 S cm⁻¹
+Mn-TOC,0.004 S cm⁻¹
+Mn-TOC,0.048 S cm⁻¹
+Cu[Cu(pdt)2],6e-4 S cm⁻¹
+Cu3(BTC)2 (HKUST-1),0.07 S cm⁻¹
+Mn2(DSBDC),1.2e-12 S cm⁻¹
+Fe2(DSBDC),~1e-6 S cm⁻¹
+Co-dithiolene MOF,1.4e-3 S cm⁻¹
+Ni-BTC MOF,1.16e-6 S cm⁻¹
+RbCD-MOF,6.8e-10 S cm⁻¹
+RbCD-MOF,3.1e-9 S cm⁻¹
+RbCD-MOF,1.47e-8 S cm⁻¹
+CuTBTT-1D,11.14 S m⁻¹
+Cu₃(HHTP)₂,0.1 S cm⁻¹
+Cu₃(HHTP)₂,1.5 S cm⁻¹
+Cu₃(HHTP)₂,0.5 S cm⁻¹
+Ni₃(HITP)₂,2 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-THQ,1.5e-7 S cm⁻¹
+Cu[Cu(pdt)2],6e-4 S/cm
+ZIF67,5.9e-4 S/m
+Cu[Cu(pdt)₂],6e-4 S cm⁻¹
+Fe-THQ,3.3 mS cm⁻¹
+(NBu₄)₂Fe₂(DHBQ)₃,1.07 mS cm⁻¹
+Ni₃(HITP)₂,2 S/cm
+Ni₃(HITP)₂,40 S/cm
+CuBTC,2.2e-4 S cm⁻¹
+Cu-EP,10^-3 S/cm
+Cu-HHTC,10^-3 S/cm
+UiO-66,1.94 mS/cm
+F-MOF,3.02 mS/cm
+Cu[Cu(pdt)₂],6e-4 S cm⁻¹
+Cu-CAT,0.2 S cm⁻¹
+Cd₂(TTF-TB),2.86e-4 S cm⁻¹
+Ni₃(HITP)₂,2 S cm⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Ni₃(HITP)₂,37.1 S cm⁻¹
+Cu₃(HITP)₂,0.2 S cm⁻¹
+Co₃(HITP)₂,11.5 S cm⁻¹
+Cu₃(HHTP)₂,0.02 S cm⁻¹
+Cu-EP,1.0e-3 S/cm
+ZIF-8,1.32e-9 S cm⁻¹
+Fe-HHTP,1e-3 S cm⁻¹
+Cu₃(HHTQ)₂,2.74 S cm⁻¹
+Ni₃(HHTQ)₂,2.27 S cm⁻¹
+Cu₃HHAE₂,2.40e-6 S cm⁻¹
+NiPc-Ni(NH)₄,2.39e-6 S cm⁻¹
+NiPc-NiO₄,4.8e-7 S cm⁻¹
+Ni-BHT,0.15 S cm⁻¹
+Ni-BHT,160 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,1360 S cm⁻¹
+Ni₃(HIB)₂,800 S m⁻¹
+Cu₃(HIB)₂,1300 S m⁻¹
+Co-HAB,1.57 S cm⁻¹
+Cu₃(HHTN)₂,9.01e-8 S cm⁻¹
+"Fe(1,2,3-triazolate)2",7.7e-5 S cm⁻¹
+Fe(tri)(BF4)x,0.3 S cm⁻¹
+Fe2(BDT)3,6e-5 S cm⁻¹
+Cu-DBC,0.01 S m⁻¹
+"[Cu3ICuIIBr3(3,5-Dmpip-dtc)2]n",6.5e-8 S cm⁻¹
+Ni-HHTP,2.13e-3 S m⁻¹
+Ni-HHTP,2.93e-4 S cm⁻¹
+Cd₂(TTF-TB),2.86e-4 S cm⁻¹
+Mn₂(DSBDC),3.9e-6 S cm⁻¹
+Fe₂(DOBDC),3.2e-7 S cm⁻¹
+Fe(tri)(BF₄)ₓ,0.3 S cm⁻¹
+Ce₂(H₂O)₂(H₂PO₃)₂(C₂O₄)₃·C₆H₁₁N₃O₂·H₂O,4.00e-7 S cm⁻¹
+Ce₂(H₂O)₂(H₂PO₃)₂(C₂O₄)₃·C₆H₁₁N₃O₂·H₂O,3.67e-4 S cm⁻¹
+MIL-101-NH₂(Fe),2280 S m⁻¹
+MIL-101-NH₂(Fe),1050 S m⁻¹
+MIL-101-NH₂(Fe),920 S m⁻¹
+Cu-TABQ,1.19e-3 S/m
+UP66-2,14.3 S/cm
+Ni-HHTP,0.26 S cm⁻¹
+Ni-HHTP,6e-3 S cm⁻¹
+ZIF-67,2×10² S/cm
+PAMPS@MIL-101,6.43e-2 S/cm
+PAMPS@MIL-101,4.93e-4 S/cm
+PAMPS@MIL-101,1.3e-5 S/cm
+PAMPS@MIL-101-SO₃H,1.43e-1 S/cm
+PAMPS@MIL-101-SO₃H,4.96e-3 S/cm
+PAMPS@MIL-101-SO₃H,3.2e-4 S/cm
+Co-MOF NBs,1.74e-3 S m⁻¹
+CoTAA,163.9 S m⁻¹
+R-MIL-101(Cr),4.98e-9 S/cm
+PCN-222,10^-5 S/cm
+Cu-TCPP,10^-3 S/cm
+Ni-HHTP,12.91 S/cm
+CuⅡHHTP@Cu⁰,9.25e-1 S·cm⁻¹
+Cu⁺-CuⅡHHTP@Cu⁰,3.25e-2 S·cm⁻¹
+CuⅡHHTP,1.17e-7 S·cm⁻¹
+CUST-876,1.70E-8 S cm⁻¹
+CUST-876,2.61E-7 S cm⁻¹
+CUST-876,4.53E-8 S cm⁻¹
+CUST-876,2.91E-7 S cm⁻¹
+CUST-875,1.80E-7 S cm⁻¹
+CUST-875,1.82E-5 S cm⁻¹
+CUST-875,2.70E-6 S cm⁻¹
+CUST-875,1.07E-4 S cm⁻¹
+Mn-TH5,1.6E-2 S cm⁻¹
+Cu3(HHTP)2,4.13 S m⁻¹
+Cu3(HHTP)2,21 S m⁻¹
+Cu3(HHTP)2,11 S m⁻¹
+Cu3(HHTP)2,2 S m⁻¹
+Cu3(HHTP)2,2.7 S m⁻¹
+Cu3(HHTP)2,1.5 S m⁻¹
+Cu3(HHTP)2,0.4 S m⁻¹
+Cu3(HHTP)2,1 S m⁻¹
+Cu3(HHTP)2,0.4 S m⁻¹
+Cu3(HHTP)2,2 S m⁻¹
+Cu3(HHTP)2,3 S m⁻¹
+Cu3(HHTP)2,0.23 S m⁻¹
+Cu3(HHTP)2,0.0486 S m⁻¹
+Cu3(HHTP)2,1 S m⁻¹
+Cu3(HHTP)2,4 S m⁻¹
+Cu3(HHTP)2,8.7 S m⁻¹
+Cu3(HHTP)2,0.7 S m⁻¹
+AB@Cu3(HHTP)2,3.90 S m⁻¹
+DAE@Cu3(HHTP)2,3.93 S m⁻¹
+SP@Cu3(HHTP)2,3.91 S m⁻¹
+IAM-10,2.42e-8 S cm⁻¹
+IAM-10,5.89e-7 S cm⁻¹
+IAM-10,4.98e-3 S cm⁻¹
+IAM-10,3.63e-3 S cm⁻¹
+IAM-10,1.13e-2 S cm⁻¹
+IAM-11,7.56e-9 S cm⁻¹
+IAM-11,1.89e-3 S cm⁻¹
+IAM-11,1.33e-3 S cm⁻¹
+IAM-11,2.69e-3 S cm⁻¹
+HABI@Cu3(HHTP)2,3.75 S m⁻¹
+HABI@Cu3(HHTP)2,4.13 S m⁻¹
+HABI@Cu3(HHTP)2,15.2 %
+Fe-NC-600,0.04 S/m
+Fe-NC-700,0.92 S/m
+Fe-NC-800,1.59 S/m
+Li₂-Mn-DOBDC,10^-7 S/cm
+DDA-Cu,~10^-3 S/cm
+Ni₃(HITP)₂,0.101 S·cm⁻¹
+Ni₃(HITP)₂,0.535 S·cm⁻¹
+Ni₃(HITP)₂,0.227 S·cm⁻¹
+Ni₃(HITP)₂,0.100 S·cm⁻¹
+NiCAT@TOW,1007.5 S cm⁻¹
+NiCAT@TOW,650.1 S cm⁻¹
+Sm-MOF,0.020-0.100 S/m
+Ce-MOF,0.020-0.100 S/m
+Eu-MOF,0.020-0.100 S/m
+Cu₃(HHTP)₂,10^-6 to 40 S cm⁻¹
+Cu₃(HHTP)₂,0.32 S·cm⁻¹
+Cu₃(HHTP)₂,0.13 S·cm⁻¹
+Cu-BHT,181.8 S cm⁻¹
+NU-4000,6.0e-10 S/cm
+NU-4001,1.7e-9 S/cm
+NU-4002,1.4e-8 S/cm
+NU-4003,1.7e-6 S/cm
+NU-4003-C60,140 S/cm
+NU-4003-C60-0.25,3.98e-4 S/cm
+NU-4003-C60-0.36,5.97e-2 S/cm
+NU-4003-C60-0.54,104 S/cm
+Cu₃(HHTP)₂,0.47 S m⁻¹
+Cu₃(HITP)₂,2.03 S m⁻¹
+Cu₃(THT)₂,0.075 S m⁻¹
+Cu[Cu(pdt)₂],6.0E-4 S cm⁻¹
+Cu-CAT-1,0.2 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Cu-BHT,0.25 K
+Cu₃(HITP)₂,0.2 S cm⁻¹
+Ni₃(HIB)₂,800 S m⁻¹
+Cu₃(HIB)₂,800 S m⁻¹
+1^Zn,0.83 mS/cm
+1^Zn,2.75 mS/cm
+1^Zn,7.9 mS/cm
+1^Zn,1.52e-9 S/cm
+1^Li,1.2 S/cm
+2,0.8 S/cm
+Ni3(HITP)2,40 S/cm
+Cu-Se-HHS,4.17e-2 S cm⁻¹
+Cu-Se-HHS,3.39e-4 S cm⁻¹
+Cu-S-HHS,2.48e-4 S cm⁻¹
+Cu-S-HHS,1.99e-4 S cm⁻¹
+Cu-S-HHS,1.32e-3 S cm⁻¹
+Cu-Te-HHS,3.21 S cm⁻¹
+Cu-Te-HHS,4.33×10² S cm⁻¹
+CuBTC,0.005 S/cm
+CuBTC/PANI,1.16 S/cm
+Ni3(HITP)2,0.96 S cm⁻¹
+Co3(HITP)2,0.000631 S cm⁻¹
+CuHITP,0.75 S cm⁻¹
+CuHITP,3.34 S cm⁻¹
+Cu-BHT NSs,0.79 S cm⁻¹
+Bulk Cu-BHT NPs,91.32 S cm⁻¹
+Cu-HHTP NSs,0.79 S cm⁻¹
+Cu-HHB NSs,5.41E-06 S cm⁻¹
+Co-HHTP NSs,7.71E-05 S cm⁻¹
+UiO-66-COOH-Hf (1),1.43E-4 S·cm⁻¹
+UiO-66-COOH-Hf (1),1.92E-4 S·cm⁻¹
+UiO-66-COOH-Hf (1),2.74E-4 S·cm⁻¹
+UiO-66-COOH-Hf (1),4.36E-4 S·cm⁻¹
+UiO-66-COOH-Hf (1),5.61E-4 S·cm⁻¹
+UiO-66-COOH-Hf (1),8.30E-4 S·cm⁻¹
+UiO-66-COOH-Hf (1),1.69E-3 S·cm⁻¹
+UiO-66-COOH-Hf (1),2.83E-3 S·cm⁻¹
+UiO-66-COOH-Hf (1),1.76E-7 S·cm⁻¹
+UiO-66-COOH-Hf (1),1.49E-6 S·cm⁻¹
+UiO-66-COOH-Hf (1),4.72E-6 S·cm⁻¹
+UiO-66-COOH-Hf (1),1.20E-5 S·cm⁻¹
+UiO-66-COOH-Hf (1),3.15E-5 S·cm⁻¹
+UiO-66-COOH-Hf (1),7.43E-5 S·cm⁻¹
+UiO-66-COOH-Hf (1),1.32E-4 S·cm⁻¹
+Zn-HHTP NSs,1.21E-05 S cm⁻¹
+UiO-66-(COOH)2-Hf,2.04E-6 S·cm⁻¹
+UiO-66-(COOH)2-Hf,4.58E-6 S·cm⁻¹
+UiO-66-(COOH)2-Hf,6.07E-6 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.86E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.88E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,3.04E-6 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.37E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.50E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,3.04E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,3.25E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,5.07E-6 S·cm⁻¹
+UiO-66-(COOH)2-Hf,2.36E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,3.39E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,6.38E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,4.43E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.31E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,4.00E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,6.98E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.07E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,6.12E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,3.09E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,5.98E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.04E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.89E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,8.91E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,6.89E-5 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.06E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.53E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,2.65E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.61E-3 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.29E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.51E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,3.36E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,4.19E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,2.56E-3 S·cm⁻¹
+UiO-66-(COOH)2-Hf,3.79E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.91E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,5.44E-4 S·cm⁻¹
+UiO-66-(COOH)2-Hf,1.24E-3 S·cm⁻¹
+UiO-66-(COOH)2-Hf,4.35E-3 S·cm⁻¹
+Cu-HHTC,3.02e-3 S/cm
+Cu-HHTC,1.97e-3 S/cm
+Cu-HHTC,3.32e-4 S/cm
+Co-metalated Cu-HHTC,3.57e-3 S/cm
+Cu-EP,1.0e-3 S/cm
+Ni₃(HHTP)₂,1.2×10⁻³ S/cm
+Ni-HATC,3 S/cm
+Ni-HATC,20 S/cm
+Cu-HATC,0.28 S/cm
+Gd-NO2 MOF,0.083 S/cm
+Gd-NO2 MOF,0.00046 S/cm
+MOF-1,4.48e-3 S/cm
+Zn-PDA,0.42 S·cm⁻¹
+PAMPS@MIL-101-SO3H,0.143 S·cm⁻¹
+In-ABTC·H₂O,0.0088 S·cm⁻¹
+Mn-ABTC-DMA,0.00231 S·cm⁻¹
+Mn(H₂O)₆@Mn-ABTC·H₂O,0.0115 S·cm⁻¹
+MIL-68-In,2.37e-4 S·cm⁻¹
+MIL-68-In-NH₂,1.70e-3 S·cm⁻¹
+MIL-68-In-OH,1.72e-3 S·cm⁻¹
+ZIF-7,25.9 mS cm⁻¹
+Ni₃(HITP)₂,5000 S m⁻¹
+Cu-OHDDQP,5.1e-3 S cm⁻¹
+Cu-CAT,20 S/m
+Cu-HHTP,2.0e-3 S/cm
+Cu₅BHT,275 S cm⁻¹
+Cu₅BHT,113 S cm⁻¹
+CuPc-O-Ni,4.6 S m⁻¹
+CuPc-O-Ni,4.0 S m⁻¹
+CuPc-O-Cu,9.3 S m⁻¹
+CuPc-O-Cu,8.7 S m⁻¹
+CuPc-O-Zn,2.9 S m⁻¹
+CuPc-O-Zn,2.3 S m⁻¹
+Cu₅BHT,275 S cm⁻¹
+Cu₅BHT,113 S cm⁻¹
+Ni₃(HITAT)₂,44 mS cm⁻¹
+m-ZnHHTP,0.119 S m⁻¹
+ClHBCOH-Cu,1.51e-2 S cm⁻¹
+FHBCOH-Cu,1.1 × 10^-1 S cm⁻¹
+HBCOH-Cu,1.04e-2 S cm⁻¹
+Cu₃(HHTP)₂,2.1e-1 S cm⁻¹
+CoPz-Cu-NH,1.3e-1 S cm⁻¹
+NiPz-Cu-NH,3.5e-2 S cm⁻¹
+CuPz-Cu-NH,8.4e-2 S cm⁻¹
+CuPz-Cu-NH,0.20 S cm⁻¹
+CuPz-Cu-NH,0.15 S cm⁻¹
+CuPz-Cu-NH,0.13 S cm⁻¹
+CuPz-Cu-NH,0.20 S cm⁻¹
+CuPz-Cu-NH,0.15 S cm⁻¹
+DDA-Cu,9.4 S m⁻¹
+Co₃(C₆N₆H₆)₂,>800 S/m
+Ni₃(C₆N₆H₆)₂,>800 S/m
+Cu₃(C₆N₆H₆)₂,>800 S/m
+CP1,4.52e-4 S m⁻¹
+[Cu3(μ3-OH)(μ3-C4H2N2O2)3(H3O)]·2C2H5OH·4H2O,7.26e-9 S·cm⁻¹
+[Cu3(μ3-OH)(μ3-C4H2N2O2)3(H3O)]·2C2H5OH·4H2O,9.39e-9 S·cm⁻¹
+[Cu3(μ3-OH)(μ3-C4H2N2O2)3(H3O)]·2C2H5OH·4H2O,1.55e-8 S·cm⁻¹
+[Cu3(μ3-OH)(μ3-C4H2N2O2)3(H3O)]·2C2H5OH·4H2O,6.39e-7 S·cm⁻¹
+NH4[Cu3(μ3-OH)(μ3-C4H2N2O2)3]·8H2O,4.23e-6 S·cm⁻¹
+NH4[Cu3(μ3-OH)(μ3-C4H2N2O2)3]·8H2O,5.97e-6 S·cm⁻¹
+NH4[Cu3(μ3-OH)(μ3-C4H2N2O2)3]·8H2O,1.35e-7 S·cm⁻¹
+NH4[Cu3(μ3-OH)(μ3-C4H2N2O2)3]·8H2O,5.3e-7 S·cm⁻¹
+Nd-MOF (2),9.42e-5 S/cm
+Nd-MOF (2),1.41e-4 S/cm
+Nd-MOF (2),1.70e-4 S/cm
+Nd-MOF (2),2.35e-4 S/cm
+Nd-MOF (2),1.57e-3 S/cm
+Nd-MOF (2),3.23e-3 S/cm
+Nd-MOF (2),3.95e-3 S/cm
+Nd-MOF (2),0.67e-2 S/cm
+Pr-MOF (1),9.97e-5 S/cm
+Pr-MOF (1),1.23e-4 S/cm
+Pr-MOF (1),1.46e-4 S/cm
+Pr-MOF (1),1.90e-4 S/cm
+Pr-MOF (1),1.84e-3 S/cm
+Pr-MOF (1),2.71e-3 S/cm
+Pr-MOF (1),4.25e-3 S/cm
+Pr-MOF (1),0.96e-2 S/cm
+Ni₃(HITP)₂,40 S/cm
+Cu₃(HITP)₂,0.2 S/cm
+Ni₃(HIB)₂,800 S/m
+Cu₃(HIB)₂,130 S/m
+Co₃(HHTP)₂,7.58e-3 S/cm
+Bi(HHTP),2.4e-3 S/cm
+Eu-MOF (4),9.39e-5 S/cm
+Eu-MOF (4),1.50e-4 S/cm
+Eu-MOF (4),1.93e-4 S/cm
+Eu-MOF (4),2.17e-4 S/cm
+Eu-MOF (4),2.24e-3 S/cm
+Eu-MOF (4),3.00e-3 S/cm
+Eu-MOF (4),4.39e-3 S/cm
+Eu-MOF (4),1.03e-2 S/cm
+Sm-MOF (3),8.93e-5 S/cm
+Sm-MOF (3),1.30e-4 S/cm
+Sm-MOF (3),1.73e-4 S/cm
+Sm-MOF (3),2.02e-4 S/cm
+Sm-MOF (3),1.82e-3 S/cm
+Sm-MOF (3),2.22e-3 S/cm
+Sm-MOF (3),3.80e-3 S/cm
+Sm-MOF (3),0.85e-2 S/cm
+MOF-5/rGO/PDA,1.50 Ω⁻¹
+MOF-5/rGO/PDA,1.50 Ω⁻¹
+Tb-MOF (6),9.30e-5 S/cm
+Tb-MOF (6),1.08e-4 S/cm
+Tb-MOF (6),1.39e-4 S/cm
+Tb-MOF (6),1.95e-4 S/cm
+Tb-MOF (6),1.05e-4 S/cm
+Tb-MOF (6),1.51e-4 S/cm
+Tb-MOF (6),1.89e-4 S/cm
+Tb-MOF (6),2.27e-4 S/cm
+Tb-MOF (6),1.34e-4 S/cm
+Tb-MOF (6),2.15e-4 S/cm
+Tb-MOF (6),2.85e-4 S/cm
+Tb-MOF (6),3.21e-4 S/cm
+Tb-MOF (6),2.21e-4 S/cm
+Tb-MOF (6),3.45e-4 S/cm
+Tb-MOF (6),4.70e-4 S/cm
+Tb-MOF (6),5.48e-4 S/cm
+Tb-MOF (6),3.43e-4 S/cm
+Tb-MOF (6),5.42e-4 S/cm
+Tb-MOF (6),6.90e-4 S/cm
+Tb-MOF (6),9.76e-4 S/cm
+Tb-MOF (6),5.24e-4 S/cm
+Tb-MOF (6),8.10e-4 S/cm
+Tb-MOF (6),1.11e-3 S/cm
+Tb-MOF (6),1.66e-3 S/cm
+Tb-MOF (6),7.92e-4 S/cm
+Tb-MOF (6),1.63e-3 S/cm
+Tb-MOF (6),2.51e-3 S/cm
+Tb-MOF (6),5.14e-3 S/cm
+Tb-MOF (6),1.85e-3 S/cm
+Tb-MOF (6),3.21e-3 S/cm
+Tb-MOF (6),4.43e-3 S/cm
+Tb-MOF (6),0.93e-2 S/cm
+Cu-TBPQ MOF,4e-2 mS cm⁻¹
+Cu-TOC,0.2 S cm⁻¹
+Cu₃(HHTC)₂,3.02e-3 S/cm
+Ce[(H₃L)(C₂O₄)₀.₅(H₂O)]·0.5H₂O,1.22e-3 S cm⁻¹
+Ce[(H₃L)(C₂O₄)₀.₅(H₂O)]·0.5H₂O,3.53e-7 S cm⁻¹
+Ce[(H₄L)(H₃L)(H₂O)]·2H₂O,6.51e-4 S cm⁻¹
+Ce[(H₄L)(H₃L)(H₂O)]·2H₂O,5.64e-6 S cm⁻¹
+CS-1,1.55e-3 S cm⁻¹
+CS-2,7.99e-4 S cm⁻¹
+Ni-HATP,40 S cm⁻¹
+Ni-HATP,>50 S cm⁻¹
+Ni-HHTP,3.0e-5 S cm⁻¹
+Cu-HAB,0.1 S cm⁻¹
+Ni-HAB,0.70 S cm⁻¹
+HAHATN(Co),8.0×10⁻⁴ S cm⁻¹
+HAHATN(Cu),2.0 S cm⁻¹
+HAHATN(Ni),2.0 S cm⁻¹
+Co-HATP,8.0×10⁻⁴ S cm⁻¹
+Ni₃(HITP)₂,>5000 S/m
+Cu-TCA,2 S cm⁻¹
+Fe-MOF/Phe,1.33 mS/cm
+Ni-HITP,40 S cm⁻¹
+Co-HATP,8.0e-4 S cm⁻¹
+Cu-HTB,2.3 S cm⁻¹
+Zn-TCA,2.8 S cm⁻¹
+Cu-TCA,2.0 S cm⁻¹
+AuNPs-DNA origami,2.4 kΩ
+AuNPs-DNA origami,7.0×10⁻⁵ Ω·m
+AuNPs-DNA origami,3.6×10⁻⁴ Ω·m
+AL/ZIF8-0,3.79e-8 S/m
+P-N-C@Mo2C,~10² S cm⁻¹
+Ni₃(HITP)₂,8.2 S m⁻¹
+Ni₃(HITP)₂,11.75 S m⁻¹
+MIL-68-NH₂,0.00149 μS/cm
+MIL-68-PPy,0.00189 μS/cm
+Cu₃(C₆S₆),2500 S/cm
+NiDT,160 S cm⁻¹
+NiDT,0.0022 S cm⁻¹
+NiBHT,90 S cm⁻¹
+NiBHT,0.012 S cm⁻¹
+CuBHT,2500 S cm⁻¹
+CuBHT,0.25 K
+VO-HHTP,4.15e-7 S/cm
+VO-HHTP,4.18e-7 S/cm
+VO-HHTP,5.81e-7 S/cm
+VO-HHTP,5.84e-7 S/cm
+VO-HHTP,1.22e-6 S/cm
+VO-HHTP,1.19e-6 S/cm
+VO-HHTP,2.18e-6 S/cm
+VO-HHTP,2.39e-6 S/cm
+VO-HHTP,4.45e-6 S/cm
+VO-HHTP,4.31e-6 S/cm
+VO-HHTP,6.48e-6 S/cm
+VO-HHTP,6.55e-6 S/cm
+VO-HHTP,8.86e-6 S/cm
+VO-HHTP,9.00e-6 S/cm
+Fe-ZIF-L,0.04 S/m
+Fe-ZIF-L,0.92 S/m
+Fe-ZIF-L,1.59 S/m
+UiO-66-Br₂-Hf,3.11e-3 S/cm
+UiO-66-Br₂-Hf,1.81e-4 S/cm
+UiO-66-Br₂-Hf,5.67e-4 S/cm
+UiO-66-Br₂-Hf,6.25e-5 S/cm
+UiO-66-Br₂-Hf,5.17e-4 S/cm
+UiO-66-Br₂-Hf,8.99e-6 S/cm
+UiO-66-Br₂-Hf,4.16e-4 S/cm
+UiO-66-Br₂-Hf,6.66e-6 S/cm
+UiO-66-Br₂-Hf,1.49e-4 S/cm
+UiO-66-Br₂-Hf,4.88e-6 S/cm
+HKUST-1,1.08e-8 S cm⁻¹
+HKUST-1,1.5e-5 S cm⁻¹
+HKUST-1,1.04e-8 S cm⁻¹
+HKUST-1,6.9e-4 S cm⁻¹
+HKUST-1,1.35e-4 S cm⁻¹
+HKUST-1,2.27e-7 S cm⁻¹
+NENU-3,4.76e-5 S cm⁻¹
+NENU-3,2.9e-5 S cm⁻¹
+CuCpz,2.45e-3 S cm⁻¹
+CuCpz,1.26e-3 S cm⁻¹
+CuCpz,1.80e-2 S cm⁻¹
+NaCu₃(mtz)₄,1.33e-2 S cm⁻¹
+Li₂-Mn-DOBDC,1.0E-7 S cm⁻¹
+Vinyl-ZIF-8,6.52E-4 S cm⁻¹
+Cu₃(THT)₂,1.22e-5 S m⁻¹
+Cu₃(HITP)₂,2.095e-6 S m⁻¹
+Cu₃(HHTP)₂,1007.5 S cm⁻¹
+Cu₃(HHTP)₂,650.1 S cm⁻¹
+[{Cu3(L)2(H2O)4}{Cu(dmf)4(SiW12O40)}·9H2O]n,5.94e-4 S cm⁻¹
+[H{Cu(Hbpdc)(H2O)2}2(PMo12O40)·nH2O]n,1.25e-3 S cm⁻¹
+[H{Cu(Hbpdc)(H2O)2}2(PW12O40)·nH2O]n,1.56e-3 S cm⁻¹
+[{Cu4(dpdo)12}{H(H2O)27(CH3CN)12}(PW12O40)3]n,1.25e-4 S cm⁻¹
+Co/C@TNF,25.16 S/cm
+Ni3(HITP)2,58.8 S cm⁻¹
+Ni3(HITP)2,0.195 S cm⁻¹
+Pt(HITP)2,0.327 S cm⁻¹
+Pd(HITP)2,0.261 S cm⁻¹
+Cu3(HHTP)2,2.28e-3 S cm⁻¹
+Cu3(HHTP)2,3.8e-3 S cm⁻¹
+Ni3(PTC),9 S cm⁻¹
+complex 1,1.04e-5 S m⁻¹
+Cu-HHTP (0D),7.34e-1 S cm⁻¹
+Cu-HHTP (1D),3.00e-2 S cm⁻¹
+Cu-HHTP (2D),2.70e-2 S cm⁻¹
+Sm-MOF,0.020-0.100 S/m
+Ce-MOF,0.020-0.100 S/m
+Eu-MOF,0.020-0.100 S/m
+Cu-DBC,3.5e-4 S m⁻¹
+Cu-HHTP,1.7e-3 S m⁻¹
+Ni3(HIB)2,1 S cm⁻¹
+Ni3(HIB)2,1 S cm⁻¹
+Co3(HIB)2,0.2 S cm⁻¹
+Co3(HIB)2,5 S cm⁻¹
+Cu3(HIB)2,0.001 S cm⁻¹
+Cu3(HIB)2,0.001 S cm⁻¹
+Zn3(HIB)2,0.00086 S cm⁻¹
+Ni3(HATI_C1)2,0.011 S cm⁻¹
+CuHT,0.0043 S/cm
+SCNT-CuHT,0.0354 S/cm
+DCNT-CuHT,0.5110 S/cm
+MCNT-CuHT,0.7206 S/cm
+Cu3(HTB)2,2000 S cm⁻¹
+Cu3(HTB)2,1580 S cm⁻¹
+Cu3(HTB)2,3 S cm⁻¹
+Ag3(HTB)2,363 S cm⁻¹
+Au3(HTB)2,0.000112 S cm⁻¹
+NiTAA-MOF,increased by >8 orders of magnitude after I2 doping S cm⁻¹
+Ni3(HHTT)2,30 S cm⁻¹
+Cu3(HHTT)2,80 S cm⁻¹
+HCNT-CuHT,0.3320 S/cm
+Cu3(HTB)2,2000 S cm⁻¹
+Cu3(HTB)2,1580 S cm⁻¹
+Cu3(HTB)2,3 S cm⁻¹
+CuTTPD,10^-3.30 S cm⁻¹
+Ni₃(HITP)₂,0.7 S cm⁻¹
+Ni₃(HITP)₂,6 S cm⁻¹
+Ni₃(HITP)₂,0.03 S cm⁻¹
+Ni₃(HITP)₂,100 S cm⁻¹
+Ni₃(HITP)₂,0.42 S cm⁻¹
+Ni₃(HITP)₂,5.4 S cm⁻¹
+Ni₃(HITP)₂,13.5 S cm⁻¹
+Ga9HHTP4,0.49 mS cm⁻¹
+Ga9HHTP4,0.15 mS cm⁻¹
+Ni6HHTT3,1.0E-5 S cm⁻¹
+Cu-HHTP,~10 S cm⁻¹
+Ni-HITP,0.6 S cm⁻¹
+ZIF-67,13608 S m⁻¹
+Cu-HHTP,~10 S cm⁻¹
+Ni-HITP,0.6 S cm⁻¹
+Cu-TCPP,0.007 S cm⁻¹
+Cu-TAPT,23 mS m⁻¹
+Cu(SPh-OH)n,0.2 S m⁻¹
+[Mg₂(H₂O)(HPO₃)(C₂O₄)₂](C₆N₂H₁₆)₀.₅·(C₂NH₈)·H₂O (1),6.45e-7 S cm⁻¹
+[Mg₂(H₂O)(HPO₃)(C₂O₄)₂](C₆N₂H₁₆)₀.₅·(C₂NH₈)·H₂O (1),2.20e-6 S cm⁻¹
+[Mg₂(H₂O)(HPO₃)(C₂O₄)₂](C₆N₂H₁₆)₀.₅·(C₂NH₈)·H₂O (1),3.86e-6 S cm⁻¹
+[Mg₂(H₂O)(HPO₃)(C₂O₄)₂](C₆N₂H₁₆)₀.₅·(C₂NH₈)·H₂O (1),7.86e-6 S cm⁻¹
+[Mg₂(H₂O)(HPO₃)(C₂O₄)₂](C₆N₂H₁₆)₀.₅·(C₂NH₈)·H₂O (1),7.02e-5 S cm⁻¹
+[Mg₂(H₂O)(HPO₃)(C₂O₄)₂](C₆N₂H₁₆)₀.₅·(C₂NH₈)·H₂O (1),4.63e-3 S cm⁻¹
+[Mg₂(H₂O)(HPO₃)(C₂O₄)₂](C₆N₂H₁₆)₀.₅·(C₂NH₈)·H₂O (1),1.15e-2 S cm⁻¹
+Fe-HHTP,5.40e-4 S/m
+Cu₂(OHPTP),0.10 S cm⁻¹
+Ni-TABQ-2,3.0e-4 S cm⁻¹
+Ni-TABQ-1,1.6e-2 S cm⁻¹
+Cu-BHT,103 S/cm
+Cu-BHT,1580 S/cm
+Cu(DPNDI)2,1.2e-5 S/cm
+Ni-HAB,1.050 S/cm
+Ni3(HAHATN)2,2 S/cm
+Ni3(HAHATN)2,2 S/cm²
+Cu-HBC,3.31 S/m
+Cu-HBC,3.31 S/m
+Ni(HIB)2,800 S/m
+Fe(DSBDC),3.9e-6 S/cm
+Mn2(DSBDC),2.5e-12 S/cm
+Cu-HHB,7.3e-8 S/cm
+ZIF-8,2.41E-7 S cm⁻¹
+ChCl:urea@ZIF-8,1.21E-2 S cm⁻¹
+ChCl:urea@ZIF-8,4.54E-3 S cm⁻¹
+ChCl:Im@ZIF-8,8.65E-4 S cm⁻¹
+ChCl:ZnCl₂@ZIF-8,6.50E-5 S cm⁻¹
+28% Im-in-MOF-217,1.10E-3 S cm⁻¹
+Cu₃(HHTP)₂,240 S m⁻¹
+Cu₃(HHTP)₂,300 S m⁻¹
+Cu₃(HHTP)₂,107.8 S m⁻¹
+Cu₃(HHTP)₂,113.5 S m⁻¹
+Zn-PDA,0.42 S·cm⁻¹
+Cu-HHTC,3.02e-3 S/cm
+Cu2(HHTN)2,9.55e-10 S/cm
+Cu3(HHTP)2,0.002 S/cm
+Cu(HHTQ),5e-1 S/m
+Ni3(HITP)2,2 S/cm
+Fe(TA)2,2.7e-6 S/cm
+Cu-TATHB,91.0 S/cm
+Cu-TATHB,4.2e-8 S/cm
+Cu-THQ,5.4e-8 S/cm
+Ni-MOF,0.0017 mS cm⁻¹
+Fe(DSBDC),3.9e-6 S/cm
+Mn2(DSBDC),2.5e-12 S/cm
+Cu-HHB,7.3e-8 S/cm
+Cu-HHTC,3.02e-3 S/cm
+Cu2(HHTN)2,9.55e-10 S/cm
+Cu3(HHTP)2,0.002 S/cm
+Cu(HHTQ),5e-1 S/m
+Ni3(HITP)2,2 S/cm
+Fe-THQ,3.3 mS/cm
+Co-THT,3.3 mS/cm
+(NH₄)₃[Zr(H₂/₃PO₄)₃],1.45E-3 S cm⁻¹
+Co-TPHS,1.4 S/m
+Cd3(TTFTB)3,4.39e-8 S/cm
+Cu3(C6O6)2,1.2e-6 S/cm
+2D-vc-MOF(Cu),2.25e-5 S/m
+iron(III) gallate,1.5e-4 S cm⁻¹
+iron(III) gallate,2.4e-4 S cm⁻¹
+iron(III) gallate,4.5e-5 S cm⁻¹
+iron(III) gallate,9.9e-6 S cm⁻¹
+iron(III) gallate,1.0e-5 S cm⁻¹
+iron(III) gallate,1e-8 S cm⁻¹
+iron(III) gallate,4.8e-3 S cm⁻¹
+iron(III) gallate,9.8e-3 S cm⁻¹
+Ni3HBC,1.98e-4 S cm⁻¹
+Na3(H3O)2[(HPW6O21)(O2CC6H4NH2)3]·7H2O,1.36e-3 S cm⁻¹
+Na3(H3O)2[(HPW6O21)(O2CC6H4NH2)3]·7H2O,3.18e-3 S cm⁻¹
+Na3(H3O)2[(HPW6O21)(O2CC6H4NH2)3]·7H2O,3.04e-3 S cm⁻¹
+Na3(H3O)2[(HPW6O21)(O2CC6H4NH2)3]·7H2O,1.57e-2 S cm⁻¹
+K2(H3O)4[(AsW6O21)(O2CC6H4NH2)3]·4H2O,5.63e-4 S cm⁻¹
+K2(H3O)4[(AsW6O21)(O2CC6H4NH2)3]·4H2O,8.71e-3 S cm⁻¹
+K2(H3O)4[(AsW6O21)(O2CC6H4NH2)3]·4H2O,5.38e-3 S cm⁻¹
+K2(H3O)4[(AsW6O21)(O2CC6H4NH2)3]·4H2O,2.63e-2 S cm⁻¹
+[(H2N(CH3)2]3Na2(H3O)[(SbW6O21)(O2CC6H4NH2)3]·7H2O,4.08e-4 S cm⁻¹
+[(H2N(CH3)2]3Na2(H3O)[(SbW6O21)(O2CC6H4NH2)3]·7H2O,1.08e-3 S cm⁻¹
+[(H2N(CH3)2]3Na2(H3O)[(SbW6O21)(O2CC6H4NH2)3]·7H2O,7.42e-3 S cm⁻¹
+[(H2N(CH3)2]3Na2(H3O)[(SbW6O21)(O2CC6H4NH2)3]·7H2O,5.79e-2 S cm⁻¹
+CoSe/NCC,1.16e-3 S/cm
+Cu-HHTP,0.2 S cm⁻¹
+Zn₃(HOTP)₂,2.05e-5 S cm⁻¹
+Zn₃(HOTP)₂,5.4e-5 S cm⁻¹
+Zn₃(HOTP)₂,3.36e-5 S cm⁻¹
+Zn₃(HOTP)₂,7.78e-5 S cm⁻¹
+Zn₃(HOTP)₂,1.04e-4 S cm⁻¹
+Cu-HHTP,6.1e-3 S m⁻¹
+Ni-HHTP,8.3e-3 S m⁻¹
+Cu-HHTP,1.63 mS m⁻¹
+Cu[Cu(pdt)2],6×10^-4 S·cm^-1
+Fe2(DOBDC),3.2×10^-7 S·cm^-1
+Fe2(DOBDC),4.8×10^-8 S·cm^-1
+Fe2(DSBDC),3.9×10^-6 S·cm^-1
+Fe2(DSBDC),5.8×10^-7 S·cm^-1
+Mn2(DOBDC),3.9×10^-13 S·cm^-1
+Mn2(DOBDC),3.0×10^-13 S·cm^-1
+Mn2(DSBDC),2.5×10^-12 S·cm^-1
+Mn2(DSBDC),1.2×10^-12 S·cm^-1
+Fe(tri)2(BF4)x,10^5 enhancement factor
+Tm4(INA)3(GA)3,2e-6 S·cm⁻¹
+Lu4(INA)3(GA)3,1e-6 S·cm⁻¹
+Gd4(INA)3(GA)3,5e-7 S·cm⁻¹
+Ni3(HITP)2,40 S·cm⁻¹
+Ni3(HITP)2,2 S·cm⁻¹
+Ni3(HITP)2,58.8 S·cm⁻¹
+Cu-BHT,2500 S·cm⁻¹
+Cu3(HHTP)2,1e-4 S·cm⁻¹
+1,1.2 × 10^-4 S cm^-1
+1a,1.2 × 10^-4 S cm^-1
+Cu-CAT,20 S/m
+Cu3(BTC)2@TCNQ,0.07 S·cm⁻¹
+Cu-TAC,3.2×10⁻⁵ S·cm⁻¹
+Cu3(HITP)2,0.2 S·cm⁻¹
+Cu-BHT,2500 S·cm⁻¹
+Cu-TCHT,4.3e-7 S cm⁻¹
+Cu-TCHT,1e-6 S cm⁻¹
+Cu-TCHT,1e-6 S cm⁻¹
+Cu-TCHT,1e-7 S cm⁻¹
+Au₂BHT₂,9.15e-5 S·cm⁻¹
+Cu₃(HHB)₂,7.3e-8 S·cm⁻¹
+LaHHTP,0.02 S·cm⁻¹
+LaHHTP,9e-4 S·cm⁻¹
+NdHHTP,8e-4 S·cm⁻¹
+HoHHTP,8x10-4 S·cm⁻¹
+YbHHTP,0.01 S·cm⁻¹
+Cu(HHTQ)₂,1e-3 S·cm⁻¹
+Cu(HHTQ)₂,2.74e-5 S·cm⁻¹
+Ni(HHTQ)₂,2.27e-5 S·cm⁻¹
+Au₂BHT₂,9.15e-5 S·cm⁻¹
+LaHHTP,0.02 S·cm⁻¹
+LaHHTP,9e-4 S·cm⁻¹
+NdHHTP,8e-4 S·cm⁻¹
+HoHHTP,8x10-4 S·cm⁻¹
+YbHHTP,0.01 S·cm⁻¹
+La(HTTFTB)₄,1.91×10⁻⁶ S·cm⁻¹
+La(TTFTB)₃,1.05×10⁻⁹ S·cm⁻¹
+Yb₂(TTFTB)₅,9×10⁻⁷ S·cm⁻¹
+Lu₃(TTFTB),3×10⁻⁷ S·cm⁻¹
+NiPc-NiO₄,4.8e-5 S·cm⁻¹
+NiPc-NiO₄,7.22e-4 S·cm⁻¹
+2D-vc-MOF(Cu),2.25e-5 S·cm⁻¹
+(nBu₄N)₂Fe(DHBQ)₃,1.07e-3 S·cm⁻¹
+{[Cu(6-Hmna)(6-mna)]·NH₄}ₙ,10.96 S·cm⁻¹
+Ni-BHT,0.15 S cm⁻¹
+Ni-BHT,2.8 S cm⁻¹
+Ni-BHT,160 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Ag-BHT,250 S cm⁻¹
+Ni3HIB2,8 S cm⁻¹
+Ni3HIB2,0.7 S cm⁻¹
+Cu3HIB2,13 S cm⁻¹
+Cu3HIB2,0.11 S cm⁻¹
+Co3HIB2,1.57 S cm⁻¹
+Pb3HTB,0.000002 S cm⁻¹
+Fe(ox)·2H2O,1.3e-3 S/cm
+Fe(ox)·2H2O,≤5.4e-9 S/cm
+Fe(ox)·2H2O,1.5e-3 S/cm
+LaHHTP,0.9e-4 S cm⁻¹
+HoHHTP,0.05 S cm⁻¹
+MOF-808,7.58e-3 S/cm
+Im@MOF-808,3.45e-2 S/cm
+HKUST-1,1.04e-8 S/cm
+HKUST-1,8.99e-4 S/cm
+NH4Br@HKUST-1,1.42 S/cm
+Cu₃(BETC)₂(H₂O)₃·4[SiW₁₁MoVO₄₀](C₄H₁₂N)·30H₂O,6.37e-3 S/cm
+{Co₂Cl(BETC)₄/₃}·(Me₂NH₂)₂·4/3H₂O}ₙ,1.19e-3 S/cm
+{Mn₂Cl₂(BETC)₄/₃}·(Me₂NH₂)₂·4/3H₂O}ₙ,2.60e-4 S/cm
+[Cd₂(BETC)₂(H₂O)₂]ₙ·n(H₂bmib)·6n(H₂O),5.4e-5 S/cm
+Ni₃(HITP)₂,5000 S/m
+Cu-HHTP,20 S/m
+PPy⊂[Cd(NDC)₀.₅(PCA)],1e-3 S cm⁻¹
+[Zn₃(DL-lac)₂(pybz)₂],3.4e-3 S cm⁻¹
+UiO-66,7.54e-6 S cm⁻¹
+UiO-66,2.5e-5 S cm⁻¹
+UiO-66-SO₃H,3.4e-3 S cm⁻¹
+UiO-66-SO₃H,1.93e-3 S cm⁻¹
+UiO-66-SO₃H,2.40e-3 S cm⁻¹
+UiO-66-SO₃H,5.62e-3 S cm⁻¹
+UiO-66-SO₃H,3.46e-3 S cm⁻¹
+UiO-66-2COOH,1.0e-3 S cm⁻¹
+UiO-66-NH₂,1.40e-5 S cm⁻¹
+UiO-66-NH₂,3.0e-6 S cm⁻¹
+UiO-66-Br,2.23e-7 S cm⁻¹
+UiO-66-(SH)₂,4.3e-6 S cm⁻¹
+UiO-66-(SO₃H)₂,8.4e-2 S cm⁻¹
+UiO-66-(SO₃H)₂,1.4e-2 S cm⁻¹
+PSM1,1.64e-1 S cm⁻¹
+PSM2,4.66e-3 S cm⁻¹
+Zr-bpdc-4SO2Me4F,1.75e-4 S cm⁻¹
+MOF-808,7.58e-3 S cm⁻¹
+MOF-808,3.14e-3 S cm⁻¹
+VNU-17,6.65e-6 S cm⁻¹
+MIL-101,0.01 S cm⁻¹
+MIL-101,3×10⁻³ S cm⁻¹
+MIL-101,8×10⁻² S cm⁻¹
+H₂SO₄@MIL-101,0.01 S cm⁻¹
+H₃PO₄@MIL-101,3×10⁻³ S cm⁻¹
+ZIF-8,10⁻⁷ S cm⁻¹
+MIL-53,10⁻⁵ S cm⁻¹
+Cu[Cu(pdt)₂],6×10⁻⁴ S/cm
+Cu[Cu(pdt)2],6e-4 S cm⁻¹
+Cu-CAT-1,0.2 S cm⁻¹
+Cu-CAT-1,1e-4 S cm⁻¹
+Ni₃(BHT)₂,160 S cm⁻¹
+Ni₃(BHT)₂,2.8 S cm⁻¹
+Cu₃(BHT)₂,1580 S cm⁻¹
+Cu₃(BHT)₂,280 S cm⁻¹
+Pd₃(BHT)₂,2.8e-2 S cm⁻¹
+Pt₃(HTTP)₂,1e-4 S cm⁻¹
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,1.90E-6 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,4.56E-6 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,1.21E-5 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,3.25E-5 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,1.03E-4 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,1.72E-4 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,2.93E-4 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,6.77E-4 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,9.32E-4 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,1.40E-3 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,2.49E-3 S/cm
+(Me₂NH₂)[Ba(L²)(H₂O)]·3H₂O,4.47E-3 S/cm
+1,1.28e-9 S cm⁻¹
+1,7.64e-7 S cm⁻¹
+2,1.27e-9 S cm⁻¹
+2,1.24e-6 S cm⁻¹
+3,3.17e-10 S cm⁻¹
+3,3.59e-6 S cm⁻¹
+3,1.37e-5 S cm⁻¹
+[Cu(PPA)I] (2),4.72E-10 S cm⁻¹
+[Cu(PPA)I] (2),9.90E-05 S cm⁻¹
+[Cu(PPA)I] (2),1.64E-04 S cm⁻¹
+[(Me₂NH₂)₃(SO₄)]₂[Zn₂(ox)₃],1.0e-4 S·cm⁻¹
+[(Me₂NH₂)₃(SO₄)]₂[Zn₂(ox)₃],4.2e-2 S·cm⁻¹
+"Al(μ₂-OH)(1,4-ndc)",1.0e-8 S·cm⁻¹
+"Al(μ₂-OH)(1,4-bdc)",1.0e-10 S·cm⁻¹
+Cu(p-IPhHIDC),1.51e-3 S·cm⁻¹
+[Fe(C₂O₄)(H₂O)₂],1.3e-3 S·cm⁻¹
+MOF-74(Mg)-Urea-d₄,2.64e-2 S·cm⁻¹
+PCMOF-10,3.55e-2 S·cm⁻¹
+Cu-TMA/SPEEK,4.5e-2 S·cm⁻¹
+DNA@ZIF-8,1.7e-1 S·cm⁻¹
+PSS@ZIF-8,2.59e-1 S·cm⁻¹
+Ni-BDC/PAN@imidazole,6.04e-5 S·cm⁻¹
+H₃PO₄@Ni-BDC-PAN,1.05e-2 S·cm⁻¹
+Cu-TCPP,3.2e-8 S·cm⁻¹
+Cu-TCPP,3.9e-3 S·cm⁻¹
+Cu-TCPP,3.2e-8 S·cm⁻¹
+Cu-TCPP,3.9e-3 S·cm⁻¹
+ZCCH,8.2e-2 S·cm⁻¹
+Zn-pzdc-H3O+,2.42e-3 S cm-1
+Zn-pzdc-H3O+,1.39e-3 S cm-1
+Zn-pzdc-H3O+,1.56e-7 S cm-1
+Mn-pzdc-H3O+,2.03e-3 S cm-1
+Mn-pzdc-H3O+,1.59e-3 S cm-1
+Mn-pzdc-H3O+,2.33e-7 S cm-1
+Cu-Hpzdc-H2O,1.68e-3 S cm-1
+Cu-Hpzdc-H2O,6.35e-4 S cm-1
+Cu-Hpzdc-H2O,1.26e-7 S cm-1
+Cu[Cu(pdt)2],6e-4 S·cm⁻¹
+Cu3(HITP)2,40 S·cm⁻¹
+Ni-CHNDI,1e-9 cm²·s⁻¹
+Mg2(dobdc),1.2e-5 S·cm⁻¹
+Mg2(dobdc),3.1e-4 S·cm⁻¹
+MOF-MXn,2.4e-5 S·cm⁻¹
+MOF-MXn,1.1e-4 S·cm⁻¹
+Fe₂(BDP)₃,4 orders of magnitude (unit not reported)
+Zn₂(NDC)₂(diPyNI),1.0-3.3e-3 S·cm⁻¹
+Cu-NDI,1.2e-3 S·cm⁻¹
+(NBu₄)₂-Fe₂(dhbq)₃,0.165 S·cm⁻¹
+(NBu₄)₂-Fe₂(dhbq)₃,0.00625 S·cm⁻¹
+V-dhbq,0.45 S·cm⁻¹
+Co-HAB,1.57 S·cm⁻¹
+"[Cu2(Htzehp)2(4,4'-bipy)]·3H2O",1.43e-3 S·cm⁻¹
+(NH4)2(adp)·[Zn2(ox)3]·3H2O,1e-2 S·cm⁻¹
+UiO-66,6.93e-3 S·cm⁻¹
+Ni₃(HITP)₂,5000 S·m⁻¹
+ZIF8,305 S·m⁻¹
+ZIF67,473 S·m⁻¹
+Cu₃(HHTP)₂,0.02 S·cm⁻¹
+Cu₃(HHTP)₂,0.29 S·cm⁻¹
+Cu₃(HHTP)₂,0.11 S·cm⁻¹
+Cu₃(HITP)₂,0.2 S·cm⁻¹
+Cu₃(HITP)₂,0.087 S·cm⁻¹
+Ni₃(HITP)₂,40 S·cm⁻¹
+Ni₃(HITP)₂,40 S·cm⁻¹
+Ni₃(HITP)₂,22.83 S·cm⁻¹
+Ag₃BHT₂,363 S·cm⁻¹
+Cu₃(HHTP)₂,0.02 S·cm⁻¹
+Cu₃(HHTP)₂,0.29 S·cm⁻¹
+Cu₃(HHTP)₂,0.11 S·cm⁻¹
+Cu₃(HITP)₂,0.2 S·cm⁻¹
+Ni₃(HITP)₂,40 S·cm⁻¹
+Ni₃(HITP)₂,40 S·cm⁻¹
+Ni₃(HITP)₂,22.83 S·cm⁻¹
+Ag₃BHT₂,363 S·cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,8×10⁻³ S cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,6×10⁻⁶ S cm⁻¹
+K₂(adp)[Zn₂(ox)₃]·3H₂O,1.2×10⁻⁴ S cm⁻¹
+Cu3(HHTP)2,0.002 S cm⁻¹
+Cu3(HITP)2,0.002-2 S cm⁻¹
+Fe2(BDP)3,9.6 × 10-³ S cm⁻¹
+Fe2(BDP)3,0.025 S cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,8×10⁻³ S cm⁻¹
+(NH₄)₂(adp)[Zn₂(ox)₃]·3H₂O,6×10⁻⁶ S cm⁻¹
+K₂(adp)[Zn₂(ox)₃]·3H₂O,1.2×10⁻⁴ S cm⁻¹
+MIL-53(Al)-H,2.3×10⁻⁸ S cm⁻¹
+MIL-53(Al)-NH₂,2.3×10⁻⁹ S cm⁻¹
+MIL-53(Al)-OH,4.2×10⁻⁷ S cm⁻¹
+MIL-53(Al)-COOH,2.0×10⁻⁶ S cm⁻¹
+Fe(ox)·2H₂O (Humboldtine),1.3×10⁻³ S cm⁻¹
+Fe(ox)·2H₂O (Humboldtine),<10⁻¹⁰ S cm⁻¹
+CoPc-Cu-NH,2.73e-3 to 1.04e-1 S cm⁻¹
+(NH4)2(adp)[Zn2(ox)3]·3H2O,8×10^-3 S cm⁻¹
+(NH4)2(adp)[Zn2(ox)3]·3H2O,6×10^-6 S cm⁻¹
+K2(adp)[Zn2(ox)3]·3H2O,1.2×10^-4 S cm⁻¹
+K2(adp)[Zn2(ox)3]·3H2O,~10^-12 S cm⁻¹
+"{NR3(CH2COOH)}[MCr(ox)3]·nH2O (R = Me, Et, Bu; M = Mn, Fe)",0.8×10^-4 S cm⁻¹
+"{NR3(CH2COOH)}[MCr(ox)3]·nH2O (R = Me, Et, Bu; M = Mn, Fe)",1×10^-7 S cm⁻¹
+"{NR3(CH2COOH)}[MCr(ox)3]·nH2O (R = Me, Et, Bu; M = Mn, Fe)",2×10^-11 S cm⁻¹
+"{NR3(CH2COOH)}[MCr(ox)3]·nH2O (R = Me, Et, Bu; M = Mn, Fe)",0.8×10^-11 S cm⁻¹
+truxene-Cu MOF,4.95e-4 S cm⁻¹
+truxene-Cu MOF,4.98e-4 S cm⁻¹
+truxene-Cu MOF,5.44e-4 S cm⁻¹
+truxene-Cu MOF,7.05e-4 S cm⁻¹
+truxene-Cu MOF,8.38e-4 S cm⁻¹
+truxene-Cu MOF,1.03e-3 S cm⁻¹
+truxene-Cu MOF,1.31e-3 S cm⁻¹
+truxene-Cu MOF,1.76e-3 S cm⁻¹
+truxene-Cu MOF,2.31e-3 S cm⁻¹
+truxene-Cu MOF,3.54e-3 S cm⁻¹
+truxene-Cu MOF,3.58e-3 S cm⁻¹
+truxene-Cu MOF,1.81e-3 S cm⁻¹
+Ni₃(HITP)₂,50 S cm⁻¹
+Ni₃(HITP)₂,5000 S/m
+Co-HAB-HNs,2.3e-3 S cm⁻¹
+Co-HAB-HNs,2.3e-3 S cm⁻¹
+Cu3(HHTP)2,0.2 S cm⁻¹
+Cu-CAT,20 S m⁻¹
+Ni₃(HITP)₂,40 S cm⁻¹
+Co₃(HITP)₂,1.6 S cm⁻¹
+UiO-66-NH₂,0.270 S/cm
+UiO-66-NH₂,0.115 S/cm
+[Ce(Cbp)3(H2O)3]·8H2O (Ce-II),1.104e-4 S/cm
+[Zn(l-LCl)(Cl)](H2O)2,4.45e-5 S/cm
+[Zn(d-LCl)(Cl)](H2O)2,4.42e-5 S/cm
+Zn₃(IBT)₂(H₂O)₂,6.16×10⁻⁶ S·cm⁻¹
+Zn₃(IBT)₂(H₂O)₂,1.98×10⁻⁵ S·cm⁻¹
+Cu₃(HHTP)₂,20.9 S m⁻¹
+Ni₃(HITP)₂,2 S·cm⁻¹
+Ni₃(HITP)₂,40 S·cm⁻¹
+Cu₃(HITP)₂,0.2 S·cm⁻¹
+Ni₃(HHTP)₂,150 S·cm⁻¹
+Ag-BHT,250 S·cm⁻¹
+[Ni6(HHTP)3(H2O)x]n,0.15 S m⁻¹
+[Ni6(HHTP)3(H2O)x]n,0.15 S m⁻¹
+[Co₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,8.33e-7 S·cm⁻¹
+[Co₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,1.15e-6 S·cm⁻¹
+[Co₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,1.81e-6 S·cm⁻¹
+[Co₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,3.80e-6 S·cm⁻¹
+[Co₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,8.62e-6 S·cm⁻¹
+[Co₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,1.85e-5 S·cm⁻¹
+[Co₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,5.10e-5 S·cm⁻¹
+[Co₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,1.78e-4 S·cm⁻¹
+[Co₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,0.77 eV
+[Zn₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,1.37e-7 S·cm⁻¹
+[Zn₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,1.88e-7 S·cm⁻¹
+[Zn₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,2.95e-7 S·cm⁻¹
+[Zn₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,8.23e-7 S·cm⁻¹
+[Zn₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,2.70e-6 S·cm⁻¹
+[Zn₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,6.20e-6 S·cm⁻¹
+[Zn₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,1.17e-5 S·cm⁻¹
+[Zn₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,1.68e-4 S·cm⁻¹
+[Zn₂(o-CPhH₂IDC)₂(H₂O)₆]·4H₂O,0.73 eV
+[Zn-(H2PO4)2(C2N3H3)2]n,4.6e-3 S cm^-1
+b-PCMOF2,5.0e-4 S cm^-1
+"[Al(μ2-OH)(1,4-ndc)]n",2.2e-5 S cm^-1
+Cu[Cu(PDT)2],6×10^-4 S cm^-1
+Ni3(HITP)2,2 S cm^-1
+Ni3(HITP)2,40 S cm^-1
+Ni-HITP,40 S/cm
+Ni-HITP,2 S/cm
+Cu-HITP,0.1-1 S/cm
+MIL-101,5.52e-5 S cm⁻¹
+MIL-101,8.24e-6 S cm⁻¹
+PMoV@MIL-101-11.2,4.14e-4 S cm⁻¹
+PMoV2@MIL-101-11.2,6.31e-3 S cm⁻¹
+PMoV2@MIL-101-11.2,4.11e-3 S cm⁻¹
+PMoV2@MIL-101-11.2,1.08e-3 S cm⁻¹
+PMoV2@MIL-101-11.2,2.88e-5 S cm⁻¹
+PMoV2@MIL-101-11.2,1.58e-5 S cm⁻¹
+PMoV3@MIL-101-11.2,1.37e-3 S cm⁻¹
+PMoV@MIL-101-44.8,1.2e-4 S cm⁻¹
+Co₃(HITP)₂,1150 S m⁻¹
+CuBHT,1580 S/cm
+Ni-MOF,3e-11 S cm⁻¹
+Bi(HHTP) 4h,1.64e-3 S cm⁻¹
+Bi(HHTP) 8h,1.66e-3 S cm⁻¹
+Bi(HHTP) 12h,2.40e-3 S cm⁻¹
+Bi(HHTP) 20h,1.59e-3 S cm⁻¹
+Mo-HATN-COF,1.5 S cm⁻¹
+CPM-102,1.11e-2 S·cm⁻¹
+CPM-102,8.2e-4 S·cm⁻¹
+2,2.14e-3 S·cm⁻¹
+2,4.86e-7 S·cm⁻¹
+2,0.92e-5 S·cm⁻¹
+2,2.08e-3 S·cm⁻¹
+3,1.43e-3 S·cm⁻¹
+3,1.39e-4 S·cm⁻¹
+3,1.52e-6 S·cm⁻¹
+3,1.13e-5 S·cm⁻¹
+4,1.25e-3 S·cm⁻¹
+4,3.76e-3 S·cm⁻¹
+PCMOF-17,1.25e-3 S·cm⁻¹
+PCMOF-17,1.20e-3 S·cm⁻¹
+PCMOF-17,8.66e-5 S·cm⁻¹
+PCMOF-17,1.17e-3 S·cm⁻¹
+8,1.1e-4 S·cm⁻¹
+8,2.9e-6 S·cm⁻¹
+8,1.2e-4 S·cm⁻¹
+CFA-17,5.6e-4 S·cm⁻¹
+CFA-17,2.0e-5 S·cm⁻¹
+CFA-17,2.1e-3 S·cm⁻¹
+CFA-17,2.1e-5 S·cm⁻¹
+14,5.7e-4 S·cm⁻¹
+15,1.5e-3 S·cm⁻¹
+NNU-6,1.21e-3 S·cm⁻¹
+NNU-6,1.91e-2 S·cm⁻¹
+NNU-6,2.42e-4 S·cm⁻¹
+NNU-6,8.90e-5 S·cm⁻¹
+NNU-7,6.87e-6 S·cm⁻¹
+NOTT-300 (3),1.16e-7 S cm⁻¹
+NOTT-300 (3),2.31e-7 S cm⁻¹
+NOTT-300 (3),5.37e-7 S cm⁻¹
+NOTT-300 (3),2.15e-6 S cm⁻¹
+NOTT-300 (3),3.07e-6 S cm⁻¹
+NOTT-300 (3),4.70e-6 S cm⁻¹
+NOTT-300 (3),8.84e-6 S cm⁻¹
+NOTT-300 (3),9.05e-5 S cm⁻¹
+NOTT-300 (3),1.42e-4 S cm⁻¹
+NOTT-300 (3),2.16e-4 S cm⁻¹
+NOTT-300 (3),3.30e-4 S cm⁻¹
+NOTT-300 (3),4.59e-4 S cm⁻¹
+NOTT-300 (3),6.60e-4 S cm⁻¹
+NOTT-300 (3),9.78e-4 S cm⁻¹
+NOTT-300 (3),1.40e-4 S cm⁻¹
+NOTT-300 (3),2.02e-4 S cm⁻¹
+NOTT-300 (3),3.28e-4 S cm⁻¹
+NOTT-300 (3),4.65e-4 S cm⁻¹
+NOTT-300 (3),6.71e-4 S cm⁻¹
+NOTT-300 (3),8.80e-4 S cm⁻¹
+NOTT-300 (3),1.36e-3 S cm⁻¹
+NOTT-300 (3),4.53e-4 S cm⁻¹
+NOTT-300 (3),6.04e-4 S cm⁻¹
+NOTT-300 (3),7.09e-4 S cm⁻¹
+NOTT-300 (3),9.06e-4 S cm⁻¹
+NOTT-300 (3),1.25e-3 S cm⁻¹
+NOTT-300 (3),1.67e-3 S cm⁻¹
+NOTT-300 (3),2.38e-3 S cm⁻¹
+NOTT-300 (3),1.22e-3 S cm⁻¹
+NOTT-300 (3),1.65e-3 S cm⁻¹
+NOTT-300 (3),2.17e-3 S cm⁻¹
+NOTT-300 (3),2.77e-3 S cm⁻¹
+NOTT-300 (3),3.87e-3 S cm⁻¹
+NOTT-300 (3),5.27e-3 S cm⁻¹
+NOTT-300 (3),7.37e-3 S cm⁻¹
+NOTT-300 (3),1.94e-2 S cm⁻¹
+NOTT-300 (3),2.32e-2 S cm⁻¹
+NOTT-300 (3),2.71e-2 S cm⁻¹
+NOTT-300 (3),3.40e-2 S cm⁻¹
+NOTT-300 (3),4.00e-2 S cm⁻¹
+NOTT-300 (3),4.73e-2 S cm⁻¹
+NOTT-300 (3),5.57e-2 S cm⁻¹
+Co(H2TTFTB)(H2O)4DMF,8.97e-9 S/cm
+Co6(TTFTB)4(H2O),1.66e-7 S/cm
+Mn4(TTFTB)4(H2O)7DMF,3.17e-6 S/cm
+Ni-CAT,2 S/m
+ZY-6,1.77e-3 S/cm
+NENU-530,1.5e-3 S/cm
+C₁₂pda·PW₁₂,2.5e-8 S/cm
+C₁₂pda-SiW₁₂,1.1e-4 S/cm
+Cu₃(HITP)₂,0.2 S/cm
+Ag₅BHT,10 S cm⁻¹
+Ag₃BHT₂,363 S/cm
+Au₃BHT₂,363 S/cm
+Cu[Cu(pdt)2],6e-4 S cm⁻¹
+Cu-DSOA,1.9e-3 S cm⁻¹
+Cu₄(L)₂(OH)₂(DMF)₂,7.4e-4 S cm⁻¹
+[{Cu₂(sba)₂(bpg)₂(H₂O)₃}·5H₂O]ₙ,0.94e-2 S cm⁻¹
+TMOF-2,1.23e-4 S cm⁻¹
+CTGU-20,2.86e-4 S cm⁻¹
+CTGU-21,1.58e-5 S cm⁻¹
+CTGU-22,4.58e-5 S cm⁻¹
+BAM-3,1.4e-5 S cm⁻¹
+Cu₂(F₂AzoBDC)₂(dabco),1.24e-4 S cm⁻¹
+Cu₂(F₂AzoBDC)₂(dabco),7.9e-5 S cm⁻¹
+Cu-BHT,1580 S cm⁻¹
+Fe-MET,0.195 S m⁻¹
+Fe-MET,1.96×10⁻³ S cm⁻¹
+Co₃(C₆N₆H₆)₂,>800 S/m
+Ni₃(C₆N₆H₆)₂,>800 S/m
+Cu₃(C₆N₆H₆)₂,>800 S/m
+Co₃(C₆N₆H₆)₂,>800 S/m
+Ni₃(C₆N₆H₆)₂,>800 S/m
+CuMOF-1D,11.15 S m⁻¹
+sql-CuMOF-2D,1.8 S m⁻¹
+Cu[Cu(pdt)2],6e-4 S cm-1
+Mn2(DSBDC),2.5e-12 S cm-1
+Fe2(DSBDC),3.9e-6 S cm-1
+"Fe(1,2,3-triazolate)2",7.7e-5 S cm-1
+TCNQ@Cu3(BTC)2,0.07 S cm-1
+Mn2(DSBDC),2.5e-12 S cm-1
+Fe2(DSBDC),3.9e-6 S cm-1
+"Fe(1,2,3-triazolate)2",7.7e-5 S cm-1
+TCNQ@Cu3(BTC)2,0.07 S cm-1
+Mn2(TTFTB),8.6e-5 S cm-1
+Co2(TTFTB),1.5e-5 S cm-1
+Zn2(TTFTB),4.0e-6 S cm-1
+Cu[Cu(pdt)2],6e-4 S cm-1
+Ni3(BHT)2,160 S cm-1
+Ni3(BHT)2,0.15 S cm-1
+Cu3(BHT)2,1580 S cm-1
+Ni3(HITP)2,40 S cm-1
+Ni3(HITP)2,2 S cm-1
+Cu3(HITP)2,0.2 S cm-1
+Pt3(HTTP)2,1e-6 S cm-1
+Mn2(DSBDC),2.5e-12 S cm-1
+Mn2(DSBDC),2.5e-12 S cm-1
+Fe2(DSBDC),3.9e-6 S cm-1
+"Fe(1,2,3-triazolate)2",7.7e-5 S cm-1
+TCNQ@Cu3(BTC)2,0.07 S cm-1
+Mn2(TTFTB),8.6e-5 S cm-1
+Co2(TTFTB),1.5e-5 S cm-1
+Zn2(TTFTB),4.0e-6 S cm-1
+Cd2(TTFTB),2.9e-4 S cm-1
+HKUST-1,7e-2 S cm-1
+Ni3(HITP)2,2 S cm-1
+Ni3(HITP)2,40 S cm-1
+Cu3(HITP)2,0.2 S cm-1
+Ni3(HITP)2,2 S cm-1
+R2dtoaCu (R=H),10^-6 - 10^-5 S cm-1
+R2dtoaCu (R=C2H4OH),10^-6 - 10^-5 S cm-1
+R2dtoaCu (R=C3H6OH),10^-6 - 10^-5 S cm-1
+R2dtoaCu (R=C2H5),10^-6 - 10^-5 S cm-1
+(NH4)2(adp)[Zn2(ox)3]·3H2O,8×10^-3 S cm-1
+Zn3(btp)(H2O)2·2H2O,3.5×10^-5 S cm-1
+[Zn(/-Lc)(Cl)](H2O)2,4.45×10^-5 S cm-1
+Fe(OH)(14bdc-(COOH)2),7×10^-6 S cm-1
+[Al(OH)(14ndc)]⊃ImH,2.2×10^-5 S cm-1
+[Al(OH)(14ndc)]⊃histamine,1.7×10^-3 S cm-1
+"[Na3(2,4,6-trihydroxy-1,3,5-benzenetrisulfonate)]⊃0.45(124triH)",5×10^-4 S cm-1
+[Cr3F(H2O)2O(14bdc)3]⊃H2SO4,1×10^-2 S cm-1
+[Zn(HPO4)(H2PO4)2](ImH2)2,2.6×10^-4 S cm-1
+Zn(H2PO4)2(124triH)2,1.2×10^-4 S cm-1
+Mg2(dobdc)·0.35LiOPr·0.25LiBF4·EC·DEC,3.1×10^-4 S cm-1
+Mg(dhbq)·nH2O,1×10^-4 S cm-1
+Mn(dhbq)·nH2O,1×10^-4 S cm-1
+Ni(dhbq)·nH2O,1×10^-4 S cm-1
+Zn(dhbq)·nH2O,1×10^-4 S cm-1
+"[Al(μ2-OH)(1,4-ndc)]n (1)",5.5×10^-8 S cm-1
+"[Al(μ2-OH)(1,4-ndc)]n (1)",2.2×10^-5 S cm-1
+"[Al(μ2-OH)(1,4-bdc)]n (2)",1.0×10^-10 S cm-1
+"[Al(μ2-OH)(1,4-bdc)]n (2)",1.0×10^-7 S cm-1
+1⊃Im,5.5×10^-8 S cm-1
+1⊃Im,2.2×10^-5 S cm-1
+2⊃Im,1.0×10^-10 S cm-1
+2⊃Im,1.0×10^-7 S cm-1
+Cu3(HHTP)2 (1),0.002-2 S/cm
+Cu3(HITP)2 (2),0.002-2 S/cm
+Ni3(HITP)2 (3),0.002-2 S/cm
+Ni3(HITP)2,40 S/cm
+(NH4)2(adp)[Zn2(ox)3]·3H2O,8e-3 S/cm
+(NH4)2(adp)[Zn2(ox)3]·3H2O,6e-6 S/cm
+Ni(6-ThioG)2·2H2O,1.34×10^-4 S/cm
+Pt2(CH3CS2)4I,2 S/cm
+Pt2(CH3CS2)4I,10 S/cm
+Pt2(EtCS2)4I,7×10-3 S/cm
+Pt2(n-BuCS2)4I,17-83 S/cm
+Ni2(CH3CS2)4I,2.5×10^-2 S/cm
+Ni2(EtCS2)4I,1.6×10^-3 S/cm
+Ni2(n-PrCS2)4I,7.6×10^-4 S/cm
+Ni2(n-BuCS2)4I,6.0×10^-4 S/cm
+K4[Pt2(pop)4Br]·3H2O,5×10^-4 - 1×10^-3 S/cm
+K4[Pt2(pop)4Br]·3H2O,5×10^-4 to 1×10^-3 S cm^-1
+K4[Pt2(pop)4I],2.8×10^-4 S cm^-1
+Pt2(CH3CS2)4I,2 S cm^-1
+Pt2(CH3CS2)4I,10 S cm^-1
+Pt2(CH3CS2)4I,0.2 S cm^-1
+Pt2(CH3CS2)4I,13 S cm^-1
+Pt2(EtCS2)4I,7×10-3 S cm^-1
+Pt2(n-PrCS2)4I,0.23 S cm^-1
+Pt2(n-BuCS2)4I,17-83 S cm^-1
+Pt2(n-PenCS2)4I,0.3-1.4 S cm^-1
+Pt2(n-HexCS2)4I,2×10^-3 S cm^-1
+K4[Pt2(pop)4Br]·3H2O,5×10^-4 to 1×10^-3 S cm^-1
+K4[Pt2(pop)4I],2.8×10^-4 S cm^-1
+Pt2(CH3CS2)4I,2 S cm^-1
+Pt2(CH3CS2)4I,10 S cm^-1
+Pt2(CH3CS2)4I,0.2 S cm^-1
+Pt2(CH3CS2)4I,13 S cm^-1
+Pt2(EtCS2)4I,7×10-3 S cm^-1
+Pt2(n-PrCS2)4I,0.23 S cm^-1
+Pt2(n-BuCS2)4I,17-83 S cm^-1
+Pt2(n-PenCS2)4I,0.3-1.4 S cm^-1
+Pt2(n-HexCS2)4I,2×10^-3 S cm^-1
+[Pt(en)2][Pt(en)2Cl2]Cl4,<10^-11 S cm^-1
+[Pt(en)2][Pt(en)2Cl2]Cl4,10^-15 S cm^-1
+[Pt(en)2][Pt(en)2Br2]Br4,10^-10 S cm^-1
+[Pt(en)2][Pt(en)2Br2]Br4,5×10^-13 S cm^-1
+[Pt(en)2][Pt(en)2I2]I4,10^-9 S cm^-1
+[Pt(en)2][Pt(en)2I2]I4,10^-3 S cm^-1
+[Pt(en)2][Pt(en)2I2](BF4)4,1.6×10^-9 S cm^-1
+[Pt(en)2][Pt(en)2Cl2](ClO4)4,2.0×10^-15 S cm^-1
+[Pt(en)2][Pt(en)2Br2](ClO4)4,3.0×10^-11 S cm^-1
+[Pt(en)2][Pt(en)2I2](ClO4)4,1.8×10^-8 S cm^-1
+[Pt(tn)2][Pt(tn)2Br2](ClO4)4,2.0×10^-14 S cm^-1
+[Pt(tn)2][Pt(tn)2I2](ClO4)4,7×10^-7 S cm^-1
+[Rh2(acam)4Cl]n·7nH2O,2×10^-7 S cm^-1
+[Rh2(acam)4Br]n,2×10^-7 S cm^-1
+[Rh2(acam)4I]n,2×10^-7 S cm^-1
+MIL-53(Fe)(COOH)2,10^-4 S cm^-1
+MIL-53(Al)OH,10^-4 S cm^-1
+MIL-53(Al)NH2,10^-4 S cm^-1
+Mn(dhbq)·2H2O,10^-4 S cm^-1
+(NH4)2[Zn2(ox)3]·3H2O,8×10^-3 S cm^-1
+CoPIZA/FTO,3.62 S cm^-1
+ferrous oxalate dihydrate,1.3 mS cm^-1
+ferrous oxalate dihydrate,<10^-10 S cm^-1
+Fe2(DSBDC)(DMF)2·x(DMF),3.9e-6 S/cm
+Fe2(DSBDC)(DMF)2·x(DMF),5.8e-7 S/cm
+Fe2(DSBDC)(DMF)2,5.8e-7 S/cm
+Fe2(DOBDC)(DMF)2·x(DMF),3.2e-7 S/cm
+Fe2(DOBDC)(DMF)2·x(DMF),4.8e-8 S/cm
+Mn2(DSBDC)(DMF)2·x(DMF),2.5e-12 S/cm
+Mn2(DSBDC)(DMF)2·x(DMF),1.2e-12 S/cm
+Mn2(DOBDC)(DMF)2·x(DMF),3.9e-13 S/cm
+Mn2(DOBDC)(DMF)2·x(DMF),3.0e-13 S/cm
+MET-3,0.77 × 10^-4 S/cm
+MET-3,1.0 S/cm
+Cd2(TTFTB),2.86e-4 S/cm
+Cd2(TTFTB),2.51e-4 S/cm
+Cd2(TTFTB),1.08e-4 S/cm
+Cd2(TTFTB),9.82e-5 S/cm
+Cd2(TTFTB),2.36e-7 S/cm
+Cd2(TTFTB),2.07e-6 S/cm
+Cd2(TTFTB),2.29e-6 S/cm
+Cd2(TTFTB),4.08e-6 S/cm
+Cd2(TTFTB),4.39e-6 S/cm
+Cd2(TTFTB),2.70e-6 S/cm
+NU-1000,2e-7 S/cm
+(NH4)2(adp)[Zn2(ox)3]·3H2O,8×10^-3 S cm^-1
+(NH4)2(adp)[Zn2(ox)3]·2H2O,7×10^-5 S cm^-1
+(NH4)2(adp)[Zn2(ox)3],1×10^-12 S cm^-1
+Et-FeFe·2H2O,1×10^-7 S cm^-1
+Et-FeFe·2H2O,3×10^-11 S cm^-1
+Bu-FeFe,1×10^-7 S cm^-1
+Bu-FeFe,1×10^-11 S cm^-1
+MIL-101(Cr),1.1e-3 S/cm
+La(BTB),2.3e-8 S/cm
+1·3H2O,1.2e-4 S/cm
+1·3H2O,2.2e-12 S/cm
+2·3H2O,0.8e-2 S/cm
+2·3H2O,1.4e-12 S/cm
+1,2.2e-12 S/cm
+Cu3HHTP2,7.6e-3 S/cm
+Ni3HHTP2,1.0e-2 S/cm
+MIL-101(Cr),0.05 S/cm
+GNS-MIL-101(Cr)/S,0.10 S/cm
+Mg2(dobdc),1.0e-8 S/cm
+Mg2(dobdc),1.0e-7 S/cm
+Mg2(dobdc),1.6e-6 S/cm
+Mg2(dobdc),1.6e-6 S/cm
+Mg2(dobdc),1.0e-4 S/cm
+Mg2(dobpdc),6.3e-7 S/cm
+Mg2(dobpdc),1.3e-4 S/cm
+Mg2(dobpdc),2.5e-4 S/cm
+UiO-66(Zr)-(CO2H)2,8.5e-4 S·cm-1
+UiO-66(Zr)-(CO2H)2,2.3e-3 S·cm-1
+UiO-66(Zr)-(CO2H)2,7.47e-6 S·cm-1
+[Cd(NDC)0.5(PCA)]·Gx,10^-12 S cm^-1
+[Cd(NDC)0.5(PCA)]·Gx,10^-10 S cm^-1
+[Cd(NDC)0.5(PCA)]·Gx⊃PPy,10^-3 S cm^-1
+[Cd(NDC)0.5(PCA)]·Gx⊃PPy,0.2 eV
+PIL@MIL,36.6 mS/cm
+ZIF-8,3.8e-12 S cm^-1
+NBu4-ZIF-8,6.2e-7 S cm^-1
+NBu4-ZIF-8-OH,2.3e-8 S cm^-1
+Fe(ox)·2H2O,1.3e-3 S cm^-1
+(NH4)2(H2adp)[Zn2(ox)3]·3H2O,0.8e-2 S cm^-1
+K2(H2adp)[Zn2(ox)3]·3H2O,1.2e-4 S cm^-1
+[(Me2NH2)3(SO4)]2[Zn2(ox)3],4.2e-2 S cm^-1
+PCMOF-5,1.3e-3 S cm^-1
+UiO-66(SH)2,2.5e-5 S cm^-1
+MIL-53(Al)-COOH,1e-5 S cm^-1
+MIL-53(Al)-NH2,1e-8 S cm^-1
+MIL-53(Al)-OH,1e-5 S cm^-1
+MIL-53(Al)-H,1e-5 S cm^-1
+[Zn(5-sipH)(bpy)]·DMF·2H2O,3.9e-4 S cm^-1
+[Zn(5-sipH)(bpy)]·DMF·2H2O,8.4e-4 S cm^-1
+[Zn(H2O)(5-sipH)(bpe)0.5]·DMF,3.4e-8 S cm^-1
+[Zn(H2O)(5-sipH)(bpe)0.5]·DMF,5.6e-4 S cm^-1
+[Zn3(5-sip)2(5-sipH)(bpy)]·(DMF)·2(DMA),8.7e-5 S cm^-1
+[Zn3(5-sip)2(5-sipH)(bpy)]·(DMF)·2(DMA),1.0e-3 S cm^-1
+Ni-HATP-MOF,200 S m⁻¹
+Ni-HATP-MOF,4000 S m⁻¹
+HKUST-1,7 S m⁻¹
+HKUST-1,7 S/m
+HKUST-1@AC (composite 1),0.2 S/m
+HKUST-1@AC (composite 2),7.6 S/m
+HKUST-1@AC (composite 3),17.2 S/m
+Mil-100(Fe)@AC (composite a),0.03 S/m
+Mil-100(Fe)@AC (composite b),8.3 S/m
+HKUST-1@AC (composite 1),0.2 S/m
+Mil-100(Fe)@AC (composite a),0.03 S/m
+Mil-100(Fe)@AC (composite c),16.6 S/m
+Rb-CD-MOF,1e-12 S/cm
+Rb-CD-MOF,2e-11 S/cm
+AgNC@Rb-CD-MOF,2e-11 S/cm
+AgNC@Rb-CD-MOF,2.15e-7 S/cm
+AgNC@Rb-CD-MOF,1.8e-8 S/cm
+AgNC@Rb-CD-MOF,6.8e-10 S/cm
+AgNC@Rb-CD-MOF,3.1e-9 S/cm
+AgNC@Rb-CD-MOF,3.6e-9 S/cm
+AgNC@Rb-CD-MOF,1.47e-8 S/cm
+AgNC@MIL-53 (Al),7.52e-9 S/cm
+AgNC@MIL-53 (Al),3.24e-8 S/cm
+AgNC@MIL-53 (Al),1.19e-8 S/cm
+AgNC@MIL-53 (Al),2.67e-7 S/cm
+UiO-66-NH2-Mo-5,4.7e-3 Ω·m
+MIL-53(Al),1e-11 S cm^-1
+MIL-53(Al)OH,1e-6 S cm^-1
+MIL-53(Al)OH,1e-11 S cm^-1
+MIL-53(Al)NH2,1e-11 S cm^-1
+(NH4)2(adp)[Zn2(ox)3]·nH2O,8e-3 S cm^-1
+HKUST-1,0.07 S/cm
+TMA-Cu,7.97e-7 S/cm
+TMA-Ni,2.65e-8 S/cm
+TMA-Co,5.39×10^-9 S/cm
+NH2-MIL-53(Al)it,3.0e-5 S cm-1
+NH2-MIL-53(Al)ref,2.5e-7 S cm-1
+MIL-53(Al)it,3.0e-5 S cm-1
+MGL-1,1.0E-7 S/m
+MGL-2,1.0E-7 S/m
+MGL-3,1.0E-6 S/m
+MGL-4,1.0E-2 S/m
+[BMMIm]4[Sn6Se14],-3.4 V
+[BMMIm]4[Sn6Se14],2.7 V
+[BMMIm]3[DMMPH][Sn6Se14],-5.4 V
+[BMMIm]3[DMMPH][Sn6Se14],8.7 V
+[BMMIm]8[Sn18Se40],-4.9 V
+[BMMIm]8[Sn18Se40],2.0 V
+UiO-66,1.8e-5 S cm-1
+TMA-Cu(NO3)2 (EtOH),5.29E-11 S/cm
+TMA-CuSO4 (EtOH),6.92E-11 S/cm
+TMA-Cu(C2H3O2)2 (EtOH),5.13E-09 S/cm
+TMA-CuCl2 (DIW),8.26E-08 S/cm
+TMA-Cu(NO3)2 (DIW),3.12E-08 S/cm
+TMA-Cu(C2H3O2)2 (DIW),4.16E-10 S/cm
+Cd-1_mono,2.1e-6 S cm^-1
+Cd-1_mono,1e-1 S cm^-1
+Cd-1_ortho,0 S cm^-1
+MIL-101-Fe-NH2-F,2.1e-2 mS cm^-1
+(MIL-101-Fe-NH2)+Cl-,145 mS cm^-1
+NBu4-ZIF-8,6.2e-4 mS cm^-1
+[Ni2(μ-pymca)3]OH·nH2O,5.6e-2 mS cm^-1
+K3[Ni8(OH)3(EtO)(BDP_O)5],11.6 mS cm^-1
+[Zn(H2PO4)2(HPO4)]·(H2dmbim)2,0.2 mS cm^-1
+[Zn(H2PO4)2(HPO4)]·H2dabco,0.08 μS cm^-1
+CAU-10-H0.76/(SO3H)0.24,4.870×10^-13 S cm^-1
+CAU-10-(NO2)0.79/(SO3H)0.21,4.870×10^-13 S cm^-1
+"{Zn3(D,L-lactate)2(4-pyridylbenzoate)2}n",1.0×10^-2 S cm^-1
+"{Zn3(D,L-lactate)2(4-pyridylbenzoate)2}n",3.0 S cm^-1
+Fe-MIL-101-NH2,0.04 S/cm
+Fe-MIL-101-NH2,2.5×10^-4 S/cm
+Fe-MIL-101-NH2⊃NAPI,0.04 S/cm
+Ni3(HITP)2,40 S/cm
+NENU-3,4.76e-5 S/cm
+[Zn12(trz)20][SiW12O40]·11H2O,4.1 × 10^-7 S/cm
+[Zn12(trz)20][SiW12O40]·11H2O,1.2 × 10^-4 S/cm
+H4[In(H2O)PW11O39]·11H2O,2.60×10^-4 S cm^-1
+H5[In(H2O)SiW11O39]·8H2O,5.25×10^-4 S cm^-1
+La7-[4Ru]4,3.3e-9 S cm⁻¹
+La7-[4Ru]4,5.5e-7 S cm⁻¹
+{[H(H₂O)₂][Sr(HINO)₄(H₂O)₇(PW₁₂O₄₀)]}ₙ,1.9e-6 to 6.7e-6 S cm⁻¹
+{[H(H₂O)₂][Sr(HINO)₄(H₂O)₇(PW₁₂O₄₀)]}ₙ,1.0e-3 to 2.1e-3 S cm⁻¹
+{[H(H₂O)₂][Sr(HINO)₄(H₂O)₇(PW₁₂O₄₀)]}ₙ,2.0e-3 S cm⁻¹
+{[H(H₂O)₂][Ca(HINO)₄(H₂O)₅(PW₁₂O₄₀)]}ₙ,1.9e-6 to 6.7e-6 S cm⁻¹
+{[H(H₂O)₂][Ca(HINO)₄(H₂O)₅(PW₁₂O₄₀)]}ₙ,1.0e-3 to 2.1e-3 S cm⁻¹
+{[H(H₂O)₂][Ca(HINO)₄(H₂O)₅(PW₁₂O₄₀)]}ₙ,2.0e-3 S cm⁻¹
+Al-HPB-NET 3:1,0.001 S cm⁻¹
+Al-HPB-NET 3:1,0.0054 S cm⁻¹
+Al-HPB-NET 2:1,0.00058 S cm⁻¹
+Al-HPB-NET 1:1,0.001 S cm⁻¹
+Al-HPB-NET 1:1,0.016 S cm⁻¹
+Al-HPB-NET 1:1,0.036 S cm⁻¹
+Al-HPB-NET 1:1,0.02 S cm⁻¹
+Al-HPB-NET 1:1,0.00096 S cm⁻¹
+Al-HPB-NET 1:1,0.0016 S cm⁻¹
+Al-HPB-NET 1:1,0.029 S cm⁻¹
+Al-HPB-NET 1:1,0.05 S cm⁻¹
+[Cu(TB)]_n (1),1.3e-6 S cm⁻¹
+[Ag(TB)]_n (2),1.1e-7 S cm⁻¹
+{[Cu(dmbipy)(H₂O)₂Cl₀.₅]₂[PW₁₂O₄₀]}·7H₂O,1.08×10⁻⁶ S cm⁻¹
+{[Cu(dmbipy)(H₂O)₂Cl₀.₅]₂[PW₁₂O₄₀]}·7H₂O,1.23×10⁻⁵ S cm⁻¹
+{[Cu(dmbipy)(H₂O)₂Cl₀.₅]₂[PW₁₂O₄₀]}·7H₂O,1.87×10⁻⁴ S cm⁻¹
+{[Cu(dmbipy)(H₂O)₂Cl₀.₅]₂[PW₁₂O₄₀]}·7H₂O,3.81×10⁻⁴ S cm⁻¹
+{[Cu(H₂O)₈][H(H₂O)₃](HINO)₄(PMo₁₂O₄₀)}ₙ,9.0e-9 S cm⁻¹
+{[Cu(H₂O)₈][H(H₂O)₃](HINO)₄(PMo₁₂O₄₀)}ₙ,3.9e-6 S cm⁻¹
+{[Cu(H₂O)₈][H(H₂O)₃](HINO)₄(PMo₁₂O₄₀)}ₙ,1.32e-3 to 2.81e-3 S cm⁻¹
+{[Cu(H₂O)₈][H(H₂O)₃](HINO)₄(PMo₁₂O₄₀)}ₙ,3.95e-5 S cm⁻¹
+{[Cu(H₂O)₈][H(H₂O)₃](HINO)₄(PMo₁₂O₄₀)}ₙ,1.70e-3 to 2.81e-3 S cm⁻¹
+HKUST-1,7 S/m
+complex 1,6.43e-5 S/cm
+complex 1,3.21e-4 S/cm
+complex 1,7.07e-5 S/cm
+complex 1,5.97e-4 S/cm
+Ni3(HITP)2,5000 S m-1
+Cu-CAT,3.0 S m-1
+Cu3(HHTP)2,0.02 S cm-1
+3DG/Fe2O3,4.2 S/cm
+Ni3(HITP)2,40 S/cm
+HKUST-1,<10^-10 S/cm
+Co-MOF,3.75 10^-3 S/cm
+(Me2NH2)[Eu(L)],1.25 10^-3 S/cm
+(Me2NH2)[Eu(L)],3.76 10^-3 S/cm
+[Eu(HL)],5.29 10^-5 S/cm
+Ni3(HHTP)2,0.01-2.0 S/cm
+Ni3(HHTP)2,1.6 10^-4 S/cm
+Ni3(HITP)2,0.01-2.0 S/cm
+Ni3(HITP)2,2.6 10^-3 S/cm
+[Zn(H2PO4)2(TzH)2]n,1.1 10^-4 S/cm
+Cu-TCPP,3.9 10^-3 S/cm
+[Zn(H2PO4)2(HPO4)(H2dmbim)2],0.2 10^-3 S/cm
+[Zn(H2PO4)2(HPO4)(Hdabco)],0.08 10^-6 S/cm
+[Zn3(H2PO4)6](Hbim),3.0 10^-7 S/cm
+[Zn3(H2PO4)6](Hbim),7.3 10^-6 S/cm
+Li-HPAA,1.1 10^-4 S/cm
+Na-HPAA,5.6 10^-3 S/cm
+K-HPAA,1.3 10^-3 S/cm
+Cs-HPAA,3.5 10^-5 S/cm
+β-PCMOF2,5 10^-4 S/cm
+β-PCMOF2,1.3 10^-3 S/cm
+PCMOF3,3.5 10^-5 S/cm
+PCMOF5,2.5 10^-3 S/cm
+PCMOF10,3.55 10^-2 S/cm
+H2SO4@MIL-101,6.0 10^-2 S/cm
+Fe-CAT-5,5.0 10^-2 S/cm
+Ti-CAT-5,8.2 10^-4 S/cm
+POM-OF,1.68 10^-4 S/cm
+POM-OF,3.63 10^-4 S/cm
+POM-OF,1.04 10^-2 S/cm
+MIL-53(Fe),0.7 10^-5 S/cm
+MIL-53(Al),4.1 10^-8 S/cm
+UiO-66-SO3H,3.4 10^-3 S/cm
+UiO-66-2COOH,1.0 10^-3 S/cm
+UiO-66-Br,2.23 10^-7 S/cm
+Zn3(H2PO4)6,3.0×10^-7 S/cm
+Zn3(H2PO4)6,7.3×10^-6 S/cm
+[Zn(H2PO4)2(HPO4)(Hdabco)],0.08×10^-6 S/cm
+[Zn(H2PO4)2(HPO4)(H2dmbim)2],0.2×10^-3 S/cm
+MFM-500(Co),4.4×10^-5 S/cm
+MFM-500(Ni),4.5×10^-4 S/cm
+[Zn(H2PO4)2(TzH)2]n,2.0×10-2 S/cm
+Cu-TCPP,3.9×10^-3 S/cm
+Li-HPAA,1.1×10^-4 S/cm
+Ni3HHTP2,0.01-2.0 S/cm
+Ni3HHTP2,1.6×10^-4 S/cm
+Ni3HITP2,0.01-2.0 S/cm
+Ni3HITP2,2.6×10^-3 S/cm
+(Me2NH2)2[Fe2L3]·2H2O·6DMF,1.4 S/cm
+(Me2NH2)2[Fe2L3]·2H2O·6DMF,1.0 S/cm
+(Cp2Co)1.43(Me2NH2)1.57[Fe2L3]·4.9DMF,5.1 S/cm
+(Me2NH2)2[Zn2L3]·2H2O·6DMF,1.5 S/cm
+BHT-Co,2.8 S cm^-1
+THT-Co,3.2 x 10^-2 S cm^-1
+Ni3(HITP)2,40 S cm^-1
+Ni3(HITP)2,2 S cm^-1
+Ni3(HITP)2,58.8 S/cm
+Ni3(HITP)2,62.1 S/cm
+BUT-83,3.9×10^-2 S cm^-1
+BUT-83,5.0×10^-3 S cm^-1
+BUT-83,1.9×10^-3 S cm^-1
+BUT-83,1.1×10^-5 S cm^-1
+BUT-83,1.1×10^-6 S cm^-1
+BUT-83,2.7×10^-7 S cm^-1
+Co(DpyDtolP),4.7×10^-7 S cm^-1
+Cu-BHT,1580 S cm^-1
+Epoly,1.3×10^-7 S cm^-1
+Fe3HHTP2,3.0e-3 S/cm
+Co3HHTP2,2.7e-6 S/cm
+Ni3HHTP2,1.0e-1 S/cm
+Cu3HHTP2,2.0e-2 S/cm
+Cu3HHTP2,3.5e-2 S/cm
+4DICu,300 Ω·m
+JUC-200,3.22×10^-7 S·cm^-1
+JUC-200,1.17×10^-5 S·cm^-1
+JUC-200,1.58×10^-4 S·cm^-1
+JUC-200,1.62×10^-3 S·cm^-1
+"[Cu2(Htzehp)2(4,4′-bipy)]·3H2O (1·3H2O)",1.43×10^-3 S cm^-1
+"[Cu2(Htzehp)2(4,4′-bipy)]·3H2O (1·3H2O)",1.39×10^-4 S cm^-1
+"[Cu2(Htzehp)2(4,4′-bipy)]·3H2O (1·3H2O)",1.52×10^-6 S cm^-1
+"[Cu2(Htzehp)2(4,4′-bipy)] (1)",1.13×10^-5 S cm^-1
+"[Cu2(Htzehp)2(4,4′-bipy)]·3H2O (1·3H2O)",1.43×10^-3 S cm^-1
+"[Cu2(Htzehp)2(4,4′-bipy)]·3H2O (1·3H2O)",1.52×10^-6 S cm^-1
+"[Cu2(Htzehp)2(4,4′-bipy)]·3H2O (1·3H2O)",100 σ[100]/σ[010]
+"[Cu2(Htzehp)2(4,4′-bipy)] (1)",1.13×10^-5 S cm^-1
+ZIF-7,4.5-9.0 × 10^-10 S cm^-1
+ZIF-8,1.3-2.6 × 10^-9 S cm^-1
+ZIF-9,3.6-7.3 × 10^-7 S cm^-1
+ZIF-67,0.6-1.2 × 10^-6 S cm^-1
+HTT-Pb,1.1e-6 S cm^-1
+NENU-3,8.4e-10 S cm-1
+NENU-3,1.4e-5 S cm-1
+NENU-3,2.5e-6 S cm-1
+NENU-3,8.8e-6 S cm-1
+NENU-3,2.9e-5 S cm-1
+ImMIL-101(Cr),0.036 S/cm
+MoO3-CNF,0.89 S cm^-1
+(H2EDAB)2n(Pb2I6)n (2),1.30e-10 S cm-1
+(H2EDAB)2n(Pb2I6)n (2),1.61e-7 S cm-1
+La7-Ru4,10^-6 - 10^-7 S cm^-1
+Ce7-Ru4,10^-6 - 10^-7 S cm^-1
+Nd7-Ru4,10^-6 - 10^-7 S cm^-1
+La7-Ru4,10^-6 - 10^-7 S cm^-1
+Ce7-Ru4,10^-6 - 10^-7 S cm^-1
+Nd7-Ru4,10^-6 - 10^-7 S cm^-1
+1,1.80e-8 S cm^-1
+2,1.05e-7 S cm^-1
+Ni3(hitp)2,40 S cm^-1
+Ni3(hitp)2,2 S cm^-1
+Fe-BTC,1e-5 S cm^-1
+Cr-BTC,1e-7 S cm^-1
+{[Cu(dmphen)(DMF)2(H2O)]2[SiW12O40]}·6H2O,5.57e-6 to 6.71e-6 S cm^-1
+{[Cu(dmphen)(DMF)2(H2O)]2[SiW12O40]}·6H2O,2.90e-5 to 3.18e-5 S cm^-1
+{[Zn(dmphen)(DMF)2(H2O)]2[SiW12O40]}·6H2O,5.07e-5 to 5.71e-5 S cm^-1
+{[Zn(dmphen)(DMF)2(H2O)]2[SiW12O40]}·6H2O,1.22e-4 to 1.30e-4 S cm^-1
+Ni-HAB,70 S m^-1
+Cu-HAB,11 S m^-1
+Cu3HHTP2,2 × 10^-3 S cm^-1
+Cu3HITP2,2 × 10^-1 S cm^-1
+Cu3HITP2,0.02 S cm^-1
+Ni3HITP2,2 S cm^-1
+Ni3HITP2,40 S cm^-1
+Ni3HHTP2,2.8 ± 0.5 MΩ cm^-2
+Ni3HHTP2,1.0 × 10^-2 ± 0.3 × 10^-2 S cm^-1
+Co3HHTP2,9.8 × 10^-1 S cm^-1
+Co3HTTP2,3.4 × 10 S cm^-1
+Ni3HTTP2,3.6 × 10^-4 S cm^-1
+Cu-BHT,280 S cm^-1
+Cu-BHT,1 × 10^3 S cm^-1
+NiPc-MOF,0.2 S cm^-1
+Co-HAB,1.57 S cm^-1
+Co-HAB,0.48 S cm^-1
+Fe3(THT)2(NH4)3,220 cm² V⁻¹ s⁻¹
+Fe3(THT)2(NH4)3,211 cm² V⁻¹ s⁻¹
+MIL-53(Al),1.39e-5 S m-1
+MIL-101(Cr),4.42e-5 S m-1
+PCN-224(Zr),5.74e-5 S m-1
+ppy-S-in-MIL-53,1.15e2 S m-1
+NiPc–MOF,0.2 S cm-1
+Fe2(BDP)3,9.6e-3 S cm-1
+Fe2(BDP)3,3.5e-7 S cm-1
+K0.98Fe2(BDP)3,0.025 S cm-1
+K0.98Fe2(BDP)3,~700 S cm-1
+MIP-202(Zr),1.1e-2 S cm-1
+MIP-202(Zr),1.0e-11 S cm-1
+Cu-HHB,7.3e-8 S cm-1
+Cu-HHB,2.0e-6 S cm-1
+Ni3(HITP)2,4000 S m-1
+Ni3(HITP)2,3720 S m-1
+Mn2(DSBDC)(DMF)2,2.5e-12 S cm-1
+Fe2(DSBDC)(DMF)2,3.9e-6 S cm-1
+Ni3(HITP)2,2 S cm-1
+Ni3(HITP)2,40 S cm-1
+Cu3(HITP)2,0.2 S cm-1
+[Sr(Hbtc)(H2O)]n,1e-6 S cm-1
+(NBu4)2-Fe2III(dhbq)3,0.16 S cm-1
+Cd2.5(NO3)5(TPDAP)3(DMF)3(H2O)7.4,1.80e-8 S cm-1
+Cu-CAT-1,1e-4 S cm-1
+Cu-CAT-1,2e-1 S cm-1
+Fe(tri)2,1e-10 S/cm
+Fe(tri)2(BF4)0.09,2e-5 S/cm
+Fe(tri)2(BF4)0.22,0.2 S/cm
+Fe(tri)2(BF4)0.33,0.3 S/cm
+NU-1000,9.1e-12 S/cm
+Co@NC-700,0.06 S/cm
+Co@Co3O4@NC-700,0.06 S/cm
+Co@NC-800,0.11 S/cm
+Co@Co3O4@NC-800,0.11 S/cm
+Co@NC-900,0.87 S/cm
+Ni3(HITP)2,40 S cm-1
+Ni3(HITP)2,5000 S m-1
+NU-901,<10^-14 S cm-1
+NU-901-C60,10^-3 S cm-1
+DNA@ZIF-8-1/25,4.08×10^-5 S cm^-1
+DNA@ZIF-8-3/25,3.40×10^-4 S cm^-1
+DNA@ZIF-8-3/25,0.17 S cm^-1
+DNA@ZIF-8-3/25,1.61×10^-6 S cm^-1
+ZIF-8,3.40×10^-4 S cm^-1
+CrCl2(pyrazine)2,32 mS cm⁻¹
+CrCl2(pyrazine)2,1.2e9 S cm⁻¹
+CrCl2(pyrazine)2,32 mS cm⁻¹
+CrCl2(pyrazine)2,1.2e9 S cm⁻¹
+Zr(dcphOH-NDI),5.4 ×10^-11 cm²/s
+Zr(dcphOH-NDI),4.0 ×10^-12 cm²/s
+Zr(dcphOH-NDI),2.1 ×10^-10 cm²/s
+Ni3(HITP)2,60 S cm-1
+Cu3(HITP)2,0.2 S cm-1
+Cu3(HHTP)2,0.2 S cm-1
+Co3(HHTP)2,0.002 S cm-1
+Ni3(HHTP)2,0.006 S cm-1
+Cu-BHT,1580 S/cm
+UiO-66(SO3H),3.4 ×10^-3 S/cm
+UiO-66(NH2),1.4 ×10^-5 S/cm
+CS/UiO-66(SO3H)-6,1.52 ×10^-3 S/cm
+CS/UiO-66(SO3H)-6,0.047 S/cm
+CS/UiO-66(NH2)-15,0.042 S/cm
+Cu-MOF,3.05 ×10^-8 S/cm
+Co-NC,1.13 ×10^-8 S/cm
+MIL-101,<10^-10 S/cm
+SA-EIMS@MIL-101,1.89×10^-3 S/cm
+SA-EIMS@MIL-101,2.54×10^-4 S/cm
+MSA-EIMS@MIL-101,1.02×10^-3 S/cm
+MSA-EIMS@MIL-101,8.46×10^-5 S/cm
+PTSA-EIMS@MIL-101,2.78×10^-4 S/cm
+PTSA-EIMS@MIL-101,7.67×10^-6 S/cm
+Cu-CuPc,9.4×10^-8 S cm^-1
+Cu-CuPc,1.6×10^-6 S cm^-1
+[Cu(p-IPhHIDC)]n (1),1.51×10^-3 S cm^-1
+[Cu(p-IPhHIDC)]n (1),1.13×10^-7 S cm^-1
+[Cu(p-IPhHIDC)]n (1),1.48×10^-5 S cm^-1
+[Cu(p-IPhHIDC)]n (1),2.61×10^-6 S cm^-1
+[Ba(o-CbPhH2IDC)(H2O)4]n (1),5.52 × 10^-7 S cm^-1
+[Ba(o-CbPhH2IDC)(H2O)4]n (1),1.17 × 10^-5 S cm^-1
+[Ba(o-CbPhH2IDC)(H2O)4]n (1),1.36 × 10^-3 S cm^-1
+Ag3BHT2,363 S cm-1
+Ag3BHT2,19.8 S cm-1
+Au3BHT2,1.12 × 10-4 S cm-1
+Au3BHT2,8.07 × 10-5 S cm-1
+ZIF-8,1×10^-3 S m^-1
+GA-CNFs-Ni,147 S cm-1
+UiO-66,<10^-10 S/cm
+UC-2,8.69 S/cm
+UC-3,12.54 S/cm
+UC-5,13.68 S/cm
+Hf-NTB-MOL,1.6e-7 S m-1
+CNT/MOL,3.65 S m-1
+1,1.23 × 10^-6 S/cm
+1,1.55 × 10^-6 S/cm
+1,1.04 × 10^-6 S/cm
+Mn-BTC@AC,5.16 S cm-1
+Ni3(HITP)2,40 S cm-1
+Yb6(TTFTB)5,9e-7 S/cm
+Lu6(TTFTB)5,3e-7 S/cm
+HKUST-1,6.90e-8 S cm-1
+HKUST-1,6.95e-8 S cm-1
+PEDOT:PSS@HKUST-1 (PPH-1),0.06753 S cm-1
+PEDOT:PSS@HKUST-1 (PPH-1),0.06897 S cm-1
+PEDOT:PSS@HKUST-1 (PPH-2),5.528 S cm-1
+PEDOT:PSS@HKUST-1 (PPH-2),5.617 S cm-1
+PEDOT:PSS@HKUST-1 (PPH-3),13.68 S cm-1
+PEDOT:PSS@HKUST-1 (PPH-3),13.78 S cm-1
+Cu3BTC2,<1e-11 S/cm
+Cu(TCNQ),1e-1 S/cm
+Ni(pdt)2,1e-8 S cm^-1
+Cu[Ni(pdt)2],1e-8 S cm^-1
+Cu-CAT-1,2e-1 S cm^-1
+Ni3(HITP)2,2 S cm^-1
+Ni3(HITP)2,40 S cm^-1
+Cu3(HITP)2,0.2 S cm^-1
+Ni3(HIB)2,8 S cm^-1
+Cu3(HIB)2,13 S cm^-1
+Ni3(BHT)2,160 S cm^-1
+Pd3(BHT)2,2.8e-2 S cm^-1
+Cu3(BHT)2,1580 S cm^-1
+Cu3(BHT)2,2500 S cm^-1
+Cu-CuPc,1e-8 to 1e-6 S cm^-1
+NiPc-NH2 MOF,0.2 S cm^-1
+MIL-177-LT,5.2e-14 S cm^-1
+MIL-177-HT,1.5e-10 S cm^-1
+Fe2(BDT)3,6e-5 S cm^-1
+Fe2(BDT)3,1.8 S cm^-1
+Fe(tri)2(BF4)x,7.7e-9 S cm^-1
+Fe(tri)2(BF4)x,0.03 S cm^-1
+Fe(tri)2(BF4)x,0.2 S cm^-1
+Fe(tri)2(BF4)x,0.3 S cm^-1
+Zn(bdc),2.3e-8 S cm⁻¹
+Cu(bpdc),1.6e-7 S cm⁻¹
+[Cu2I2(TAA)]n,50 S/cm
+[Cu2I2(TAA)]n,10^-4 S/cm
+[Cu2I2(TAA)]n,10^-8 S/cm
+Zn3(IBT)2(H2O)2,1.98e-5 S/cm
+Zn3(IBT)2(H2O)2,6.16e-6 S/cm
+[Ag(tpa)(2-apy)]n (1),3.27 S·cm^-1
+{[Ag(3-apy)]·(tpa)·(H2O)}n (2),2.25 S·cm^-1
+Polymer 1-PVDF,1.50 × 10^-3 S·cm^-1
+Polymer 2-PVDF,1.29 S·cm^-1
+[Ag(tpa)(2-apy)]n (1),3.27 S·cm^-1
+{[Ag(3-apy)]·(tpa)·(H2O)}n (2),2.25 S·cm^-1
+Polymer 1-PVDF,1.50 × 10^-3 S·cm^-1
+Polymer 2-PVDF,1.29 S·cm^-1
+Cu2(Da-SBDC)2(dabco),0.10 S cm-1
+Cu2(Da-SBDC)2(dabco),0.36 S cm-1
+GaH3[(O3PCH2)3N],1.0e-3 S cm-1
+C12pda-V10,1.7e-5 S cm^-1
+C12pda-V10,1.1e-8 S cm^-1
+C12pda-V10,9.8e-6 S cm^-1
+[Ag(L1)]2(NO3)2,2.3e-9 S cm^-1
+[Ag(L1)2]3(CF3SO3)4·2H2O,20 S cm^-1
+[Cu(debqdc)2]2[HPW12O40]·4H2O,2.77e-6 to 2.35e-5 S cm-1
+[Cu(debqdc)2]2[HPW12O40]·4H2O,1.19e-5 to 1.26e-4 S cm-1
+[Cu(debqdc)2]2[HPW12O40]·debqdc·4H2O,1.24e-5 to 2.51e-5 S cm-1
+[Cu(debqdc)2]2[HPW12O40]·debqdc·4H2O,7.52e-5 to 1.51e-4 S cm-1
+Cu3(HHTP)2,0.2 S/cm
+Cu3(HHTP)2,0.01 S/cm
+Cu3(HHTP)2,0.04 S/cm
+Li-HPA,1.1×10^-4 S cm^-1
+Na-HPA,5.6×10^-3 S cm^-1
+K-HPA,1.3×10^-3 S cm^-1
+Cs-HPA,3.5×10^-5 S cm^-1
+Mg-HPA,6.7×10^-5 S cm^-1
+Ca-PiPhtA-I,5.7×10^-4 S cm^-1
+Ca-PiPhtA-I,1.3×10^-3 S cm^-1
+Ca-PiPhtA-NH3,6.6×10^-3 S cm^-1
+PCMOF-10,3.55×10^-2 S cm^-1
+PCMOF-3,3.5×10^-5 S cm^-1
+MFM-500(Ni),4.5×10^-4 S cm^-1
+MFM-500(Co),4.4×10^-5 S cm^-1
+PCMOF-5,2.5×10^-3 S cm^-1
+PCMOF-5,8×10^-3 S cm^-1
+La(H5DTMP)·7H2O,8×10^-3 S cm^-1
+(H3O)[Y2(H5btp)(H4btp)]·H2O,~10^-5 S cm^-1
+(H3O)[Y2(H5btp)(H4btp)]·H2O,1.94×10^-2 S cm^-1
+(H3O)[Y2(H5btp)(H4btp)]·H2O,0.03 S cm^-1
+Ni-HITP,103 S cm^-1
+Ni-HITP,39 S cm^-1
+Ni-HHTP,9.4 S cm^-1
+Ni-HHTP,0.26 S cm^-1
+Ni3(HITP)2,142 S/cm
+Ni3(HITP)2,40 S/cm
+Ni3(HITP)2,150 S/cm
+Cu3(HHTP)2,1.5 S/cm
+Cu3(HHTP)2,0.5 S/cm
+Ni3(HITP)2,142 S/cm
+Ni3(HITP)2,40 S/cm
+Ni3(HITP)2,150 S/cm
+Cu3(HHTP)2,1.5 S/cm
+Cu3(HHTP)2,0.5 S/cm
+Ni3(HITP)2,198 S m-1
+Ni3(HITP)2,4000 S m-1
+Cu3(HHTP)2,0.29 S cm⁻¹
+{[Cu2(6-Hmna)(6-mn)]·NH4}n,10.96 S/cm
+{[Cu2(6-Hmna)(6-mn)]·NH4}n,4.18 S/cm
+{[Cu2(6-Hmna)(6-mn)]·NH4}n,1.81 S/cm
+MIL-101,3.0e-3 S cm-1
+MIL-101,1.0e-2 S cm-1
+UiO-66,1.01e-3 S cm-1
+UiO-66,1.30e-5 S cm-1
+ZIF-8,1.5e-5 S cm-1
+BUT-8(Cr)A,1.27e-1 S cm-1
+MOF-808,7.6e-3 S cm-1
+MOF-801,1.88e-3 S cm-1
+La4(HTTFTB)4,2.5e-6 S cm^-1
+La4(HTTFTB)4,5.4e-6 S cm^-1
+La(HTTFTB),9e-7 S cm^-1
+La(HTTFTB),2.7e-6 S cm^-1
+La4(TTFTB)3,1.0e-9 S cm^-1
+La4(TTFTB)3,3.1e-9 S cm^-1
+SP@UiO-67,4.1e-9 S/m
+SP@UiO-67,4.1e-8 S/m
+UIO/Li-IL (15/16),3.2e-4 S/cm
+Ni-HHTP,3.03e-5 S/cm
+Ni-CAT-1,1.1×10^-3 S/cm
+Ni-CAT-1,6.8×10^-3 S/cm
+Co-CAT-1,3.3×10^-3 S/cm
+Co-CAT-1,3.2×10^-2 S/cm
+Cu-CAT-1,2.7×10^-2 S/cm
+ILE@MOF,2.29 10^-3 S/cm
+ILE@MOF,1.22 10^-3 S/cm
+ILE@MOF,0.31 10^-3 S/cm
+PMC-1,1.0-3.3 10^-3 S/cm
+PCN-222,6e-13 S/cm
+GQD-PCN-222,9e-11 S/cm
+Co-fdc,4.85e-3 S/cm
+Co-tetra,4.15e-2 S/cm
+Co-tri,1.49e-1 S/cm
+MIT-25,1.03e-4 S/cm
+MIT-25,5.1e-4 S/cm
+TMOF-2,1.23e-4 S/cm
+FJU-16,1.25e-3 S/cm
+FJU-17,1.08e-2 S/cm
+MIT-25,1.03e-4 S cm-1
+MIT-25,5.1e-4 S cm-1
+FJU-16,1.25e-3 S cm-1
+FJU-17,1.08e-2 S cm-1
+H2SO4@MIL-101-SO3H,1.82 S cm-1
+H2SO4@MIL-101-SO3H,0.92e-2 S cm-1
+{Na[Cd(MIDC)]}n (1),1.04×10^-3 S·cm^-1
+{Na[Cd(MIDC)]}n (1),1.13×10^-5 S·cm^-1
+Cu-CAT,0.18-0.21 S cm^-1
+HDH30,29.1 S m^-1
+PZ-3,1.5 S/cm
+NU-1000,2e-10 cm²/s
+NU-1000,3e-11 cm²/s
+NU-1000,6e-13 cm²/s
+NU-1000,7e-13 cm²/s
+NU-1000,5.6e-11 cm²/s
+NU-1000,1.7e-12 cm²/s
+NU-1000,1.6e-14 cm²/s
+NU-1000,1.4e-14 cm²/s
+NU-1000,1.2e-7 S/cm
+NU-1000,1.3e-9 S/cm
+Cu-BHS,110 S cm^-1
+Cu-BHS,σ400K/σ10K = 1.92 ratio
+Cu-BHT,110 S cm^-1
+Cu-BHT,0.25 K
+ZIF-67,1.0×10^-3 S cm^-1
+TC-ZIF-67(50),873 S m^-1
+Cu[Cu(pdt)2],1.0 μS/cm
+MOF-74-Co,4.0e-6 S cm-1
+MOF-74-Ni,4.0e-6 S cm-1
+MOF-74-Zn,4×10⁻⁴ to 6×10⁻⁴ S/cm
+FCF 1,1.17×10^-1 S/cm
+FCF 1,1.95×10^-3 S/cm
+FCF 2,1.01×10^-2 S/cm
+FCF 2,3.09×10^-5 S/cm
+UiO-66,14.29 S/cm
+UiO-66,0.01 S/cm
+UiO-66,14.29 S/cm
+UiO-66,0.01 S/cm
+Ni-TTO,30 S/cm
+MOF-74-Co,4.8e-8 S cm-1
+UiO-66,14.29 S cm^-1
+UiO-66,<0.01 S cm^-1
+Ni-TTO,30 S cm^-1
+Ni3(HITP)2,40 S/cm
+{[Cd(p-TIPhH2IDC)2]·H2O}n,1.24 ×10^-4 S·cm^-1
+{[Cd(p-TIPhH2IDC)2]·H2O}n,1.69 ×10^-5 S·cm^-1
+[Sr(DMPhH2IDC)2]n,0.92 ×10^-3 S·cm^-1
+[Sr(DMPhH2IDC)2]n,1.31 ×10^-5 S·cm^-1
+HKUST-1,1.7×10^-9 S m^-1
+mono-GHKUST-1 (20 wt% G),7.6×10^-6 S m^-1
+mono-GHKUST-1 (28 wt% G),3×10^-3 S m^-1
+mono-GHKUST-1 (37 wt% G),6.4×10^-1 S m^-1
+"{[Co3(p-CPhHIDC)2(4,4'-bipy)(H2O)]·2H2O}n (1)",1.04×10^-3 S cm^-1
+"{[Co3(p-CPhHIDC)2(4,4'-bipy)(H2O)]·2H2O}n (1)",1.19×10^-7 S cm^-1
+{[Co3(p-CPhHIDC)2(bpe)(H2O)]·3H2O}n (2),7.02×10^-4 S cm^-1
+{[Co3(p-CPhHIDC)2(bpe)(H2O)]·3H2O}n (2),2.13×10^-8 S cm^-1
+Co3(HHTP)2,7.58e-3 S cm^-1
+Zn2TTFTB,0.5 mS/cm
+{H6Bi12O16}/GO,0.564 S cm-1
+{H6Bi12O16}/GO,0.1 S cm-1
+{H6Bi12O16}/GO,2.17×10-4 S cm-1
+{H6Bi12O16}/GO,0.14 S cm-1
+{H6Bi12O16},7.4×10-4 S cm-1
+{H6Bi12O16},9.74×10-7 S cm-1
+NiTIB,<10^-8 S cm^-1
+CuTIB,<10^-8 S cm^-1
+MIP-177-SO4H-LT,2.6 ×10^-2 S cm^-1
+MIP-177-SO4H-LT,7.2 ×10^-7 S cm^-1
+MIP-177-LT,4.3 ×10^-6 S cm^-1
+MIL-101,7.38 × 10^-9 S·cm^-1
+ES100@M,6.21 × 10^-3 S·cm^-1
+ES100@M,1.15 × 10^-3 S·cm^-1
+ED100@M,2.45 × 10^-3 S·cm^-1
+ED100@M,4.14 × 10^-4 S·cm^-1
+HKUST-1,5.3e-6 S cm⁻¹
+Ag@HKUST-1,0.33 S cm⁻¹
+ZIF-67,<10⁻¹⁰ S cm⁻¹
+ZIF-8/SWCNT,0.056 S/cm
+Ni₃(HITP)₂,0.85 S m⁻¹
+Ni₃(HITP)₂,2.23 S m⁻¹
+Ni₃(HITP)₂,22.83 S m⁻¹
+Ni₃(HITP)₂,0.41 S m⁻¹
+Ni₃(HITP)₂,1.80 S m⁻¹
+ZZU-1,2.77E-8 S·cm⁻¹
+ZZU-1,5.94E-8 S·cm⁻¹
+ZZU-1,3.19E-7 S·cm⁻¹
+ZZU-1,6.38E-7 S·cm⁻¹
+ZZU-1,3.06E-6 S·cm⁻¹
+ZZU-1,1.50E-5 S·cm⁻¹
+ZZU-1,5.81E-5 S·cm⁻¹
+ZZU-1,8.95E-5 S·cm⁻¹
+ZZU-1,2.00E-4 S·cm⁻¹
+ZZU-1,8.95E-4 S·cm⁻¹
+ZZU-2,4.11E-8 S·cm⁻¹
+ZZU-2,8.42E-8 S·cm⁻¹
+ZZU-2,5.79E-7 S·cm⁻¹
+ZZU-2,2.45E-6 S·cm⁻¹
+ZZU-2,5.80E-6 S·cm⁻¹
+ZZU-2,1.21E-5 S·cm⁻¹
+ZZU-2,4.90E-5 S·cm⁻¹
+ZZU-2,6.00E-5 S·cm⁻¹
+ZZU-2,4.63E-4 S·cm⁻¹
+Cu₃(HIB)₂,1300 S m⁻¹
+ZIF-8,18.2 S/cm
+MIL-100(Fe),8.09e-5 S cm⁻¹
+MOF 1,1.18e-6 S cm⁻¹
+MOF 1,2.05e-6 S cm⁻¹
+MOF 1,4.17e-6 S cm⁻¹
+MOF 1,9.98e-6 S cm⁻¹
+MOF 1,1.16e-5 S cm⁻¹
+MOF 1,2.88e-5 S cm⁻¹
+MOF 1,5.56e-5 S cm⁻¹
+MOF 1,3.78e-4 S cm⁻¹
+MOF 1,6.14e-8 S cm⁻¹
+MOF 1,3.61e-7 S cm⁻¹
+MOF 1,6.83e-7 S cm⁻¹
+MOF 1,1.19e-6 S cm⁻¹
+MOF 1,1.91e-6 S cm⁻¹
+MOF 1,3.32e-6 S cm⁻¹
+MOF 1,7.31e-6 S cm⁻¹
+MOF 1,2.54e-5 S cm⁻¹
+MOF 1,1.18e-6 S cm⁻¹
+MOF 1,2.05e-6 S cm⁻¹
+MOF 1,4.17e-6 S cm⁻¹
+MOF 1,9.98e-6 S cm⁻¹
+MOF 1,1.16e-5 S cm⁻¹
+MOF 1,2.88e-5 S cm⁻¹
+MOF 1,5.56e-5 S cm⁻¹
+MOF 1,3.78e-4 S cm⁻¹
+MOF 1,6.14e-8 S cm⁻¹
+MOF 1,3.61e-7 S cm⁻¹
+MOF 1,6.83e-7 S cm⁻¹
+MOF 1,1.19e-6 S cm⁻¹
+MOF 1,1.91e-6 S cm⁻¹
+MOF 1,3.32e-6 S cm⁻¹
+MOF 1,7.31e-6 S cm⁻¹
+MOF 1,2.54e-5 S cm⁻¹
+Zr-bzpdc-MOF,5.37e-6 S·cm⁻¹
+Zr-bzpdc-MOF-PEDOT composite,6.05e-6 S·cm⁻¹
+Zr-bzpdc-MOF-PEDOT composite,1.07e-5 S·cm⁻¹
+Zr-bzpdc-MOF-PEDOT composite,8.96e-4 S·cm⁻¹
+Zr-bzpdc-MOF-PEDOT composite,2.48e-3 S·cm⁻¹
+Zr-bzpdc-MOF-PEDOT composite,6.93e-3 S·cm⁻¹
+FeTa₂,9.5e-5 S cm⁻¹
+FeTa₂,9.5e-5 S cm⁻¹
+Im@CuBTC,1.04e-4 S cm⁻¹
+NiNDC,5.4 S cm⁻¹
+MIL-125,1.06×10⁻⁷ S cm⁻¹
+MIL-125@PANI,2.9×10⁻⁹ S cm⁻¹
+EB-1,2.64e-6 S cm⁻¹
+BN,1.75e-3 S cm⁻¹
+CB,1.31e-3 S cm⁻¹
+BP,1.10e-4 S cm⁻¹
+Hf-NTB-MOL,1.6e-7 S·m⁻¹
+CNT/MOL-TEMPO-OPO₃²⁻,3.35 S·m⁻¹
+Cu₃HITP₂/CF,0.25 S·cm⁻¹
+1,1e-5 S·cm⁻¹
+2,1e-3 S·cm⁻¹
+3,1e-3 S·cm⁻¹
+1,1e-5 S·cm⁻¹
+2,1e-3 S·cm⁻¹
+3,1e-3 S·cm⁻¹
+Rb-CD-MOF,1e-12 to 1e-11 S/cm
+Rb-CD-MOF⊂Py,1e-12 to 1e-11 S/cm
+Rb-CD-MOF⊂TPy,5e-6 S/cm
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,5.23E-7 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,6.82E-7 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,9.90E-7 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,2.06E-6 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,1.00E-5 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,2.38E-5 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,2.26E-5 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,6.08E-5 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,1.33E-8 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,2.84E-8 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,6.24E-8 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,1.94E-8 S·cm⁻¹
+{[Sr(o-CPhH₂IDC)(H₂O)₂]·2H₂O}ₙ,3.18E-7 S·cm⁻¹
+1,over 10^-4 S·cm^-1
+2,over 10^-4 S·cm^-1
+3,over 10^-4 S·cm^-1
+1,3.2e-7 S cm⁻¹
+1,1.2e-5 S cm⁻¹
+1,2.0e-4 S cm⁻¹
+1,4.5e-4 S cm⁻¹
+1,8.2e-4 S cm⁻¹
+Ni₃(HITP)₂,60 S cm⁻¹
+Ni₃(HIB)₂,80 S cm⁻¹
+Ni₃(HITP)₂,60 S cm⁻¹
+ZIF-8,<10^-10 S cm^-1
+PPZ-1,2.101e-6 S cm^-1
+PPZ-1,2.227e-6 S cm^-1
+PPZ-5,0.131 S cm^-1
+PPZ-5,0.137 S cm^-1
+PPZ-5,1.129 S cm^-1
+PPZ-5,1.142 S cm^-1
+PPZ-10,0.929 S cm^-1
+PPZ-10,0.934 S cm^-1
+PPZ-10,6.251 S cm^-1
+PPZ-10,6.281 S cm^-1
+PPZ-15,2.600 S cm^-1
+PPZ-15,2.641 S cm^-1
+PPZ-20,2.600 S cm⁻¹
+PPZ-20,1.854 S cm⁻¹
+PPZ-20,4.825 S cm⁻¹
+PPZ-20,20.183 S cm⁻¹
+MMPC-1100,inferior to MMPC-1000 (unit not reported)
+Ni-CAT-1,2 S/cm
+PEDOT/UiO-67,5 . 9 6 { \times } 1 0 ^ { - 3 } S·cm^{-1}
+Cu3(HHTP)2,0.29 S cm^-1
+Uio-66,3.2 × 10^-4 S cm^-1
+[Cu(dmbipy)(H2O)3]2SiW12O40,1.14 × 10^-3 S·cm^-1
+[Cu(dmbipy)(H2O)3]2SiW12O40,0.82 eV
+ZIF-7,4.5-9.0 × 10-10 S cm-1
+ZIF-8,1.3-2.6 ×10-9 S cm-1
+ZIF-67,0.6-1.2 × 10-6 S cm-1
+Cu-HHTP,0.2 S cm^-1
+EB-15,1.32 × 10^-2 S cm^-1
+MIL-101,7.38 × 10-9 S·cm-1
+ES100@M,6.21×10^-3 S·cm^-1
+Zn-HHTP-H2O,4.6 × 10^-2 S cm^-1
+Zn-HHTP-H2O,(1.8–4.5) × 10^-2 S cm^-1
+Zn-HHTP-H2O,4.5 × 10^-2 S cm^-1
+Zn-HHTP-H2O,1.5 × 10^-7 S cm^-1
+Zn-HHTP-H2O,6.9 × 10^-7 S cm^-1
+Zn-HHTP-H2O,1.1 × 10^-6 S cm^-1
+Zn-HHTP-H2O,1.6 × 10^-5 S cm^-1
+Zn-HHTP-H2O,1.6 × 10-5 S cm-1
+Zn-HHTP-H2O,2.7 × 10-5 S cm-1
+Cu-HHTP,7.9 × 10-3 S cm-1
+Co@C,6.5 × 10^-3 S/cm
+Co@C,1.9 × 10^-2 S/cm
+Co@C,2.1 × 10^-1 S/cm
+Co@C@NRGO,1.4 S/cm
+HM1,8.7385 $\mathsf { S } { \cdot } \mathsf { c m } ^ { - 1 }$
+Ni-CAT,584 mS cm^-1
+Ni-CAT/CNTF,767 mS cm^-1
+HKUST-1-based FE,4 . 0 { \times } 1 0 ^ { - 4 } S cm^-1
+Fe2P-Fum-C nanocomposite,1.41 S cm^-1
+W/OeP-Fum-C nanocomposite,0.38 S cm^-1
+Er-m-TTFTB,9 . 6 \times 1 0 ^ { - 7 } S·cm-1
+Gd-m-TTFTB,1 . 0 \times 1 0 ^ { - 7 } S·cm-1
+Ho-HHTP,6.16 × 10^-1 S m^-1
+Ho-HHTP,46.7 S m^-1
+Yb-HHTP,3.39 × 10^-1 S m^-1
+Yb-HHTP,46.5 S m^-1
+La-HHTP,1.21 × 10^-3 S m^-1
+La-HHTP,18.1 S m^-1
+SPEEK/ZSC-0.5,38.10 mS/cm
+SPEEK/ZSC-0.5,38.10 mS/cm
+La3–[H5.5RuP]2,2.8 × 10^-6 S cm^-1
+CCFC-2 hybrid electrocatalyst,7 . 2 \times 1 0 ^ { - 4 } S cm^{-1}
+HKUST-1,0.0003 S/m
+SPES@HKUST-1,63.4 mS cm^-1
+SPES@HKUST-1,63.4 mS cm-1
+CuHHTP,5 . 1 × 1 0 ^ { - 5 } S m^{-1}
+Cu2O@CuHHTP,4 . 3 × 1 0 ^ { - 6 } S m^{-1}
+Cu3(HITP)2,0.2 $\mathrm { S c m } ^ { - 1 }$
+Ni3(BHT)2,160 $\mathrm { { S c m } ^ { - 1 } }$
+Pd3(BHT)2,2.8 × 10^-2 $\mathrm { S c m } ^ { - 1 }$
+Cu3(BHT)2,"1,580 $\mathrm { S c m } ^ { - 1 }$"
+Cu3(BHT)2,2500 $\mathrm { S c m } ^ { - 1 }$
+Cu-CuPc,10^-8 to 10^-6 $\mathrm { S c m } ^ { - 1 }$
+Complex 1,0.28 eV
+Ni-MOF array,28.1 S m^-1
+Cu3(HHTP)2,10^-2 to 10^-3 S cm^-1
+CuIIHHTP@Cu0,9.25*10^-1 S cm^-1
+CuI-CuIIHHTP@Cu0,3.25*10^-2 S cm^-1
+TCNQ@Cu3(BTC)2,0.07 S cm^-1
+Co3(HITP)2,11.5 S cm^-1
+Ni-3D-ox,6.7×10^-7 S cm^-1
+Ni-3D-ox,2.9×10^-5 S cm^-1
+Ni-3D,6.2×10^-9 S cm^-1
