@@ -42,7 +42,7 @@ CoPc-Cu-NH,0.0579 S/cm
 CuPz-Cu-NH,0.084 S/cm
 Cu₃(HATP)₂,0.027 S/cm
 Cu-HHTP (2D),0.027 S/cm
-Cu₃(THT)₂,2.4e-08 S/cm
+Cu₃(THT)₂,7.5e-04 S/cm
 CuTCNQ,1e-05 S/cm
 sql-TBA-MOF,0.000448 S/cm
 Cu(BDC) SURMOF-2,6e-08 S/cm
@@ -92,7 +92,7 @@ Cu-SalphenMOF,1e-06 S/cm
 Cu(DAB),0.01 S/cm
 HIOTP-Cu,4.75e-09 S/cm
 NU-4003,1.7e-06 S/cm
-[Cu2I2(TAA)]n,50.0 S/cm
+[Cu2I2(TAA)]n,1e-04.0 S/cm
 EFB-MOF,1.13e-09 S/cm
 PA-MOF,1.32e-09 S/cm
 CuW6-TPT,1.136e-11 S/cm
