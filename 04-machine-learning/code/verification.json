@@ -1,0 +1,10 @@
+{
+  "training_vectors_checked": 106,
+  "maximum_training_score_difference": 0.0,
+  "external": {
+    "OH-DBT": {
+      "p_high": 0.6585889884016104,
+      "smiles": "Oc1cc2c(cc1O)c1cc(O)c(O)c3c4cc(O)c(O)cc4c4c(O)c(O)cc2c4c13"
+    }
+  }
+}

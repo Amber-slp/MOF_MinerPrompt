@@ -1,0 +1,33 @@
+{
+  "model_id": "cu-mof-lightgbm16-20261204",
+  "estimator": "LightGBM",
+  "estimator_version": "4.6.0",
+  "descriptor_version": "RDKit 2023.03.2",
+  "training_count": 106,
+  "seed": 42,
+  "feature_names": [
+    "qed",
+    "MolWt",
+    "HeavyAtomMolWt",
+    "ExactMolWt",
+    "AvgIpc",
+    "BertzCT",
+    "Chi2v",
+    "Chi3v",
+    "SMR_VSA10",
+    "SlogP_VSA8",
+    "EState_VSA3",
+    "NHOHCount",
+    "NumAromaticRings",
+    "NumHDonors",
+    "RingCount",
+    "fr_bicyclic"
+  ],
+  "conductivity_threshold_S_cm": 0.0001,
+  "high_class_rule": "sigma > 1e-4 S/cm",
+  "probability_cutoff": 0.5,
+  "gan": false,
+  "loo_accuracy": 0.8207547169811321,
+  "loo_auc": 0.8682170542635658,
+  "exported_estimator_sha256": "00b20f7be3a57151717943f10d68466c6c610261019970ecc0da392bb9799135"
+}
