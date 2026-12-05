@@ -14,7 +14,7 @@ For copyright reasons, the original literature test materials are withheld.
 | [01-ape](01-ape) | Automated prompt engineering for conductive, magnetic, and catalytic MOFs, selected prompts, batch preparation, and quotation checks |
 | [02-scoring](02-scoring) | Reverse-verification prompt and archived per-paper evaluations for GPT-4.1 and DeepSeek-V3.2 |
 | [03-database](03-database) | V3 JSON.GZ snapshot, linked material and measurement tables, 12 property subsets, schema, and a browser |
-| [04-machine-learning](04-machine-learning) | Curated 106-record dataset, early-stopping GAN, model training and SHAP, current RF checkpoint, and historical 80/26 LightGBM artifacts |
+| [04-machine-learning](04-machine-learning) | 106-record modeling dataset, final LightGBM checkpoint, leave-one-out and SHAP workflow, and archived 80/26 experiments |
 | [05-demo](05-demo) | Four small command-line examples |
 
 ## Run the demos
@@ -59,19 +59,20 @@ python -m pip install -r 05-demo/requirements.txt
 python 05-demo/predict_demo.py
 ~~~
 
-The script applies the archived descriptor preprocessing and runs the bundled random forest. The default OH-DBT example gives a high-class score of about 0.7465. Pass --smiles to supply a ligand. The model was fitted to Cu-based systems. Its score is uncalibrated, and the high class corresponds to conductivity at or above 1e-4 S/cm.
+The demo loads the bundled final LightGBM model and predicts a conductivity class for Cu-based MOFs from ligand SMILES. The default OH-DBT example returns a high-class score of about 0.6586. Pass `--smiles` to supply a ligand. Scores are uncalibrated and the prediction cutoff is 0.5. In the training data, conductivity strictly above 10⁻⁴ S/cm is labeled high. Values at the threshold are labeled low.
 
 ## Reproduce the current modeling workflow
 
-In a working copy, install the [full pinned dependencies](04-machine-learning/code/requirements.txt) in Python 3.7.12. The first command checks the 183 descriptors reconstructed from dataset.csv. The training command uses the provided GAN fold caches, refits the random forest, writes leave-one-out outputs, and saves the final models. Run SHAP after training has created the results.
+From the repository root in a Python 3.7.12 environment, run:
 
 ~~~text
-python 04-machine-learning/code/make_features.py --verify-dataset
-python 04-machine-learning/code/train_models.py --refit-rf
-python 04-machine-learning/code/shap_analysis.py
+python -m pip install -r 04-machine-learning/code/requirements.txt
+python 04-machine-learning/code/run_lightgbm_shap.py
 ~~~
 
-Use --regenerate-gan with the training command to retrain the GAN pools and compare the generated vectors with the provided caches. The historical LightGBM replay in 26-80sample expects original_work_set_20251028_123020.csv. The published directory currently includes the augmented training and held-out test tables.
+The script reads the 106 records in `04-machine-learning/data/work_dataset.csv` and computes 183 RDKit descriptors from ligand SMILES. Each leave-one-out fold fits imputation, scaling, and ANOVA selection on its training records, then fits LightGBM with the selected 16 descriptors. By default, `results/` contains the held-out predictions, metrics, SHAP values, descriptor rankings, and beeswarm. On the bundled dataset, leave-one-out accuracy is 82.08% (87/106) and ROC AUC is 0.8682. The prediction demo uses the model fitted on all 106 observations.
+
+Run `python 04-machine-learning/26-80sample/lightgbm_80_26.py` to replay the archived holdout checkpoint. Add `--refit` to fit on the included augmented training table. With the original 80-row training table, `--original-work-set` enables a test-set overlap check. The full historical split and augmentation script `80_26_workflow.py` requires the original input table `important_features_output.csv`.
 
 ## Database JSON field dictionary
 
@@ -198,18 +199,14 @@ Original conditions and reaction conditions allow paper-specific keys. Common ke
 
 | File | Purpose |
 | --- | --- |
-| [`data/dataset.csv`](04-machine-learning/data/dataset.csv) | The 106 selected modeling observations and measurement metadata. |
-| [`models/random_forest_core140_full106.joblib`](04-machine-learning/models/random_forest_core140_full106.joblib) | Full-fit random forest and its fitted descriptor preprocessing. |
-| [`code/common.py`](04-machine-learning/code/common.py) | Shared input validation, preprocessing, estimators and metrics. |
-| [`code/fit_rf.py`](04-machine-learning/code/fit_rf.py) | Refit one random-forest validation fold and check its archived prediction. |
-| [`code/gan.py`](04-machine-learning/code/gan.py) | Conditional GAN with early stopping and best-weight restoration. |
-| [`code/make_features.py`](04-machine-learning/code/make_features.py) | Compute RDKit descriptors from ligand SMILES. |
-| [`code/requirements.txt`](04-machine-learning/code/requirements.txt) | Pinned training and SHAP dependencies. |
-| [`code/selected106.json`](04-machine-learning/code/selected106.json) | Frozen row IDs, descriptor order and data fingerprints. |
-| [`code/shap_analysis.py`](04-machine-learning/code/shap_analysis.py) | Full-fit and held-out SHAP analysis. |
-| [`code/train_models.py`](04-machine-learning/code/train_models.py) | Leave-one-out training, metric aggregation and final-model fitting. |
-| `cache/gan_folds/heldout_*.joblib` | 106 per-fold cache files with training-only GAN vectors, retained source IDs and archived probabilities. |
-| [`cache/gan_folds/1`](04-machine-learning/cache/gan_folds/1) | Repository placeholder. The training code opens the numbered joblib caches. |
+| [`data/work_dataset.csv`](04-machine-learning/data/work_dataset.csv) | The 106 modeling observations and measurement conditions. |
+| [`models/Cu106_Final_LightGBM.joblib`](04-machine-learning/models/Cu106_Final_LightGBM.joblib) | Full-data LightGBM checkpoint with SMILES descriptor calculation and preprocessing. |
+| [`code/run_lightgbm_shap.py`](04-machine-learning/code/run_lightgbm_shap.py) | Leave-one-out evaluation and held-out SHAP using the published dataset. |
+| [`code/core140_predictor.py`](04-machine-learning/code/core140_predictor.py) | SMILES inference using the native checkpoint and preprocessing files. |
+| [`code/lightgbm.txt`](04-machine-learning/code/lightgbm.txt) | Native LightGBM model. |
+| [`code/model_metadata.json`](04-machine-learning/code/model_metadata.json) | Model version, class cutoff, and leave-one-out metrics. |
+| [`code/preprocessing16.json`](04-machine-learning/code/preprocessing16.json) | Descriptor order, imputation, and scaling parameters. |
+| [`code/requirements.txt`](04-machine-learning/code/requirements.txt) | Pinned leave-one-out and SHAP dependencies. |
 | [`26-80sample/80_26_workflow.py`](04-machine-learning/26-80sample/80_26_workflow.py) | Historical split, augmentation and classifier training code. |
 | [`26-80sample/lightgbm_80_26.py`](04-machine-learning/26-80sample/lightgbm_80_26.py) | Historical LightGBM replay and optional refit. |
 | [`26-80sample/set/augmented_work_set_20251028_123020.csv`](04-machine-learning/26-80sample/set/augmented_work_set_20251028_123020.csv) | Archived augmented training features and class labels. |
@@ -224,7 +221,7 @@ Original conditions and reaction conditions allow paper-specific keys. Common ke
 | [`ape_demo.py`](05-demo/ape_demo.py) | Offline evidence replay or optional live extraction. |
 | [`scoring_demo.py`](05-demo/scoring_demo.py) | Recompute archived scoring totals or score a synthetic example. |
 | [`database_demo.py`](05-demo/database_demo.py) | Search V3 material and measurement CSVs. |
-| [`predict_demo.py`](05-demo/predict_demo.py) | Predict from a ligand SMILES using the archived random forest. |
+| [`predict_demo.py`](05-demo/predict_demo.py) | Predict from a ligand SMILES using the final LightGBM model. |
 | [`requirements.txt`](05-demo/requirements.txt) | Minimal pinned dependencies for the prediction demo. |
 | [`ape/batch-manifest.json`](05-demo/ape/batch-manifest.json) | Synthetic source file list and domain labels. |
 | [`ape/batch-output.json`](05-demo/ape/batch-output.json) | Synthetic extraction responses in the normal batch format. |
