@@ -14,7 +14,7 @@ MOF-MinerPrompt 从金属有机框架文献抽取结构化材料记录，核对�
 | [01-ape](01-ape) | 导电、磁性、催化 MOF 的自动提示词优化、已选提示词、批处理和原文引文核对 |
 | [02-scoring](02-scoring) | 反向核验提示词，以及 GPT-4.1 和 DeepSeek-V3.2 的逐篇评测表 |
 | [03-database](03-database) | V3 压缩 JSON、可关联的材料表和测量表、12 个属性子集、数据结构和网页浏览器 |
-| [04-machine-learning](04-machine-learning) | 106 条建模数据、带早停的 GAN、训练和 SHAP、当前 RF 模型及历史 80/26 LightGBM 产物 |
+| [04-machine-learning](04-machine-learning) | 106 条建模数据、最终 LightGBM、留一验证和 SHAP 代码，以及归档的 80/26 实验 |
 | [05-demo](05-demo) | 四个命令行演示 |
 
 ## 运行演示
@@ -59,19 +59,20 @@ python -m pip install -r 05-demo/requirements.txt
 python 05-demo/predict_demo.py
 ~~~
 
-脚本复用模型保存的描述符预处理，调用仓库中的随机森林。默认示例 OH-DBT 的高导电类别分数约为 0.7465，可用 --smiles 传入自己的配体。模型面向铜基 MOF，分数未经校准。高导电类别的阈值为 1e-4 S/cm。
+脚本加载仓库中的最终 LightGBM，直接从配体 SMILES 预测铜基 MOF 的电导率类别。默认 OH-DBT 的高导类分数约为 0.6586。用 `--smiles` 传入自己的配体。模型分数未经校准，预测分界为 0.5。训练数据中，电导率严格大于 10⁻⁴ S/cm 的样本归入高导类，等于该值的样本归入低导类。
 
 ## 复现当前机器学习流程
 
-在工作副本中，用 Python 3.7.12 安装[完整依赖](04-machine-learning/code/requirements.txt)。先从 dataset.csv 重算并核对 183 个描述符，再用仓库提供的 GAN 折缓存重训 RF，输出留一结果及最终模型。训练生成结果后运行 SHAP。
+在 Python 3.7.12 环境中，从仓库根目录运行：
 
 ~~~text
-python 04-machine-learning/code/make_features.py --verify-dataset
-python 04-machine-learning/code/train_models.py --refit-rf
-python 04-machine-learning/code/shap_analysis.py
+python -m pip install -r 04-machine-learning/code/requirements.txt
+python 04-machine-learning/code/run_lightgbm_shap.py
 ~~~
 
-训练时可加 --regenerate-gan 重训生成器，并与所附折缓存对照。26-80sample 下的历史 LightGBM 回放需要 original_work_set_20251028_123020.csv。当前发布目录包含增强训练表和留出测试表。
+脚本读取 106 条样本的 `04-machine-learning/data/work_dataset.csv`，从配体 SMILES 计算 183 个 RDKit 描述符。在每个留一折中，仅用训练数据拟合缺失值填补、标准化和 ANOVA 特征筛选，再用入选的 16 个特征训练 LightGBM。默认写入 `results/`，包含逐样本预测、指标、SHAP 值、特征排名和蜂群图。该数据上的准确率为 82.08%（87/106），ROC AUC 为 0.8682。预测 demo 使用在全部 106 条数据上拟合的模型。
+
+历史实验可以用 `python 04-machine-learning/26-80sample/lightgbm_80_26.py` 回放已发布的检查点，也可加 `--refit` 用附带的增强训练表重新拟合。若有原始 80 条训练表，可用 `--original-work-set` 核对其与测试集的重叠情况。完整的历史划分和增强流程 `80_26_workflow.py` 需要独立的原始输入表 `important_features_output.csv`。
 
 ## 数据库 JSON 字段说明
 
@@ -198,18 +199,14 @@ python 04-machine-learning/code/shap_analysis.py
 
 | 文件 | 用途 |
 | --- | --- |
-| [`data/dataset.csv`](04-machine-learning/data/dataset.csv) | 入选建模的 106 条记录及测量元数据。 |
-| [`models/random_forest_core140_full106.joblib`](04-machine-learning/models/random_forest_core140_full106.joblib) | 完整数据拟合的随机森林及其配套描述符预处理。 |
-| [`code/common.py`](04-machine-learning/code/common.py) | 共用的输入校验、预处理、模型定义和指标计算。 |
-| [`code/fit_rf.py`](04-machine-learning/code/fit_rf.py) | 重训一个 RF 验证折并核对归档预测。 |
-| [`code/gan.py`](04-machine-learning/code/gan.py) | 带早停和最佳权重恢复的条件 GAN。 |
-| [`code/make_features.py`](04-machine-learning/code/make_features.py) | 从配体 SMILES 计算 RDKit 描述符。 |
-| [`code/requirements.txt`](04-machine-learning/code/requirements.txt) | 训练及 SHAP 的固定依赖版本。 |
-| [`code/selected106.json`](04-machine-learning/code/selected106.json) | 冻结的行 ID、描述符顺序和数据指纹。 |
-| [`code/shap_analysis.py`](04-machine-learning/code/shap_analysis.py) | 完整拟合及留出样本的 SHAP 分析。 |
-| [`code/train_models.py`](04-machine-learning/code/train_models.py) | 留一训练、指标汇总及最终模型拟合。 |
-| `cache/gan_folds/heldout_*.joblib` | 106 个逐折缓存，含仅由训练折生成的向量、来源 ID 及归档预测概率。 |
-| [`cache/gan_folds/1`](04-machine-learning/cache/gan_folds/1) | 仓库占位文件，训练脚本读取的是带编号的 joblib 缓存。 |
+| [`data/work_dataset.csv`](04-machine-learning/data/work_dataset.csv) | 106 条建模记录及对应的测量条件。 |
+| [`models/Cu106_Final_LightGBM.joblib`](04-machine-learning/models/Cu106_Final_LightGBM.joblib) | 完整数据拟合的 LightGBM，包含 SMILES 描述符计算和预处理。 |
+| [`code/run_lightgbm_shap.py`](04-machine-learning/code/run_lightgbm_shap.py) | 从现有数据表运行留一验证并计算样本外 SHAP。 |
+| [`code/core140_predictor.py`](04-machine-learning/code/core140_predictor.py) | 从原生模型和预处理文件进行 SMILES 推理。 |
+| [`code/lightgbm.txt`](04-machine-learning/code/lightgbm.txt) | LightGBM 原生模型文件。 |
+| [`code/model_metadata.json`](04-machine-learning/code/model_metadata.json) | 模型版本、类别阈值和留一结果。 |
+| [`code/preprocessing16.json`](04-machine-learning/code/preprocessing16.json) | 特征顺序、填补和标准化参数。 |
+| [`code/requirements.txt`](04-machine-learning/code/requirements.txt) | 留一验证与 SHAP 的固定依赖版本。 |
 | [`26-80sample/80_26_workflow.py`](04-machine-learning/26-80sample/80_26_workflow.py) | 历史划分、数据增强和分类器训练代码。 |
 | [`26-80sample/lightgbm_80_26.py`](04-machine-learning/26-80sample/lightgbm_80_26.py) | 历史 LightGBM 回放及可选重训。 |
 | [`26-80sample/set/augmented_work_set_20251028_123020.csv`](04-machine-learning/26-80sample/set/augmented_work_set_20251028_123020.csv) | 历史增强训练集特征及类别。 |
@@ -224,7 +221,7 @@ python 04-machine-learning/code/shap_analysis.py
 | [`ape_demo.py`](05-demo/ape_demo.py) | 离线证据检查回放及可选在线抽取。 |
 | [`scoring_demo.py`](05-demo/scoring_demo.py) | 复算归档评分表或评测合成示例。 |
 | [`database_demo.py`](05-demo/database_demo.py) | 检索 V3 材料和测量 CSV。 |
-| [`predict_demo.py`](05-demo/predict_demo.py) | 输入配体 SMILES 并调用归档随机森林预测。 |
+| [`predict_demo.py`](05-demo/predict_demo.py) | 用最终 LightGBM 模型直接预测配体 SMILES。 |
 | [`requirements.txt`](05-demo/requirements.txt) | 预测演示的最小固定依赖版本。 |
 | [`ape/batch-manifest.json`](05-demo/ape/batch-manifest.json) | 合成文本文件清单及领域标签。 |
 | [`ape/batch-output.json`](05-demo/ape/batch-output.json) | 使用正常批处理格式保存的合成抽取结果。 |
