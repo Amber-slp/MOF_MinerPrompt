@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""Serve the frozen Cu-MOF LightGBM using the website's existing API.
-
-Matches the complete183 ->16 training preprocessing exactly. GAN, torch,
-pandas andSHAP are not needed during inference. No fitting occurs here.
-"""
 import os
 for _key in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS']:
     os.environ.setdefault(_key,'1')
