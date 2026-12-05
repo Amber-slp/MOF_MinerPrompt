@@ -38,13 +38,13 @@ def score_example():
     from prepare_batch import pack
     from run_ape import read, score
 
-    fixture = root / "06-demo/ape"
+    fixture = Path(__file__).resolve().parent / "ape"
     manifest = read(fixture / "batch-manifest.json")
-    paper = next(p for p in pack(manifest, fixture, 14000) if p["paper_id"] == "cd-ttftb")
+    paper = next(p for p in pack(manifest, fixture, 14000) if p["paper_id"] == "demo-conductive")
     paper["gold"] = [
-        {"material": "Cd2(TTFTB)", "property": "electrical_conductivity", "value": value,
+        {"material": "Demo-Cu-1", "property": "electrical_conductivity", "value": value,
          "unit": "S/cm", "origin": "experimental", "terms": ["pellet", method]}
-        for value, method in [("2.29 × 10−6", "two-contact probe"), ("4.08 × 10−6", "four-contact probe")]
+        for value, method in [("2.0e-4", "two-contact probe"), ("3.0e-4", "four-contact probe")]
     ]
     response = next(row for row in read(fixture / "batch-output.json") if row["id"] == paper["id"])
     return score(paper, response["data"])
@@ -52,7 +52,7 @@ def score_example():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--example", action="store_true", help="Score the Cd2(TTFTB) fixture against two source annotations.")
+    parser.add_argument("--example", action="store_true", help="Score the synthetic conductive fixture.")
     args = parser.parse_args()
     result = score_example() if args.example else {name: summarize(SCORING / file) for name, file in TABLES.items()}
     print(json.dumps(result, indent=2))

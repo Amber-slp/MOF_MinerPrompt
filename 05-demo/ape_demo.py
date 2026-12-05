@@ -6,7 +6,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 APE = ROOT / "01-ape/multi-domain"
-FIXTURE = ROOT / "06-demo/ape"
+FIXTURE = Path(__file__).resolve().parent / "ape"
 
 
 def main():
