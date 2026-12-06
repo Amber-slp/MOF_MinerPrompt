@@ -5,7 +5,7 @@
 MOF-MinerPrompt extracts structured material records from MOF literature, checks extraction evidence, publishes a searchable MOF database, and predicts conductivity classes for Cu-based MOFs from ligand descriptors.
 To use the online tools, visit [SimLDQM.cn](https://simldqm.cn/).
 
-For copyright reasons, the original literature test materials are withheld. 
+For copyright reasons, the original literature test materials are withheld.
 
 ## Repository contents
 
@@ -59,7 +59,7 @@ python -m pip install -r 05-demo/requirements.txt
 python 05-demo/predict_demo.py
 ~~~
 
-The demo loads the bundled final LightGBM model and predicts a conductivity class for Cu-based MOFs from ligand SMILES. The default OH-DBT example returns a high-class score of about 0.6586. Pass `--smiles` to supply a ligand. Scores are uncalibrated and the prediction cutoff is 0.5. In the training data, conductivity strictly above 10⁻⁴ S/cm is labeled high. Values at the threshold are labeled low.
+The demo loads the bundled native LightGBM model and preprocessing files and predicts a conductivity class for Cu-based MOFs from ligand SMILES. The default OH-DBT example returns a high-class score of about 0.6586. Pass `--smiles` to supply a ligand. Scores are uncalibrated and the prediction cutoff is 0.5. In the training data, conductivity strictly above 10⁻⁴ S/cm is labeled high. Values at the threshold are labeled low. Use the dependencies in `04-machine-learning/code/requirements.txt` to load the separately bundled Joblib checkpoint directly.
 
 ## Reproduce the current modeling workflow
 
@@ -72,7 +72,7 @@ python 04-machine-learning/code/run_lightgbm_shap.py
 
 The script reads the 106 records in `04-machine-learning/data/work_dataset.csv` and computes 183 RDKit descriptors from ligand SMILES. Each leave-one-out fold fits imputation, scaling, and ANOVA selection on its training records, then fits LightGBM with the selected 16 descriptors. By default, `results/` contains the held-out predictions, metrics, SHAP values, descriptor rankings, and beeswarm. On the bundled dataset, leave-one-out accuracy is 82.08% (87/106) and ROC AUC is 0.8682. The prediction demo uses the model fitted on all 106 observations.
 
-Run `python 04-machine-learning/26-80sample/lightgbm_80_26.py` to replay the archived holdout checkpoint. Add `--refit` to fit on the included augmented training table. With the original 80-row training table, `--original-work-set` enables a test-set overlap check. The full historical split and augmentation script `80_26_workflow.py` requires the original input table `important_features_output.csv`.
+Run `python 04-machine-learning/26-80sample/lightgbm_80_26.py` to evaluate the archived classifier on the included 26-row test table. Add `--refit` to train the classifier on the included 200-row augmented training table before evaluation. Both modes reproduce 21 correct predictions out of 26. One test row has an exact feature-vector match in the augmented training table, which limits the interpretation of this historical benchmark.
 
 ## Database JSON field dictionary
 
@@ -177,7 +177,7 @@ Original conditions and reaction conditions allow paper-specific keys. Common ke
 | [`catalog.js`](03-database/catalog.js) | Bundled catalog and release metadata read by the browser. |
 | [`browse.js`](03-database/browse.js) | Search, filters, pagination and rendering. |
 | [`styles.css`](03-database/styles.css) | Styles for the static browser. |
-| [`manifest.json`](03-database/manifest.json) | Public release version, row counts, database checksum and subset download paths. |
+| [`manifest.json`](03-database/manifest.json) | Public release version, row counts, and subset download paths. |
 | [`data/database-v3.json.gz`](03-database/data/database-v3.json.gz) | Full compressed V3 snapshot. |
 | [`data/database.schema.json`](03-database/data/database.schema.json) | JSON Schema for the snapshot structure and selected fields. |
 | [`data/materials.csv`](03-database/data/materials.csv) | Flat table with one row per material record. |
@@ -207,7 +207,6 @@ Original conditions and reaction conditions allow paper-specific keys. Common ke
 | [`code/model_metadata.json`](04-machine-learning/code/model_metadata.json) | Model version, class cutoff, and leave-one-out metrics. |
 | [`code/preprocessing16.json`](04-machine-learning/code/preprocessing16.json) | Descriptor order, imputation, and scaling parameters. |
 | [`code/requirements.txt`](04-machine-learning/code/requirements.txt) | Pinned leave-one-out and SHAP dependencies. |
-| [`26-80sample/80_26_workflow.py`](04-machine-learning/26-80sample/80_26_workflow.py) | Historical split, augmentation and classifier training code. |
 | [`26-80sample/lightgbm_80_26.py`](04-machine-learning/26-80sample/lightgbm_80_26.py) | Historical LightGBM replay and optional refit. |
 | [`26-80sample/set/augmented_work_set_20251028_123020.csv`](04-machine-learning/26-80sample/set/augmented_work_set_20251028_123020.csv) | Archived augmented training features and class labels. |
 | [`26-80sample/set/test_set_20251028_123020.csv`](04-machine-learning/26-80sample/set/test_set_20251028_123020.csv) | Archived fixed 26-record test features and labels. |
