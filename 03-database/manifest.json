@@ -1,1 +1,83 @@
-
+{
+  "version": "3.0",
+  "release": "20261129-v3-01",
+  "materials": 17192,
+  "measurements": 78427,
+  "csv_measurements": 78432,
+  "parsed_measurements": 78432,
+  "subset_measurements": 32146,
+  "subsets": [
+    {
+      "name": "Electrical conductivity",
+      "file": "subset/01_electrical_conductivity.json",
+      "measurements": 8593,
+      "materials": 4250
+    },
+    {
+      "name": "Surface area",
+      "file": "subset/02_surface_area.json",
+      "measurements": 4872,
+      "materials": 4276
+    },
+    {
+      "name": "Specific capacity",
+      "file": "subset/03_specific_capacity.json",
+      "measurements": 4058,
+      "materials": 1461
+    },
+    {
+      "name": "Specific capacitance",
+      "file": "subset/04_specific_capacitance.json",
+      "measurements": 2920,
+      "materials": 1383
+    },
+    {
+      "name": "Pore size",
+      "file": "subset/05_pore_size.json",
+      "measurements": 2126,
+      "materials": 1871
+    },
+    {
+      "name": "Overpotential",
+      "file": "subset/06_overpotential.json",
+      "measurements": 2038,
+      "materials": 1313
+    },
+    {
+      "name": "Pore volume",
+      "file": "subset/07_pore_volume.json",
+      "measurements": 1657,
+      "materials": 1367
+    },
+    {
+      "name": "Charge-transfer resistance",
+      "file": "subset/08_charge_transfer_resistance.json",
+      "measurements": 1629,
+      "materials": 1323
+    },
+    {
+      "name": "Activation energy",
+      "file": "subset/09_activation_energy.json",
+      "measurements": 1373,
+      "materials": 1046
+    },
+    {
+      "name": "Tafel slope",
+      "file": "subset/10_tafel_slope.json",
+      "measurements": 1335,
+      "materials": 1114
+    },
+    {
+      "name": "Band gap",
+      "file": "subset/11_band_gap.json",
+      "measurements": 1064,
+      "materials": 840
+    },
+    {
+      "name": "Energy density",
+      "file": "subset/12_energy_density.json",
+      "measurements": 481,
+      "materials": 351
+    }
+  ]
+}
