@@ -28,6 +28,5 @@
   "probability_cutoff": 0.5,
   "gan": false,
   "loo_accuracy": 0.8207547169811321,
-  "loo_auc": 0.8682170542635658,
-  "exported_estimator_sha256": "00b20f7be3a57151717943f10d68466c6c610261019970ecc0da392bb9799135"
+  "loo_auc": 0.8682170542635658
 }

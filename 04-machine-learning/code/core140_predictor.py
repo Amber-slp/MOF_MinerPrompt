@@ -1,7 +1,7 @@
 import os
 for _key in ['OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS']:
     os.environ.setdefault(_key,'1')
-import argparse,json,sys,types,hashlib
+import argparse,json,sys,types
 from pathlib import Path
 from functools import lru_cache
 import numpy as np
@@ -25,12 +25,19 @@ class Core140Predictor:
         self.info=json.loads((self.directory/'model_metadata.json').read_text(encoding='utf-8'))
         self.preprocessing=json.loads((self.directory/'preprocessing16.json').read_text(encoding='utf-8'))
         model_path=self.directory/'lightgbm.txt'
-        assert hashlib.sha256(model_path.read_bytes()).hexdigest()==self.info['exported_estimator_sha256']
         self.model=Booster(model_file=str(model_path))
         self.names=self.preprocessing['feature_names'];self.medians=np.array(self.preprocessing['medians'])
         self.means=np.array(self.preprocessing['means']);self.scales=np.array(self.preprocessing['scales'])
-        assert len(self.names)==16 and self.model.num_feature()==16 and self.model.num_model_per_iteration()==1
-        assert np.isfinite(self.medians).all() and np.isfinite(self.means).all() and (self.scales>0).all()
+        expected_features = 16
+        objective = self.model.dump_model()["objective"].split()[0]
+        if (len(self.names) != expected_features or self.names != self.info["feature_names"]
+                or self.model.num_feature() != expected_features or objective != "binary"):
+            raise ValueError("The bundled LightGBM model does not match its feature metadata.")
+        for values in (self.medians, self.means, self.scales):
+            if values.shape != (expected_features,) or not np.isfinite(values).all():
+                raise ValueError("The bundled preprocessing statistics are invalid.")
+        if (self.scales <= 0).any():
+            raise ValueError("The bundled preprocessing scales must be positive.")
 
     def features(self,smiles):
         mol=Chem.MolFromSmiles(smiles)
