@@ -59,7 +59,7 @@ python -m pip install -r 05-demo/requirements.txt
 python 05-demo/predict_demo.py
 ~~~
 
-脚本加载仓库中的最终 LightGBM，直接从配体 SMILES 预测铜基 MOF 的电导率类别。默认 OH-DBT 的高导类分数约为 0.6586。用 `--smiles` 传入自己的配体。模型分数未经校准，预测分界为 0.5。训练数据中，电导率严格大于 10⁻⁴ S/cm 的样本归入高导类，等于该值的样本归入低导类。
+脚本加载仓库中的最终 LightGBM，直接从配体 SMILES 预测铜基 MOF 的电导率类别。默认 OH-DBT 的高导类分数约为 0.6586。用 `--smiles` 传入自己的配体。模型分数未经校准，预测分界为 0.5。训练数据中，电导率严格大于 10⁻⁴ S/cm 的样本归入高导类，等于该值的样本归入低导类。 如需直接加载另附的 Joblib 检查点，请安装 `04-machine-learning/code/requirements.txt` 中的依赖。
 
 ## 复现当前机器学习流程
 
@@ -72,7 +72,7 @@ python 04-machine-learning/code/run_lightgbm_shap.py
 
 脚本读取 106 条样本的 `04-machine-learning/data/work_dataset.csv`，从配体 SMILES 计算 183 个 RDKit 描述符。在每个留一折中，仅用训练数据拟合缺失值填补、标准化和 ANOVA 特征筛选，再用入选的 16 个特征训练 LightGBM。默认写入 `results/`，包含逐样本预测、指标、SHAP 值、特征排名和蜂群图。该数据上的准确率为 82.08%（87/106），ROC AUC 为 0.8682。预测 demo 使用在全部 106 条数据上拟合的模型。
 
-历史实验可以用 `python 04-machine-learning/26-80sample/lightgbm_80_26.py` 回放已发布的检查点，也可加 `--refit` 用附带的增强训练表重新拟合。若有原始 80 条训练表，可用 `--original-work-set` 核对其与测试集的重叠情况。完整的历史划分和增强流程 `80_26_workflow.py` 需要独立的原始输入表 `important_features_output.csv`。
+运行 `python 04-machine-learning/26-80sample/lightgbm_80_26.py`，可用随附的 26 条测试记录回放历史分类器。加 `--refit` 则先用随附的 200 条增强训练记录拟合分类器，再评估。两种模式均预测正确 21 条。测试表有 1 条记录的特征向量与增强训练表完全相同，解读这一历史基准时应考虑这处重叠。
 
 ## 数据库 JSON 字段说明
 
@@ -177,7 +177,7 @@ python 04-machine-learning/code/run_lightgbm_shap.py
 | [`catalog.js`](03-database/catalog.js) | 网页读取的预生成目录及发布元数据。 |
 | [`browse.js`](03-database/browse.js) | 搜索、筛选、分页和渲染逻辑。 |
 | [`styles.css`](03-database/styles.css) | 静态检索页面的样式。 |
-| [`manifest.json`](03-database/manifest.json) | 公开版本号、记录数、数据库校验值及子集下载路径。 |
+| [`manifest.json`](03-database/manifest.json) | 公开版本号、记录数、以及子集下载路径。 |
 | [`data/database-v3.json.gz`](03-database/data/database-v3.json.gz) | 压缩后的完整 V3 库。 |
 | [`data/database.schema.json`](03-database/data/database.schema.json) | 快照结构和部分字段的 JSON Schema。 |
 | [`data/materials.csv`](03-database/data/materials.csv) | 每条材料记录一行的平面表。 |
@@ -207,7 +207,6 @@ python 04-machine-learning/code/run_lightgbm_shap.py
 | [`code/model_metadata.json`](04-machine-learning/code/model_metadata.json) | 模型版本、类别阈值和留一结果。 |
 | [`code/preprocessing16.json`](04-machine-learning/code/preprocessing16.json) | 特征顺序、填补和标准化参数。 |
 | [`code/requirements.txt`](04-machine-learning/code/requirements.txt) | 留一验证与 SHAP 的固定依赖版本。 |
-| [`26-80sample/80_26_workflow.py`](04-machine-learning/26-80sample/80_26_workflow.py) | 历史划分、数据增强和分类器训练代码。 |
 | [`26-80sample/lightgbm_80_26.py`](04-machine-learning/26-80sample/lightgbm_80_26.py) | 历史 LightGBM 回放及可选重训。 |
 | [`26-80sample/set/augmented_work_set_20251028_123020.csv`](04-machine-learning/26-80sample/set/augmented_work_set_20251028_123020.csv) | 历史增强训练集特征及类别。 |
 | [`26-80sample/set/test_set_20251028_123020.csv`](04-machine-learning/26-80sample/set/test_set_20251028_123020.csv) | 历史固定 26 条测试集的特征及类别。 |
