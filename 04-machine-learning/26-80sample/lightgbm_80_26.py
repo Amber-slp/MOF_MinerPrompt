@@ -22,18 +22,17 @@ def main():
         estimator = next(item for item in obj.values() if hasattr(item, "predict"))
     target = "conductivity_class"
     test = pd.read_csv(HERE / "set/test_set_20251028_123020.csv")
-    train = pd.read_csv(HERE / "set/original_work_set_20251028_123020.csv")
+    train = pd.read_csv(HERE / "set/augmented_work_set_20251028_123020.csv")
     features = test.columns.drop(target).tolist()
     assert len(features) == metadata["feature_count"] == 48
     positional = ["Column_" + str(i) for i in range(len(features))]
     assert estimator.feature_name_ in (features, positional)
     # The published checkpoint has positional column names. Use the public CSV order.
-    assert len(train) == 80 and len(test) == 26
+    if len(train) != 200 or len(test) != 26 or train.columns.drop(target).tolist() != features:
+        raise ValueError("Expected the published 200-row training and 26-row test tables with matching feature order.")
     encoder = LabelEncoder().fit(train[target])
     if args.refit:
-        augmented = pd.read_csv(HERE / "set/augmented_work_set_20251028_123020.csv")
-        assert len(augmented) == 200 and augmented.columns.drop(target).tolist() == features
-        estimator = clone(estimator).fit(augmented[features].to_numpy(), encoder.transform(augmented[target]))
+        estimator = clone(estimator).fit(train[features].to_numpy(), encoder.transform(train[target]))
     predicted = estimator.predict(test[features].to_numpy())
     assert estimator.classes_.tolist() == list(range(len(encoder.classes_)))
     predicted = encoder.inverse_transform(predicted)
@@ -44,7 +43,7 @@ def main():
                           archived_metadata_accuracy=metadata["accuracy"],
                           accuracy_matches_metadata=abs(correct / len(test) - metadata["accuracy"]) < 1e-12,
                           model_uses_generic_feature_names=estimator.feature_name_ == positional,
-                          exact_test_rows_with_training_feature_overlap=overlap), indent=2))
+                          exact_test_rows_with_augmented_training_feature_overlap=overlap), indent=2))
 
 
 if __name__ == "__main__":
