@@ -1,6 +1,5 @@
 """Pack Markdown or text from a paper list into evidence-addressable API batches."""
 import argparse
-import hashlib
 import re
 from pathlib import Path
 from run_ape import DOMAINS, read, save
@@ -46,10 +45,8 @@ def pack(documents, directory, limit):
         entries += [(f"si{i}", source) for i, source in enumerate(paper.get("si", []), 1)]
         for prefix, filename in entries:
             source = directory / filename
-            raw = source.read_bytes()
-            text = raw.decode("utf-8-sig")
-            sources.append({"source": filename, "section": prefix,
-                            "sha256": hashlib.sha256(raw).hexdigest()})
+            text = source.read_text(encoding="utf-8-sig")
+            sources.append({"source": filename, "section": prefix})
             blocks = source_blocks(text, prefix, limit // 2)
             if not blocks:
                 raise ValueError(f"Empty source {filename}")
