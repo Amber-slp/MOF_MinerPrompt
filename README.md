@@ -48,7 +48,7 @@ The archived tables use a separate [reverse-verification prompt](02-scoring/prom
 python 05-demo/database_demo.py --query "Ni3(HITP)2" --property "electrical conductivity" --limit 3
 ~~~
 
-The example searches names, formulae, article titles, and DOIs, then joins observations by record_id. Results include the reported values, original units, conditions, DOI, and source citation. The V3 snapshot contains 17,192 material records and the CSV export contains 78,432 measurement rows. Open [03-database/index.html](03-database/index.html) locally for the interactive browser.
+The example searches names, formulae, article titles, and DOIs, then joins observations by record_id. Results include the reported values, original units, conditions, DOI, and source citation. The V3 snapshot contains 17,192 material records and 78,432 measurements. The browser and CSV export use the same measurement total. Open [03-database/index.html](03-database/index.html) locally for the interactive browser.
 
 ### 4. Conductivity prediction
 
@@ -70,7 +70,7 @@ python -m pip install -r 04-machine-learning/code/requirements.txt
 python 04-machine-learning/code/run_lightgbm_shap.py
 ~~~
 
-The script reads the 106 records in `04-machine-learning/data/work_dataset.csv` and computes 183 RDKit descriptors from ligand SMILES. Each leave-one-out fold fits imputation, scaling, and ANOVA selection on its training records, then fits LightGBM with the selected 16 descriptors. By default, `results/` contains the held-out predictions, metrics, SHAP values, descriptor rankings, and beeswarm. On the bundled dataset, leave-one-out accuracy is 82.08% (87/106) and ROC AUC is 0.8682. The prediction demo uses the model fitted on all 106 observations.
+The script reads the 106 records in `04-machine-learning/data/work_dataset.csv` and computes 183 RDKit descriptors from ligand SMILES. Each leave-one-out fold fits imputation, scaling, and ANOVA selection on its training records, then fits LightGBM with the selected 16 descriptors. By default, `results/` contains the held-out predictions, metrics, SHAP values, descriptor rankings, and beeswarm. On the bundled dataset, leave-one-out accuracy is 82.08% (87/106) and ROC AUC is 0.8682. The prediction demo uses the model fitted on all 106 observations. The reported performance comes from internal leave-one-out validation on those 106 observations. Independent external performance is unestablished.
 
 Run `python 04-machine-learning/26-80sample/lightgbm_80_26.py` to evaluate the archived classifier on the included 26-row test table. Add `--refit` to train the classifier on the included 200-row augmented training table before evaluation. Both modes reproduce 21 correct predictions out of 26. One test row has an exact feature-vector match in the augmented training table, which limits the interpretation of this historical benchmark.
 
@@ -115,12 +115,11 @@ The [V3 database](03-database/data/database-v3.json.gz) contains a `records` arr
 | Field | Meaning |
 | --- | --- |
 | `properties[].name`, `properties[].kind`, `properties[].conductivity_kind` | Property label and optional property or conduction categories. |
-| `properties[].values` | Usually an array of measurement objects. A few legacy entries use a single object. |
+| `properties[].values` | Array of measurement objects. |
 | `properties[].values[].value`, `properties[].values[].unit` | Measurement value and original unit. The value is typically text and can retain a bound, such as `<1e-10`. |
 | `properties[].values[].conditions`, `properties[].values[].test_conditions_round3` | Original test conditions and supplemental Round 3 test metadata. The original field may hold an object, array, or text. |
 | `properties[].values[].origin`, `properties[].values[].method`, `properties[].values[].functional`, `properties[].values[].value_range` | Optional reported provenance and method details, computational functional, and range. |
 | `properties[].values[].name`, `properties[].values[].values` | Nested property label and measurements retained in some legacy structures. |
-| `properties[].value`, `properties[].unit`, `properties[].conditions` | Legacy direct-value representation. |
 | `properties[].synthesis_method`, `properties[].reaction_conditions`, `properties[].raw_materials`, `properties[].composition_structure`, `properties[].application`, `properties[].advantage` | Record-level information that sometimes occurs within a legacy property object. |
 
 Original conditions and reaction conditions allow paper-specific keys. Common keys include temperature, solvent, pressure, test method, and electrolyte. The observed keys in `test_conditions_round3` are listed below.

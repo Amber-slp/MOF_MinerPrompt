@@ -48,7 +48,7 @@ python 05-demo/scoring_demo.py --example
 python 05-demo/database_demo.py --query "Ni3(HITP)2" --property "electrical conductivity" --limit 3
 ~~~
 
-可以按材料名、化学式、论文题名或 DOI 检索。示例通过 record_id 关联测量，返回原始数值、单位、条件、DOI。V3 包含 17,192 条材料记录，CSV 导出包含 78,432 条测量记录。也可以直接打开本地网页检索。[数据库浏览器](03-database/index.html)
+可以按材料名、化学式、论文题名或 DOI 检索。示例通过 record_id 关联测量，返回原始数值、单位、条件、DOI。V3 包含 17,192 条材料记录和 78,432 条测量记录。JSON 快照、网页和 CSV 导出的测量总数一致。也可以直接打开本地网页检索。[数据库浏览器](03-database/index.html)
 
 ### 4. 电导率预测
 
@@ -70,7 +70,7 @@ python -m pip install -r 04-machine-learning/code/requirements.txt
 python 04-machine-learning/code/run_lightgbm_shap.py
 ~~~
 
-脚本读取 106 条样本的 `04-machine-learning/data/work_dataset.csv`，从配体 SMILES 计算 183 个 RDKit 描述符。在每个留一折中，仅用训练数据拟合缺失值填补、标准化和 ANOVA 特征筛选，再用入选的 16 个特征训练 LightGBM。默认写入 `results/`，包含逐样本预测、指标、SHAP 值、特征排名和蜂群图。该数据上的准确率为 82.08%（87/106），ROC AUC 为 0.8682。预测 demo 使用在全部 106 条数据上拟合的模型。
+脚本读取 106 条样本的 `04-machine-learning/data/work_dataset.csv`，从配体 SMILES 计算 183 个 RDKit 描述符。在每个留一折中，仅用训练数据拟合缺失值填补、标准化和 ANOVA 特征筛选，再用入选的 16 个特征训练 LightGBM。默认写入 `results/`，包含逐样本预测、指标、SHAP 值、特征排名和蜂群图。该数据上的准确率为 82.08%（87/106），ROC AUC 为 0.8682。预测 demo 使用在全部 106 条数据上拟合的模型。上述性能来自这 106 条数据的内部留一验证，独立外部验证的性能尚未确立。
 
 运行 `python 04-machine-learning/26-80sample/lightgbm_80_26.py`，可用随附的 26 条测试记录回放历史分类器。加 `--refit` 则先用随附的 200 条增强训练记录拟合分类器，再评估。两种模式均预测正确 21 条。测试表有 1 条记录的特征向量与增强训练表完全相同，解读这一历史基准时应考虑这处重叠。
 
@@ -115,12 +115,11 @@ python 04-machine-learning/code/run_lightgbm_shap.py
 | 字段 | 说明 |
 | --- | --- |
 | `properties[].name`, `properties[].kind`, `properties[].conductivity_kind` | 属性名称及可选的属性类别或导电类型。 |
-| `properties[].values` | 一般是测量对象数组，少数历史条目使用单个对象。 |
+| `properties[].values` | 测量对象数组。 |
 | `properties[].values[].value`, `properties[].values[].unit` | 测量值及原始单位。数值通常以文本保存，可保留 `<1e-10` 之类的上限。 |
 | `properties[].values[].conditions`, `properties[].values[].test_conditions_round3` | 原始测试条件和第三轮补充的测试信息。原始字段可能是对象、数组或文本。 |
 | `properties[].values[].origin`, `properties[].values[].method`, `properties[].values[].functional`, `properties[].values[].value_range` | 可选的测量来源、方法细节、计算泛函和取值范围。 |
 | `properties[].values[].name`, `properties[].values[].values` | 少数旧结构中保留的嵌套属性名称和测量。 |
-| `properties[].value`, `properties[].unit`, `properties[].conditions` | 旧数据直接在属性对象层保存数值、单位及条件的表示方式。 |
 | `properties[].synthesis_method`, `properties[].reaction_conditions`, `properties[].raw_materials`, `properties[].composition_structure`, `properties[].application`, `properties[].advantage` | 少量历史记录将合成、反应条件、原料、组成、用途和优势放在属性对象内。 |
 
 原始测试条件和反应条件保留各论文自有的字段。常见字段包括温度、溶剂、压力、测试方法及电解质。`test_conditions_round3` 实际出现的字段列在下方。
