@@ -26,4 +26,6 @@ Create a JSON array with one object per paper. Use unique `id` values and a supp
 python 01-ape/multi-domain/run_ape.py optimize --input my-annotations.json --output run/ape-optimization --domain conductive --rounds 2 --repeats 2
 ```
 
-The workflow extracts the development papers with the seed prompt, passes field discrepancies to the prompt generator, and scores its candidates on the development set. It evaluates the selected candidate on the holdout set and saves the selected prompt and evaluation results in the output directory.
+The workflow extracts the development papers with the seed prompt, passes field discrepancies to the prompt generator, and scores its candidates on the development set. It evaluates the selected candidate on the holdout set and saves the selected prompt and evaluation results in the output directory. Use `--rounds 0` to evaluate the seed on both sets with the extractor alone.
+
+F1 matches annotated properties one-to-one and counts unmatched predictions for those properties as false positives. A measurement outside the annotated properties also counts as a false positive when its reference is invalid or the cited text lacks the reported value. The evidence check verifies quotation and value presence. Assessing whether the quotation supports the full meaning of an unannotated claim requires manual review.
