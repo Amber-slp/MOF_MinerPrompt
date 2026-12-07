@@ -2,9 +2,7 @@
   "version": "3.0",
   "release": "20261129-v3-01",
   "materials": 17192,
-  "measurements": 78427,
-  "csv_measurements": 78432,
-  "parsed_measurements": 78432,
+  "measurements": 78432,
   "subset_measurements": 32146,
   "subsets": [
     {
