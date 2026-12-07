@@ -190,12 +190,33 @@ def evidence_ok(item, blocks):
     )
 
 
+def measurement_evidence_ok(item, blocks):
+    if not evidence_ok(item, blocks):
+        return False
+    value = str(item["value"]).strip()
+    if not value:
+        return False
+    number = r"[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+|\s*[\u00d7x]\s*10\s*\^?\s*[+-]?\d+)?"
+    expected = value_key(value)
+    for ref in item["evidence"]:
+        quote = plain(ref["quote"])
+        quote = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", quote)
+        if isinstance(expected, Decimal):
+            if any(value_key(token.group()) == expected
+                   for token in re.finditer(r"(?<![\w.])" + number + r"(?![\d.])", quote, re.I)):
+                return True
+        elif term_found(value, quote):
+            return True
+    return False
+
+
 def score(paper, data):
     blocks = {b["block_id"]: words(b["text"]) for b in paper["blocks"]}
     materials = data["materials"]
     gold = paper.get("gold", [])
     claims = [m for m in materials]
     outputs = []
+    unsupported = []
     targets = {g["property"] for g in gold}
     for material in materials:
         for field, key in (("measurements", "property"), ("facts", "field")):
@@ -203,11 +224,18 @@ def score(paper, data):
                 claims.append(item)
                 prop = re.sub(r"[ -]+", "_", item[key].lower())
                 prop = ALIASES.get(prop, prop)
+                claim = {**item, "property": prop, "material": material["name"]}
                 if prop in targets:
-                    outputs.append({**item, "property": prop, "material": material["name"]})
-    invalid_evidence = sum(not evidence_ok(item, blocks) for item in claims)
+                    outputs.append(claim)
+                elif field == "measurements" and not measurement_evidence_ok(item, blocks):
+                    unsupported.append(claim)
+    evidence_metrics = {
+        "claims": len(claims),
+        "invalid_evidence": sum(not evidence_ok(item, blocks) for item in claims),
+        "unsupported_measurements": len(unsupported),
+    }
     if not gold:
-        return {"claims": len(claims), "invalid_evidence": invalid_evidence}
+        return evidence_metrics
 
     def matches(expected, actual):
         context = json.dumps(actual.get("conditions", {}), ensure_ascii=False)
@@ -238,11 +266,13 @@ def score(paper, data):
         else:
             remain.pop(index)
     matched = len(gold) - len(missed)
+    predicted = len(outputs) + len(unsupported)
     return {
+        **evidence_metrics,
         "gold": len(gold), "predicted_scoped": len(outputs), "matched": matched,
-        "f1": round(200 * matched / (len(gold) + len(outputs)), 2),
-        "claims": len(claims), "invalid_evidence": invalid_evidence,
-        "missing": missed, "unexpected": remain,
+        "false_positives": predicted - matched,
+        "f1": round(200 * matched / (len(gold) + predicted), 2),
+        "missing": missed, "unexpected": remain + unsupported,
     }
 
 
@@ -267,7 +297,8 @@ def extract(client, args, prompt, paper, repeat):
 def summarize(results):
     metrics = [row.get("metrics", {}) for row in results]
     return {key: sum(row.get(key, 0) for row in metrics) for key in
-            ("gold", "predicted_scoped", "matched", "claims", "invalid_evidence")}
+            ("gold", "predicted_scoped", "matched", "false_positives", "claims",
+             "invalid_evidence", "unsupported_measurements")}
 
 
 def rank(results):
@@ -321,7 +352,7 @@ def optimize_domain(client, args, papers, domain):
             candidates.append({"epoch": epoch, "results": results, "counts": summarize(results)})
             save(output / "optimization.json", candidates)
             print(domain, "candidate", epoch, "development", summarize(results), flush=True)
-            if epoch > 0 and (best is None or rank(results) > best[0]):
+            if (epoch > 0 or args.rounds == 0) and (best is None or rank(results) > best[0]):
                 best = (rank(results), epoch, prompt, results)
             if epoch == args.rounds or (epoch > 0 and min(rank(results)[:1]) == 100
                                          and not summarize(results)["invalid_evidence"]):
@@ -356,12 +387,14 @@ def main():
     cli.add_argument("--extractor", default="deepseek-flash")
     cli.add_argument("--thinking", choices=("enabled", "disabled"), default="disabled")
     cli.add_argument("--workers", type=int, default=4)
-    cli.add_argument("--rounds", type=int, default=2)
+    cli.add_argument("--rounds", type=int, default=2, help="Number of prompt revisions. Use 0 to evaluate the seed.")
     cli.add_argument("--repeats", type=int, default=2)
     cli.add_argument("--extraction-tokens", type=int, default=10000)
     args = cli.parse_args()
-    if min(args.workers, args.rounds, args.repeats, args.extraction_tokens) < 1:
-        cli.error("workers, rounds, repeats and extraction tokens must be positive")
+    if min(args.workers, args.repeats, args.extraction_tokens) < 1:
+        cli.error("workers, repeats and extraction tokens must be positive")
+    if args.rounds < 0:
+        cli.error("rounds must be nonnegative")
     papers = read(args.input)
     if not isinstance(papers, list) or not papers:
         cli.error("input must contain a nonempty array of papers")
