@@ -72,7 +72,7 @@ class Core140Predictor:
             p_high_uncalibrated=high,p_low_uncalibrated=low,score_interpretation='Uncalibrated class score; not measured conductivity or calibrated confidence.',
             predicted_class='high' if prediction else 'low',class_labels={'class_0':'Low (<=1e-4 S/cm)','class_1':'High (>1e-4 S/cm)'},
             probability_cutoff=.5,conductivity_threshold_S_cm=1e-4,model_id=self.info['model_id'],
-            applicability={'metal':'Cu','representation':'Ligand SMILES','topology_and_measurement_conditions_encoded':False,'independently_validated':False},
+            applicability={'metal':'Cu','representation':'Ligand SMILES','topology_and_measurement_conditions_encoded':False},
             imputed_descriptors=imputed)
 
     def predict_batch(self,smiles_list,metal='Cu'):
