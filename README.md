@@ -58,7 +58,7 @@ python -m pip install -r 05-demo/requirements.txt
 python 05-demo/predict_demo.py
 ~~~
 
-The demo loads the bundled native LightGBM model and preprocessing files and predicts a conductivity class for Cu-based MOFs from ligand SMILES. The default OH-DBT example returns a high-class score of about 0.6586. Pass `--smiles` to supply a ligand. Scores are uncalibrated and the prediction cutoff is 0.5. In the training data, conductivity strictly above 10⁻⁴ S/cm is labeled high. Values at the threshold are labeled low. Use the dependencies in `04-machine-learning/code/requirements.txt` to load the separately bundled Joblib checkpoint directly.
+The demo loads the bundled native LightGBM model and preprocessing files and predicts a conductivity class for Cu-based MOFs from ligand SMILES. Pass `--smiles` to supply a ligand. Scores are uncalibrated and the prediction cutoff is 0.5. In the training data, conductivity strictly above 10⁻⁴ S/cm is labeled high. Values at the threshold are labeled low. Use the dependencies in `04-machine-learning/code/requirements.txt` to load the separately bundled Joblib checkpoint directly.
 
 ## Reproduce the current modeling workflow
 
