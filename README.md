@@ -5,7 +5,6 @@
 MOF-MinerPrompt extracts structured material records from MOF literature, checks extraction evidence, publishes a searchable MOF database, and predicts conductivity classes for Cu-based MOFs from ligand descriptors.
 To use the online tools, visit [SimLDQM.cn](https://simldqm.cn/).
 
-For copyright reasons, the original literature test materials are withheld.
 
 ## Repository contents
 
