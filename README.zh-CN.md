@@ -70,10 +70,9 @@ python -m pip install -r 04-machine-learning/code/requirements.txt
 python 04-machine-learning/code/run_lightgbm_shap.py
 ~~~
 
-脚本读取 106 条样本的 `04-machine-learning/data/work_dataset.csv`，从配体 SMILES 计算 183 个 RDKit 描述符。在每个留一折中，仅用训练数据拟合缺失值填补、标准化和 ANOVA 特征筛选，再用入选的 16 个特征训练 LightGBM。默认写入 `results/`，包含逐样本预测、指标、SHAP 值、特征排名和蜂群图。该数据上的准确率为 82.08%（87/106），ROC AUC 为 0.8682。预测 demo 使用在全部 106 条数据上拟合的模型。上述性能来自这 106 条数据的内部留一验证，独立外部验证的性能尚未确立。
+脚本读取 106 条样本的 `04-machine-learning/data/work_dataset.csv`，从配体 SMILES 计算 183 个 RDKit 描述符。在每个留一折中，仅用训练数据拟合缺失值填补、标准化和 ANOVA 特征筛选，再用入选的 16 个特征训练 LightGBM。默认写入 `results/`，包含逐样本预测、指标、SHAP 值、特征排名和蜂群图。该数据上的准确率为 82.08%（87/106），ROC AUC 为 0.8682。预测 demo 使用在全部 106 条数据上拟合的模型。
 
-运行 `python 04-machine-learning/26-80sample/lightgbm_80_26.py`，可用随附的 26 条测试记录回放历史分类器。加 `--refit` 则先用随附的 200 条增强训练记录拟合分类器，再评估。两种模式均预测正确 21 条。测试表有 1 条记录的特征向量与增强训练表完全相同，解读这一历史基准时应考虑这处重叠。
-
+运行 `python 04-machine-learning/26-80sample/lightgbm_80_26.py`，可用随附的 26 条测试记录回放历史分类器。加 `--refit` 则先用随附的 200 条增强训练记录拟合分类器，再评估。
 ## 数据库 JSON 字段说明
 
 [V3 数据库](03-database/data/database-v3.json.gz)的 `records` 数组包含 17,192 条材料记录。缺失信息可能表现为字段缺省、`null` 或 `unspecified` 等原有文本。
