@@ -65,9 +65,6 @@ def main():
     args = parser.parse_args()
     result = audit(read(args.input), read(args.extractions))
     save(args.output, result)
-    for paper in result:
-        print(paper["paper_id"], len(paper["segments"]), "segments;",
-              len(paper["review_items"]), "evidence review items")
 
 
 if __name__ == "__main__":

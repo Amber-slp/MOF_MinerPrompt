@@ -14,7 +14,7 @@ python 01-ape/multi-domain/run_ape.py batch --input run/ape-input.json --output 
 python 01-ape/multi-domain/check_batch.py --input run/ape-input.json --extractions run/ape-output.json --output run/ape-checked.json
 ```
 
-The batch command uses the packaged prompts by default.  Its `MOF_name` array is converted to the batch output structure, and the original model response is saved in `raw`. To use prompts from a new optimization run, pass the optimization output directory with `--prompts`. The check command groups claims by source paper and material and records whether each quotation matches the referenced text block.
+The batch command uses the packaged prompts by default. Its `MOF_name` array is converted to the batch output structure, and the original model response is saved in `raw`. To use prompts from a new optimization run, pass the optimization output directory with `--prompts`. The check command groups claims by source paper and material and records whether each quotation matches the referenced text block.
 
 For a replay using saved model output, see the [batch demo](../../README.md#1-ape-extraction).
 
@@ -28,4 +28,4 @@ python 01-ape/multi-domain/run_ape.py optimize --input my-annotations.json --out
 
 The workflow extracts the development papers with the seed prompt, passes field discrepancies to the prompt generator, and scores its candidates on the development set. It evaluates the selected candidate on the holdout set and saves the selected prompt and evaluation results in the output directory. Use `--rounds 0` to evaluate the seed on both sets with the extractor alone.
 
-F1 matches annotated properties one-to-one and counts unmatched predictions for those properties as false positives. A measurement outside the annotated properties also counts as a false positive when its reference is invalid or the cited text lacks the reported value. The evidence check verifies quotation and value presence. Assessing whether the quotation supports the full meaning of an unannotated claim requires manual review.
+F1 matches annotated properties one-to-one and counts unmatched predictions for those properties as false positives. A measurement outside the annotated properties also counts as a false positive when its reference is invalid or the cited text lacks the reported value.
