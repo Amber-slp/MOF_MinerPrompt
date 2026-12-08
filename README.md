@@ -72,8 +72,7 @@ python 04-machine-learning/code/run_lightgbm_shap.py
 
 The script reads the 106 records in `04-machine-learning/data/work_dataset.csv` and computes 183 RDKit descriptors from ligand SMILES. Each leave-one-out fold fits imputation, scaling, and ANOVA selection on its training records, then fits LightGBM with the selected 16 descriptors. By default, `results/` contains the held-out predictions, metrics, SHAP values, descriptor rankings, and beeswarm. On the bundled dataset, leave-one-out accuracy is 82.08% (87/106) and ROC AUC is 0.8682. The prediction demo uses the model fitted on all 106 observations. The reported performance comes from internal leave-one-out validation on those 106 observations. Independent external performance is unestablished.
 
-Run `python 04-machine-learning/26-80sample/lightgbm_80_26.py` to evaluate the archived classifier on the included 26-row test table. Add `--refit` to train the classifier on the included 200-row augmented training table before evaluation. Both modes reproduce 21 correct predictions out of 26. One test row has an exact feature-vector match in the augmented training table, which limits the interpretation of this historical benchmark.
-
+Run `python 04-machine-learning/26-80sample/lightgbm_80_26.py` to evaluate the archived classifier on the included 26-row test table. Add `--refit` to train the classifier on the included 200-row augmented training table before evaluation. 
 ## Database JSON field dictionary
 
 The [V3 database](03-database/data/database-v3.json.gz) contains a `records` array of 17,192 material records. Missing fields, `null` values and source placeholders such as `unspecified` are retained.
