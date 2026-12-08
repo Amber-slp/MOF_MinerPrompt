@@ -58,7 +58,7 @@ python -m pip install -r 05-demo/requirements.txt
 python 05-demo/predict_demo.py
 ~~~
 
-脚本加载仓库中的最终 LightGBM，直接从配体 SMILES 预测铜基 MOF 的电导率类别。默认 OH-DBT 的高导类分数约为 0.6586。用 `--smiles` 传入自己的配体。模型分数未经校准，预测分界为 0.5。训练数据中，电导率严格大于 10⁻⁴ S/cm 的样本归入高导类，等于该值的样本归入低导类。 如需直接加载另附的 Joblib 检查点，请安装 `04-machine-learning/code/requirements.txt` 中的依赖。
+脚本加载仓库中的最终 LightGBM，直接从配体 SMILES 预测铜基 MOF 的电导率类别。用 `--smiles` 传入自己的配体。模型分数未经校准，预测分界为 0.5。训练数据中，电导率严格大于 10⁻⁴ S/cm 的样本归入高导类，等于该值的样本归入低导类。 如需直接加载另附的 Joblib 检查点，请安装 `04-machine-learning/code/requirements.txt` 中的依赖。
 
 ## 复现当前机器学习流程
 
