@@ -38,7 +38,7 @@ python 05-demo/scoring_demo.py
 python 05-demo/scoring_demo.py --example
 ~~~
 
-第一条命令从仓库的两份 20 篇逐篇评测表复算篇均准确率与字段计数。DeepSeek-V3.2 的逐篇错误计数合计为 6/557，原表 Total 行为 6/537，脚本并列输出这两个数字。第二条命令用 APE 的字段与引文匹配器，对 合成导电示例中两条有标注的电导率进行评测。
+运行第一条命令可从评测表计算篇均准确率和字段评测结果。加 `--example` 可评测带标注的电导率示例。
 
 归档评分表对应另一套反向核验流程，按原始 PDF 核对抽取 JSON 并按规则扣分。[反向核验提示词](02-scoring/prompt.md)
 
@@ -48,7 +48,7 @@ python 05-demo/scoring_demo.py --example
 python 05-demo/database_demo.py --query "Ni3(HITP)2" --property "electrical conductivity" --limit 3
 ~~~
 
-可以按材料名、化学式、论文题名或 DOI 检索。示例通过 record_id 关联测量，返回原始数值、单位、条件、DOI。V3 包含 17,192 条材料记录和 78,432 条测量记录。JSON 快照、网页和 CSV 导出的测量总数一致。也可以直接打开本地网页检索。[数据库浏览器](03-database/index.html)
+可以按材料名、化学式、论文题名或 DOI 检索。示例通过 record_id 关联测量，返回原始数值、单位、条件、DOI。V3 包含 17,192 条材料记录和 78,432 条测量记录。也可以直接打开本地网页检索。[数据库浏览器](03-database/index.html)
 
 ### 4. 电导率预测
 
@@ -70,9 +70,10 @@ python -m pip install -r 04-machine-learning/code/requirements.txt
 python 04-machine-learning/code/run_lightgbm_shap.py
 ~~~
 
-脚本读取 106 条样本的 `04-machine-learning/data/work_dataset.csv`，从配体 SMILES 计算 183 个 RDKit 描述符。在每个留一折中，仅用训练数据拟合缺失值填补、标准化和 ANOVA 特征筛选，再用入选的 16 个特征训练 LightGBM。默认写入 `results/`，包含逐样本预测、指标、SHAP 值、特征排名和蜂群图。该数据上的准确率为 82.08%（87/106），ROC AUC 为 0.8682。预测 demo 使用在全部 106 条数据上拟合的模型。
+用 `--output` 指定输出目录，默认为 `results/`。
 
 运行 `python 04-machine-learning/26-80sample/lightgbm_80_26.py`，可用随附的 26 条测试记录回放历史分类器。加 `--refit` 则先用随附的 200 条增强训练记录拟合分类器，再评估。
+
 ## 数据库 JSON 字段说明
 
 [V3 数据库](03-database/data/database-v3.json.gz)的 `records` 数组包含 17,192 条材料记录。缺失信息可能表现为字段缺省、`null` 或 `unspecified` 等原有文本。

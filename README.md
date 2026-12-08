@@ -38,7 +38,7 @@ python 05-demo/scoring_demo.py
 python 05-demo/scoring_demo.py --example
 ~~~
 
-The first command recomputes mean per-paper accuracy and field totals from the archived 20-paper tables. The DeepSeek-V3.2 row-level error ratio is 6/557, while its published Total row shows 6/537. The demo prints both. The second command uses the APE workflow's evidence-and-field matcher on two annotated electrical conductivity values from the synthetic conductive excerpt.
+Run the first command to compute per-paper and field-level results from the scoring tables. Add `--example` to score the annotated conductivity example.
 
 The archived tables use a separate [reverse-verification prompt](02-scoring/prompt.md) for checking extracted JSON against the source PDF and assigning deductions.
 
@@ -48,7 +48,7 @@ The archived tables use a separate [reverse-verification prompt](02-scoring/prom
 python 05-demo/database_demo.py --query "Ni3(HITP)2" --property "electrical conductivity" --limit 3
 ~~~
 
-The example searches names, formulae, article titles, and DOIs, then joins observations by record_id. Results include the reported values, original units, conditions, DOI, and source citation. The V3 snapshot contains 17,192 material records and 78,432 measurements. The browser and CSV export use the same measurement total. Open [03-database/index.html](03-database/index.html) locally for the interactive browser.
+The example searches names, formulae, article titles, and DOIs, then joins observations by record_id. Results include the reported values, original units, conditions, DOI, and source citation. The V3 snapshot contains 17,192 material records and 78,432 measurements. Open [03-database/index.html](03-database/index.html) locally for the interactive browser.
 
 ### 4. Conductivity prediction
 
@@ -70,9 +70,10 @@ python -m pip install -r 04-machine-learning/code/requirements.txt
 python 04-machine-learning/code/run_lightgbm_shap.py
 ~~~
 
-The script reads the 106 records in `04-machine-learning/data/work_dataset.csv` and computes 183 RDKit descriptors from ligand SMILES. Each leave-one-out fold fits imputation, scaling, and ANOVA selection on its training records, then fits LightGBM with the selected 16 descriptors. By default, `results/` contains the held-out predictions, metrics, SHAP values, descriptor rankings, and beeswarm. On the bundled dataset, leave-one-out accuracy is 82.08% (87/106) and ROC AUC is 0.8682. The prediction demo uses the model fitted on all 106 observations. 
+Use `--output` to set the output directory. The default is `results/`.
 
-Run `python 04-machine-learning/26-80sample/lightgbm_80_26.py` to evaluate the archived classifier on the included 26-row test table. Add `--refit` to train the classifier on the included 200-row augmented training table before evaluation. 
+Run `python 04-machine-learning/26-80sample/lightgbm_80_26.py` to evaluate the archived classifier on the included 26-row test table. Add `--refit` to train the classifier on the included 200-row augmented training table before evaluation.
+
 ## Database JSON field dictionary
 
 The [V3 database](03-database/data/database-v3.json.gz) contains a `records` array of 17,192 material records. Missing fields, `null` values and source placeholders such as `unspecified` are retained.
