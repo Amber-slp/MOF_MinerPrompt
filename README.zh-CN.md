@@ -5,6 +5,7 @@
 MOF-MinerPrompt 从金属有机框架文献抽取结构化材料记录，核对抽取证据，提供可检索的 MOF 数据库，并根据配体描述符预测铜基 MOF 的电导率类别。
 欢迎访问在线工具直接使用 [SimLDQM.cn](https://simldqm.cn/)。
 
+出于版权原因，本仓库不公开原始文献测试材料。
 
 ## 仓库目录
 
@@ -22,6 +23,8 @@ MOF-MinerPrompt 从金属有机框架文献抽取结构化材料记录，核对�
 
 ### 1. APE 文献抽取
 
+PDF 用 MinerU `2.1.11` 转为 Markdown。APE 默认用 `deepseek-v4-pro` 生成提示词，用 `deepseek-flash` 抽取文献信息。[APE 运行环境和模型参数](01-ape/multi-domain/README.md)
+
 ~~~text
 python 05-demo/ape_demo.py
 ~~~
@@ -31,6 +34,8 @@ python 05-demo/ape_demo.py
 加 --live 可调用现有提示词进行新抽取。API 密钥从 MOF_MINERPROMPT_API_KEY 读取，或由用户交互输入。完整的 optimize 命令使用有标注的开发集和留出集优化提示词。[APE 命令和输入格式](01-ape/multi-domain/README.md)
 
 ### 2. 抽取评测
+
+归档的反向核验表对应 GPT-4.1 和 DeepSeek-V3.2。
 
 ~~~text
 python 05-demo/scoring_demo.py
@@ -58,7 +63,7 @@ python -m pip install -r 05-demo/requirements.txt
 python 05-demo/predict_demo.py
 ~~~
 
-脚本加载仓库中的最终 LightGBM，直接从配体 SMILES 预测铜基 MOF 的电导率类别。用 `--smiles` 传入自己的配体。模型分数未经校准，预测分界为 0.5。训练数据中，电导率严格大于 10⁻⁴ S/cm 的样本归入高导类，等于该值的样本归入低导类。 如需直接加载另附的 Joblib 检查点，请安装 `04-machine-learning/code/requirements.txt` 中的依赖。
+脚本加载仓库中的最终 LightGBM，直接从配体 SMILES 预测铜基 MOF 的电导率类别。默认 OH-DBT 的高导类分数约为 0.6586。用 `--smiles` 传入自己的配体。模型分数未经校准，预测分界为 0.5。训练数据中，电导率严格大于 10⁻⁴ S/cm 的样本归入高导类，等于该值的样本归入低导类。 如需直接加载另附的 Joblib 检查点，请安装 `04-machine-learning/code/requirements.txt` 中的依赖。
 
 ## 复现当前机器学习流程
 
@@ -68,6 +73,8 @@ python 05-demo/predict_demo.py
 python -m pip install -r 04-machine-learning/code/requirements.txt
 python 04-machine-learning/code/run_lightgbm_shap.py
 ~~~
+
+建模使用 LightGBM `4.6.0`、RDKit `2023.3.2` 和 SHAP `0.42.1`。[完整依赖版本](04-machine-learning/code/requirements.txt)
 
 用 `--output` 指定输出目录，默认为 `results/`。
 

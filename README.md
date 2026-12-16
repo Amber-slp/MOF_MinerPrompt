@@ -5,6 +5,7 @@
 MOF-MinerPrompt extracts structured material records from MOF literature, checks extraction evidence, publishes a searchable MOF database, and predicts conductivity classes for Cu-based MOFs from ligand descriptors.
 To use the online tools, visit [SimLDQM.cn](https://simldqm.cn/).
 
+For copyright reasons, the original literature test materials are withheld.
 
 ## Repository contents
 
@@ -22,6 +23,8 @@ Run the commands from the repository root. The first three use only the Python 3
 
 ### 1. APE extraction
 
+Use MinerU `2.1.11` to convert PDFs to Markdown. APE uses `deepseek-v4-pro` for prompt generation and `deepseek-flash` for extraction by default. See [APE setup and model options](01-ape/multi-domain/README.md).
+
 ~~~text
 python 05-demo/ape_demo.py
 ~~~
@@ -31,6 +34,8 @@ The runner rebuilds the input batches from three synthetic text excerpts and che
 Pass --live to run a new extraction using the packaged prompts. The API key comes from MOF_MINERPROMPT_API_KEY or an interactive prompt. The separate optimize command fits prompts against annotated development and holdout papers. See [APE commands and input format](01-ape/multi-domain/README.md).
 
 ### 2. Extraction evaluation
+
+The archived reverse-verification tables report GPT-4.1 and DeepSeek-V3.2.
 
 ~~~text
 python 05-demo/scoring_demo.py
@@ -58,7 +63,7 @@ python -m pip install -r 05-demo/requirements.txt
 python 05-demo/predict_demo.py
 ~~~
 
-The demo loads the bundled native LightGBM model and preprocessing files and predicts a conductivity class for Cu-based MOFs from ligand SMILES. Pass `--smiles` to supply a ligand. Scores are uncalibrated and the prediction cutoff is 0.5. In the training data, conductivity strictly above 10⁻⁴ S/cm is labeled high. Values at the threshold are labeled low. Use the dependencies in `04-machine-learning/code/requirements.txt` to load the separately bundled Joblib checkpoint directly.
+The demo loads the bundled native LightGBM model and preprocessing files and predicts a conductivity class for Cu-based MOFs from ligand SMILES. The default OH-DBT example returns a high-class score of about 0.6586. Pass `--smiles` to supply a ligand. Scores are uncalibrated and the prediction cutoff is 0.5. In the training data, conductivity strictly above 10⁻⁴ S/cm is labeled high. Values at the threshold are labeled low. Use the dependencies in `04-machine-learning/code/requirements.txt` to load the separately bundled Joblib checkpoint directly.
 
 ## Reproduce the current modeling workflow
 
@@ -68,6 +73,8 @@ From the repository root in a Python 3.7.12 environment, run:
 python -m pip install -r 04-machine-learning/code/requirements.txt
 python 04-machine-learning/code/run_lightgbm_shap.py
 ~~~
+
+The modeling workflow uses LightGBM `4.6.0`, RDKit `2023.3.2`, and SHAP `0.42.1`. Full pins are listed in [modeling requirements](04-machine-learning/code/requirements.txt).
 
 Use `--output` to set the output directory. The default is `results/`.
 
