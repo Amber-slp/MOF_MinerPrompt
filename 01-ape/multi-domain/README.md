@@ -4,6 +4,14 @@ This workflow generates and evaluates extraction prompts for conductive, magneti
 
 Run the commands from the repository root with Python 3.9 or later. The workflow prompts for the API key when `MOF_MINERPROMPT_API_KEY` is unset. Set `MOF_MINERPROMPT_API_URL` to use another compatible endpoint.
 
+| Stage | Version or model ID |
+| --- | --- |
+| PDF and supporting information to Markdown | MinerU `2.1.11` |
+| Prompt generation (`--generator`) | `deepseek-v4-pro` |
+| Literature extraction (`--extractor`) | `deepseek-flash` |
+
+Convert PDFs to Markdown with MinerU before running `prepare_batch.py`. In the manifest, point `main` and `si` to the converted Markdown files.
+
 ## Run batch extraction
 
 Supply a manifest with one entry per article. Set `domain` to `conductive`, `magnetic`, or `catalytic`. Use `main` for the path to the article Markdown and `si` for an optional array of supplementary file paths. Source paths are relative to the manifest. See the [demo manifest](../../05-demo/ape/batch-manifest.json) for the input format.
