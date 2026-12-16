@@ -23,7 +23,7 @@ Run the commands from the repository root. The first three use only the Python 3
 
 ### 1. APE extraction
 
-Use MinerU `2.1.11` to convert PDFs to Markdown. APE uses `deepseek-v4-pro` for prompt generation and `deepseek-flash` for extraction by default. See [APE setup and model options](01-ape/multi-domain/README.md).
+Use MinerU `2.1.11` to convert PDFs to Markdown. The original APE run used DeepSeek-V3.2. See [APE setup and model options](01-ape/multi-domain/README.md).
 
 ~~~text
 python 05-demo/ape_demo.py

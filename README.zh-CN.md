@@ -23,7 +23,7 @@ MOF-MinerPrompt 从金属有机框架文献抽取结构化材料记录，核对�
 
 ### 1. APE 文献抽取
 
-PDF 用 MinerU `2.1.11` 转为 Markdown。APE 默认用 `deepseek-v4-pro` 生成提示词，用 `deepseek-flash` 抽取文献信息。[APE 运行环境和模型参数](01-ape/multi-domain/README.md)
+PDF 用 MinerU `2.1.11` 转为 Markdown。原始 APE 实验使用 DeepSeek-V3.2。[APE 运行环境和模型参数](01-ape/multi-domain/README.md)
 
 ~~~text
 python 05-demo/ape_demo.py
