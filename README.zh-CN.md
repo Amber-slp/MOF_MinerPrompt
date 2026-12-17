@@ -171,7 +171,7 @@ python 04-machine-learning/code/run_lightgbm_shap.py
 | --- | --- |
 | [`prompt.md`](02-scoring/prompt.md) | 基于 PDF 原文的反向核验评分规则。 |
 | [`GPT-4.1_accuracy.csv`](02-scoring/GPT-4.1_accuracy.csv) | GPT-4.1 逐篇得分及字段错误计数。 |
-| [`DeepSe ek-v3.2_accuracy.csv`](02-scoring/DeepSe%20ek-v3.2_accuracy.csv) | DeepSeek-V3.2 逐篇得分及字段错误计数。 |
+| [`DeepSeek-v3.2_accuracy.csv`](02-scoring/DeepSe%20ek-v3.2_accuracy.csv) | DeepSeek-V3.2 逐篇得分及字段错误计数。 |
 | [`.gitkeep`](02-scoring/.gitkeep) | Git 目录占位文件。 |
 
 ### 03-database
