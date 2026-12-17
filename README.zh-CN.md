@@ -5,8 +5,6 @@
 MOF-MinerPrompt 从金属有机框架文献抽取结构化材料记录，核对抽取证据，提供可检索的 MOF 数据库，并根据配体描述符预测铜基 MOF 的电导率类别。
 欢迎访问在线工具直接使用 [SimLDQM.cn](https://simldqm.cn/)。
 
-出于版权原因，本仓库不公开原始文献测试材料。
-
 ## 仓库目录
 
 | 目录 | 内容 |
@@ -79,6 +77,10 @@ python 04-machine-learning/code/run_lightgbm_shap.py
 用 `--output` 指定输出目录，默认为 `results/`。
 
 运行 `python 04-machine-learning/26-80sample/lightgbm_80_26.py`，可用随附的 26 条测试记录回放历史分类器。加 `--refit` 则先用随附的 200 条增强训练记录拟合分类器，再评估。
+
+## 数据可用性
+
+原始论文 PDF 受版权保护。本仓库提供文献清单、抽取记录、评测结果和可复现的演示示例。
 
 ## 数据库 JSON 字段说明
 

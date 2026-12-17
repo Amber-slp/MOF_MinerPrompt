@@ -5,8 +5,6 @@
 MOF-MinerPrompt extracts structured material records from MOF literature, checks extraction evidence, publishes a searchable MOF database, and predicts conductivity classes for Cu-based MOFs from ligand descriptors.
 To use the online tools, visit [SimLDQM.cn](https://simldqm.cn/).
 
-For copyright reasons, the original literature test materials are withheld.
-
 ## Repository contents
 
 | Directory | Contents |
@@ -79,6 +77,10 @@ The modeling workflow uses LightGBM `4.6.0`, RDKit `2023.3.2`, and SHAP `0.42.1`
 Use `--output` to set the output directory. The default is `results/`.
 
 Run `python 04-machine-learning/26-80sample/lightgbm_80_26.py` to evaluate the archived classifier on the included 26-row test table. Add `--refit` to train the classifier on the included 200-row augmented training table before evaluation.
+
+## Data availability
+
+The original publication PDFs are subject to copyright restrictions. Publication lists, extracted records, evaluation results, and reproducible demonstration examples are provided in this repository.
 
 ## Database JSON field dictionary
 
