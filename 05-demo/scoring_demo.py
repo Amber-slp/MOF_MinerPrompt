@@ -9,7 +9,7 @@ import sys
 SCORING = Path(__file__).resolve().parents[1] / "02-scoring"
 TABLES = {
     "GPT-4.1": "GPT-4.1_accuracy.csv",
-    "DeepSeek-V3.2": "DeepSe ek-v3.2_accuracy.csv",
+    "DeepSeek-V3.2": "DeepSeek-v3.2_accuracy.csv",
 }
 
 
