@@ -171,7 +171,7 @@ Original conditions and reaction conditions allow paper-specific keys. Common ke
 | --- | --- |
 | [`prompt.md`](02-scoring/prompt.md) | PDF-based reverse-verification rubric. |
 | [`GPT-4.1_accuracy.csv`](02-scoring/GPT-4.1_accuracy.csv) | GPT-4.1 per-paper scores and field error counts. |
-| [`DeepSe ek-v3.2_accuracy.csv`](02-scoring/DeepSe%20ek-v3.2_accuracy.csv) | DeepSeek-V3.2 per-paper scores and field error counts. |
+| [`DeepSeek-v3.2_accuracy.csv`](02-scoring/DeepSe%20ek-v3.2_accuracy.csv) | DeepSeek-V3.2 per-paper scores and field error counts. |
 | [`.gitkeep`](02-scoring/.gitkeep) | Git directory placeholder. |
 
 ### 03-database
